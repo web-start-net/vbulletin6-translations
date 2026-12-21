@@ -776,7 +776,7 @@ Admincp > تصنيفات المستخدمين > مدير تصنيفات المس
 		<phrase name="api_disabled_options" date="1443624365" username="vBulletin" version="5.1.11 Alpha 2"><![CDATA[<b>تحذير:</b> واجهة برمجة تطبيقات vBulletin معطلة عالميًا حاليًا في خياراتك. لكي تعمل واجهة برمجة تطبيقات vBulletin بشكل صحيح، يجب عليك <a href="admincp/options.php?do=options&amp;dogroup=api">تمكين نظام واجهة برمجة التطبيقات</a>.]]></phrase>
 		<phrase name="api_key" date="1286978476" version="4.0.9"><![CDATA[مفتاح واجهة برمجة التطبيقات]]></phrase>
 		<phrase name="api_key_description" date="1286982906" version="4.0.9"><![CDATA[مفتاح API مخصص للعملاء للاتصال بـ vBulletin الخاص بك. تحتاج إلى توفيرها للناشرين العملاء.]]></phrase>
-		<phrase name="api_key_empty" date="1286982326" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[You don't have an API key generated yet. Please click the following button to generate one. The API key is required for clients to connect to the forum.]]></phrase>
+		<phrase name="api_key_empty" date="1286982326" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[لم يتم إنشاء مفتاح API بعد. يرجى النقر على الزر التالي لإنشاء مفتاح. مفتاح API مطلوب لاتصال العملاء بالمنتدى.]]></phrase>
 		<phrase name="api_log" date="1288620438" version="4.0.9"><![CDATA[سجل واجهة برمجة التطبيقات]]></phrase>
 		<phrase name="api_stats" date="1288763498" version="4.0.9"><![CDATA[إحصائيات واجهة برمجة التطبيقات]]></phrase>
 		<phrase name="are_you_sure_allow_domains" date="1737059539" username="vBulletin" version="6.1.1 Alpha 2"><![CDATA[هل أنت متأكد أنك تريد السماح بالمجالات التالية؟]]></phrase>
@@ -847,7 +847,7 @@ Admincp > تصنيفات المستخدمين > مدير تصنيفات المس
 		<phrase name="confirm_deletion_x"><![CDATA[تأكيد الحذف: <span class="normal">{1}</span>]]></phrase>
 		<phrase name="confirm_domain_access_changes" date="1737056151" username="vBulletin" version="6.1.1 Alpha 2"><![CDATA[تأكيد تغييرات الوصول إلى النطاق]]></phrase>
 		<phrase name="confirm_domain_delete" date="1737055288" username="vBulletin" version="6.1.1 Alpha 2"><![CDATA[تأكيد النطاق الحذف]]></phrase>
-		<phrase name="confirm_regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[<b>Warning:</b> Regenerating the API key will cause existing API clients to stop working until they are updated with the new key. <br/><br/>This action cannot be undone. <br/><br/>Are you sure you want to regenerate the API key?]]></phrase>
+		<phrase name="confirm_regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[<b>تحذير:</b> إعادة إنشاء مفتاح API ستؤدي إلى توقف عملاء API الحاليين عن العمل حتى يتم تحديثهم بالمفتاح الجديد. <br/><br/>لا يمكن التراجع عن هذا الإجراء. <br/><br/>هل أنت متأكد أنك تريد إعادة إنشاء مفتاح API؟]]></phrase>
 		<phrase name="continue"><![CDATA[متابعة]]></phrase>
 		<phrase name="control_panel_log"><![CDATA[سجل لوحة التحكم]]></phrase>
 		<phrase name="controls"><![CDATA[عناصر التحكم]]></phrase>
@@ -1062,7 +1062,7 @@ Note, يمكنك زيادة أو قم بتقليل حجم التفاعلات ع�
 		<phrase name="rebuild_style_information"><![CDATA[إعادة إنشاء معلومات النمط]]></phrase>
 		<phrase name="referrals_by_user" date="1584636229" username="vBulletin" version="5.6.1 Alpha 4"><![CDATA[الإحالات بواسطة المستخدم]]></phrase>
 		<phrase name="referrals_for_time_period" date="1584636255" username="vBulletin" version="5.6.1 Alpha 4"><![CDATA[الإحالات للفترة الزمنية]]></phrase>
-		<phrase name="regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Regenerate Key]]></phrase>
+		<phrase name="regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[إعادة إنشاء المفتاح]]></phrase>
 		<phrase name="remove_sitemap_session" date="1232124527" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[إزالة خريطة الموقع الجلسة]]></phrase>
 		<phrase name="repeat_process"><![CDATA[كرر العملية]]></phrase>
 		<phrase name="replace_with_text"><![CDATA[الاستبدال بالنص]]></phrase>
@@ -1260,7 +1260,7 @@ Note, يمكنك زيادة أو قم بتقليل حجم التفاعلات ع�
 		<phrase name="duplicate_permissions" date="1213891230" version="3.8.0 Alpha 1"><![CDATA[أذونات مكررة]]></phrase>
 		<phrase name="email_manager" date="1756161333" username="vBulletin" version="6.1.5 Alpha 3"><![CDATA[مدير البريد الإلكتروني]]></phrase>
 		<phrase name="engineering" date="1260572595" version="4.0.0 Release Candidate 2"><![CDATA[الهندسة]]></phrase>
-		<phrase name="enter_administrator_notes" date="1790286592" username="vBulletin" version="6.2.5 Alpha 1"><![CDATA[Enter Administrator Notes]]></phrase>
+		<phrase name="enter_administrator_notes" date="1790286592" username="vBulletin" version="6.2.5 Alpha 1"><![CDATA[إدخال ملاحظات المدير]]></phrase>
 		<phrase name="event_highlights_gcphome" date="1577464206" username="vBulletin" version="5.5.7 Alpha 2"><![CDATA[الحدث أبرز النقاط]]></phrase>
 		<phrase name="expand_group"><![CDATA[توسيع المجموعة]]></phrase>
 		<phrase name="externallogin" date="1524531372" username="vBulletin" version="5.4.2 Alpha 4"><![CDATA[تسجيل دخول الطرف الثالث]]></phrase>
@@ -1348,7 +1348,7 @@ Note, يمكنك زيادة أو قم بتقليل حجم التفاعلات ع�
 		<phrase name="search_social_groups_gcphome" date="1215700563" version="5.0.0 Alpha 8"><![CDATA[مجموعات البحث]]></phrase>
 		<phrase name="search_terms_len_x_y" date="1588008004" username="vBulletin" version="5.6.2 Alpha 3"><![CDATA[ملاحظة: سيتم مطابقة المصطلحات التي تتراوح بين {1} و{2} حرفًا فقط (شاملة) بواسطة MySQL.]]></phrase>
 		<phrase name="search_type_gcphome" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[نوع البحث]]></phrase>
-		<phrase name="send_email_to_users" date="1784141046" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Send Messages to Users]]></phrase>
+		<phrase name="send_email_to_users" date="1784141046" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[إرسال رسائل إلى الأعضاء]]></phrase>
 		<phrase name="server_load_averages"><![CDATA[تحميل الخادم المتوسطات]]></phrase>
 		<phrase name="server_stats" date="1728926678" username="vBulletin" version="6.0.8 Alpha 4"><![CDATA[إحصائيات الخادم]]></phrase>
 		<phrase name="server_type"><![CDATA[نوع الخادم]]></phrase>
@@ -1357,7 +1357,7 @@ Note, يمكنك زيادة أو قم بتقليل حجم التفاعلات ع�
 		<phrase name="smilie_manager_gcphome" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[مدير الابتسامات]]></phrase>
 		<phrase name="social_group_categories_gcphome" date="1215700592" version="5.0.0 Alpha 8"><![CDATA[فئات المجموعة]]></phrase>
 		<phrase name="social_groups_gcphome" date="1592342294" username="vBulletin" version="5.6.3 Alpha 2"><![CDATA[المجموعات]]></phrase>
-		<phrase name="spam_management_gcphome" date="1361404806" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[Spam Management]]></phrase>
+		<phrase name="spam_management_gcphome" date="1361404806" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[إدارة البريد المزعج]]></phrase>
 		<phrase name="special_thanks_and_contributions" date="1383769043" username="vBulletin" version="5.1.0 Alpha 4"><![CDATA[شكر خاص إلى]]></phrase>
 		<phrase name="statistics_and_logs"><![CDATA[الإحصائيات &amp; السجلات]]></phrase>
 		<phrase name="style_manager_gcphome" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[مدير النمط]]></phrase>
@@ -1738,7 +1738,7 @@ Note, يمكنك زيادة أو قم بتقليل حجم التفاعلات ع�
 		<phrase name="can_upload_sig_img" date="1142519066" version="3.6.0 Beta 1"><![CDATA[يمكن تحميل صور للتوقيع]]></phrase>
 		<phrase name="can_use_all_maintenance" date="1380576779" username="vBulletin" version="5.1.0 Alpha 2"><![CDATA[يمكن استخدام جميع أدوات الصيانة]]></phrase>
 		<phrase name="can_use_animated_channel_icon" date="1358374728" username="vBulletin" version="5.0.0 Beta 27"><![CDATA[يمكن تحميل أيقونات قناة متحركة]]></phrase>
-		<phrase name="can_use_bookmarks" date="1781043286" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[Can Use Bookmarks]]></phrase>
+		<phrase name="can_use_bookmarks" date="1781043286" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[يمكنه استخدام الإشارات المرجعية]]></phrase>
 		<phrase name="can_use_custom_title"><![CDATA[يمكن استخدام عنوان مخصص]]></phrase>
 		<phrase name="can_use_displayname" date="1726072893" username="vBulletin" version="6.0.8 Alpha 2"><![CDATA[يمكن تحرير اسم العرض]]></phrase>
 		<phrase name="can_use_email_to_friend" date="1358209174" version="5.0.0 Beta 27"><![CDATA[يمكن استخدام البريد الإلكتروني لصديق]]></phrase>
@@ -2000,7 +2000,7 @@ Note, يمكنك زيادة أو قم بتقليل حجم التفاعلات ع�
 		<phrase name="edit_user"><![CDATA[تحرير المستخدم]]></phrase>
 		<phrase name="email_options"><![CDATA[خيارات البريد الإلكتروني]]></phrase>
 		<phrase name="email_password_reminder_to_user"><![CDATA[إرسال تذكير بكلمة المرور إلى المستخدم بالبريد الإلكتروني]]></phrase>
-		<phrase name="email_to_send_at_once_gcpuser" date="1784141107" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Messages to send at once:]]></phrase>
+		<phrase name="email_to_send_at_once_gcpuser" date="1784141107" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[عدد الرسائل المرسلة دفعة واحدة:]]></phrase>
 		<phrase name="email_will_be_sent_in_user_specified_language"><![CDATA[ملاحظة: سيتم إرسال البريد الإلكتروني باللغة التي حددها المستخدم في ملفه الشخصي.]]></phrase>
 		<phrase name="enter_image_url_gcpuser" date="1150468466" username="vBulletin" version="5.0.0 Alpha 8"><![CDATA[يُرجى إدخال عنوان URL لصورتك:]]></phrase>
 		<phrase name="external_connections" date="1268247025" version="4.0.4"><![CDATA[الاتصالات الخارجية]]></phrase>
@@ -2067,12 +2067,12 @@ Note, يمكنك زيادة أو قم بتقليل حجم التفاعلات ع�
 في الرسالة, قد تستخدمها $userid, $username, $email, $activateid, and $activatelink.<br /><br />$activateid سيكون رقم التنشيط الذي يجب على المستخدم استخدامه لتنشيط/حسابه. $activatelink will be the URL that a user needs to visit to be  activated. <i>Note: سوف يكون هذا سيتم تعريفها فقط للمستخدمين في "المستخدمين الذين ينتظرون تأكيد البريد الإلكتروني" group.</i><br /><br /><b>Note:</b> لا يمكنك إرسال كلمات المرور باستخدام هذا النموذج لأنها مشفرة في قاعدة البيانات. يرجى الارتباط بنموذج 'كلمة المرور المفقودة بدلاً من ذلك.</dfn>]]></phrase>
 		<phrase name="message_invite_email" date="1572904833" username="vBulletin" version="5.5.6 Alpha 3"><![CDATA[الرسالة <dfn>يمكنك تضمين المتغيرات الخاصة التالية في النص: <code>&#123;email&#125;</code>, <code>&#123;اسم الموقع&#125;</code>، <code>&#123;registerurl&#125;</code>, <code>&#123;helpurl&#125;</code>، <code>&#123;جهة الاتصال&#125;</code>, <code>&#123;homeurl&#125;</code>, <code>&#123;التاريخ&#125;</code>.</dfn>]]></phrase>
 		<phrase name="message_pm" date="1784235852" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[<details open>
-<summary>Message:</summary>
-<p>To format your outgoing private message, you may use BBCODE syntax.</p>
-<p>In the message, you may use $userid, $username, and $email</p>
+<summary>الرسالة:</summary>
+<p>لتنسيق رسالتك الخاصة الصادرة، يمكنك استخدام صيغة BBCODE.</p>
+<p>يمكنك استخدام $userid و $username و $email داخل الرسالة</p>
 </details>
 ]]></phrase>
-		<phrase name="message_type" date="1784063748" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Message Type]]></phrase>
+		<phrase name="message_type" date="1784063748" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[نوع الرسالة]]></phrase>
 		<phrase name="moderate_followers_gcpuser" date="1320280989" version="5.0.0 Alpha 23"><![CDATA[تمكين طلب المشترك]]></phrase>
 		<phrase name="move_user_to_usergroup_gcpuser" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[نقل المستخدم إلى مجموعة المستخدمين]]></phrase>
 		<phrase name="moved_users_successfully" date="1481329774" username="vBulletin" version="5.2.6 Alpha 4"><![CDATA[تم نقل المستخدمين بنجاح]]></phrase>
@@ -2131,7 +2131,7 @@ Note, يمكنك زيادة أو قم بتقليل حجم التفاعلات ع�
 		<phrase name="starting_at_result"><![CDATA[بدءًا من النتيجة]]></phrase>
 		<phrase name="successfully_reset_mfa" date="1488849164" username="vBulletin" version="5.3.0 Beta 1"><![CDATA[تم إعادة تعيين المصادقة الثنائية بنجاح]]></phrase>
 		<phrase name="test"><![CDATA[اختبار]]></phrase>
-		<phrase name="test_email_only" date="1784157966" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[<details open><summary>Test Message Only?</summary><dfn>(Will not send any messages out)</dfn></details>]]></phrase>
+		<phrase name="test_email_only" date="1784157966" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[<details open><summary>رسالة اختبارية فقط؟</summary><dfn>(لن يتم إرسال أي رسائل فعلية)</dfn></details>]]></phrase>
 		<phrase name="text_to_separate_addresses_by"><![CDATA[نص لفصل العناوين حسب:<dfn>هذه مسافة بشكل افتراضي، ولكن قد ترغب في إنتاج ملف CSV (في هذه الحالة استخدم فاصلة) أو اقتباس CSV (استخدم: "،" في هذه الحالة، بما في ذلك علامات الاقتباس)، لذلك يكون كلاهما ممكنًا.</dfn>]]></phrase>
 		<phrase name="there_are_no_changes_to_revert" date="1343341489" version="5.0.0 Alpha 31"><![CDATA[لا توجد تغييرات يمكن الرجوع عنها]]></phrase>
 		<phrase name="there_are_no_changes_to_save" date="1343341489" version="5.0.0 Alpha 31"><![CDATA[لا توجد تغييرات لحفظها]]></phrase>
@@ -2542,7 +2542,7 @@ Now
 		<phrase name="open_basedir_in_effect"><![CDATA[تم تعيين إعداد <b>open_basedir</b> الخاص بـ PHP على {1}. تم تخزين الملف الذي تم تحميله خارج هذا الدليل وهو غير قابل للقراءة. ستحتاج إلى الاتصال بمضيفك ومطالبته بتحديد <b>upload_tmp_dir</b> بدليل داخل {1}. لاحظ أن PHP يجب أن يكون قادرًا على القراءة والكتابة في هذا الدليل.]]></phrase>
 		<phrase name="pass"><![CDATA[اجتياز]]></phrase>
 		<phrase name="payment_api_tests" date="1147366109" username="vBulletin" version="3.6.0 Beta 1"><![CDATA[اختبارات واجهة برمجة تطبيقات الدفع]]></phrase>
-		<phrase name="pertinent_php_settings" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Pertinent PHP Settings]]></phrase>
+		<phrase name="pertinent_php_settings" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[إعدادات PHP ذات الصلة]]></phrase>
 		<phrase name="problematic_server_modules" date="1203957445" username="vBulletin" version="3.7.0 Beta 6"><![CDATA[وحدات خادم الويب التي بها مشكلات]]></phrase>
 		<phrase name="problematic_server_modules_explained" date="1203957591" username="vBulletin" version="3.7.0 Beta 6"><![CDATA[يمكن أن تتسبب بعض وحدات الخادم في حدوث مشكلات بدون أعراض مع vBulletin، وستساعد هذه التشخيصات في تحديد ما إذا كانت الوحدات مثبتة أم لا.]]></phrase>
 		<phrase name="replyto_email" date="1756162965" username="vBulletin" version="6.1.5 Alpha 3"><![CDATA[الرد على البريد الإلكتروني]]></phrase>
@@ -2584,7 +2584,7 @@ Now
 <br />
 إذا كانت الأسطر أعلاه تبدو صحيحة, فقد انتهيت. تم إعداد ميزات البريد الإلكتروني على الخادم الخاص بك بشكل صحيح.<br />
 إذا تم تشغيل هذا البريد الإلكتروني معًا على سطر واحد, أو إذا كنت ترى علامات html كنص عادي, فمن المحتمل أن يكون هناك خطأ في التكوين في خادم البريد الخاص بك. يرجى التأكد من تكوينه بشكل صحيح.]]></phrase>
-		<phrase name="vbulletin_email_test_withf" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[vBulletin Email Test (With -f Parameter)]]></phrase>
+		<phrase name="vbulletin_email_test_withf" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[اختبار بريد vBulletin (مع المعامل -f)]]></phrase>
 		<phrase name="verify_following_manifests" date="1649985846" username="vBulletin" version="5.6.9 Alpha 1"><![CDATA[<span class="warning-red">هام:</span> قبل المتابعة، تأكد من التعرف على ملفات البيان التالية وأن البيانات صالحة:
 {1}
 لأسباب أمنية، يجب ألا تكون ملفات البيان هذه قابلة للكتابة بواسطة خادم الويب. إذا كانت كذلك، فتأكد من فحص كل منها لأنها قد تحتوي على تعليمات برمجية أو بيانات ضارة.]]></phrase>
@@ -3568,7 +3568,7 @@ Reason:<br />
 		<phrase name="error_in_template_x_y"><![CDATA[حدث الخطأ التالي أثناء محاولة تقييم القالب '{1}':<br />{2}<br />من المحتمل أن يكون سبب ذلك عبارة شرطية غير صحيحة.]]></phrase>
 		<phrase name="error_invalid_currency_symbols" date="1553644832" username="vBulletin" version="5.5.2 Alpha 3"><![CDATA[يجب أن تكون كل عملة في سطر واحد بالتنسيق "code|symbol" على سبيل المثال "usd|US$".  السطر {1} الذي يحتوي على النص '{2}' غير صحيح.]]></phrase>
 		<phrase name="error_invalid_facebook_session" date="1412099045" username="vBulletin" version="5.1.5 Alpha 2"><![CDATA[رمز تفويض Facebook غير صالح.]]></phrase>
-		<phrase name="error_loading_dialog_form" date="1791400907" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[That action could not be completed. Please try again.]]></phrase>
+		<phrase name="error_loading_dialog_form" date="1791400907" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[تعذر إكمال هذا الإجراء. يرجى المحاولة مرة أخرى.]]></phrase>
 		<phrase name="error_loading_editor" date="1318504413" version="5.0.0 Alpha 7"><![CDATA[حدث خطأ أثناء تحميل المحرر.]]></phrase>
 		<phrase name="error_loading_humanverify_form" date="1438958470" username="vBulletin" version="5.1.10 Alpha 1"><![CDATA[حدث خطأ أثناء تحميل نموذج التحقق البشري]]></phrase>
 		<phrase name="error_loading_preview" date="1348525964" version="5.0.0 Beta 12"><![CDATA[حدث خطأ أثناء تحميل المعاينة]]></phrase>
@@ -3724,7 +3724,7 @@ Note: يتطلب هذا ملفات تعريف الارتباط!</p>
 		<phrase name="invalid_infraction_usergroup" date="1150741401" username="vBulletin" version="3.6.0 Beta 3"><![CDATA[لا يمكنك تحديد نفس مستوى النقطة أكثر من مرة لنفس مجموعة المستخدمين.  يجب أن تحتوي إدخالات "جميع مجموعات المستخدمين" على مستوى نقطة فريد من كافة الإدخالات الأخرى.]]></phrase>
 		<phrase name="invalid_language_specified"><![CDATA[تم تحديد لغة غير صالحة]]></phrase>
 		<phrase name="invalid_locale"><![CDATA[تعذر تحديد موقع '{1}' على هذا الخادم.]]></phrase>
-		<phrase name="invalid_math_expression" date="1783034945" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Invalid Math Expression: "{1}"]]></phrase>
+		<phrase name="invalid_math_expression" date="1783034945" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[تعبير رياضي غير صالح: "{1}"]]></phrase>
 		<phrase name="invalid_message_recipient" date="1399335320" username="vBulletin" version="5.1.1 Release Candidate 1"><![CDATA[مستلم رسالة غير صالح]]></phrase>
 		<phrase name="invalid_moderator_specified"><![CDATA[تم تحديد وسيط غير صالح]]></phrase>
 		<phrase name="invalid_move_folder" date="1351191299" username="vBulletin" version="5.0.0 Beta 17"><![CDATA[تم تحديد مجلد غير صالح لنقل الرسائل (الرسائل).]]></phrase>
@@ -3987,7 +3987,7 @@ EVERY_TWO_YEARS
 		<phrase name="pmrecipturnedoff" date="1200500926" username="vBulletin" version="3.7.0 Beta 4"><![CDATA[{1} اختار عدم تلقي رسائل خاصة أو قد لا يسمح له بتلقي رسائل خاصة. لذلك لا يجوز لك إرسال رسالتك إليه.<br />
 <br />
 إذا كنت تحاول إرسال هذه الرسالة إلى عدة مستلمين، فقم بإزالة {1} من قائمة المستلمين وأرسل الرسالة مرة أخرى.]]></phrase>
-		<phrase name="pms_sent_successfully" date="1784236424" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Private Messages Sent Successfully]]></phrase>
+		<phrase name="pms_sent_successfully" date="1784236424" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[تم إرسال الرسائل الخاصة بنجاح]]></phrase>
 		<phrase name="pmtoomanyrecipients"><![CDATA[عدد كبير جدًا من المستلمين - أنت تحاول الإرسال إلى {1} مستخدمين ولكن لا يُسمح لك إلا بالإرسال إلى {2} مستخدم.]]></phrase>
 		<phrase name="post_icon_path_existing_file_x" date="1471622534" username="vBulletin" version="5.2.4 Alpha 4"><![CDATA[مقطع مسار رمز النشر {1} موجود بالفعل وهو عبارة عن ملف. يرجى اختيار اسم مسار آخر، أو ترك المسار فارغًا لاستخدام المسار الافتراضي.]]></phrase>
 		<phrase name="postfloodcheck"><![CDATA[يتطلب هذا المنتدى الانتظار لمدة {1} ثانية بين المشاركات. يرجى المحاولة مرة أخرى خلال {2} ثانية.]]></phrase>
@@ -5554,7 +5554,7 @@ Registration is free unless otherwise specified and offers some أوll of the fo
 		<phrase name="community_overview_gfaqtitle" date="1364328143" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[مساعدة عامة]]></phrase>
 		<phrase name="content_advanced_gfaqtitle" date="1560294757" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[التحرير المتقدم (باستخدام BBCode)]]></phrase>
 		<phrase name="content_attachments_gfaqtitle" date="1369334332" username="vBulletin" version="5.0.3 Beta 1"><![CDATA[كيف أدير المرفقات؟]]></phrase>
-		<phrase name="content_flag_gfaqtitle" date="1364583389" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Reporting Inappropriate Content]]></phrase>
+		<phrase name="content_flag_gfaqtitle" date="1364583389" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[الإبلاغ عن محتوى غير لائق]]></phrase>
 		<phrase name="content_links_gfaqtitle" date="1369334642" username="vBulletin" version="5.0.3 Beta 1"><![CDATA[كيف يمكنني مشاركة الروابط ومقاطع الفيديو؟]]></phrase>
 		<phrase name="content_messages_gfaqtitle" date="1365772870" username="vBulletin" version="5.0.2 Beta 1"><![CDATA[إرسال رسائل إلى مستخدمين آخرين]]></phrase>
 		<phrase name="content_overview_gfaqtitle" date="1364328194" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[إنشاء محتوى]]></phrase>
@@ -5659,7 +5659,7 @@ Registration is free unless otherwise specified and offers some أوll of the fo
 		<phrase name="days_after_topic_created" date="1741989266" username="vBulletin" version="6.1.2 Alpha 2"><![CDATA[بعد X أيام من نشر الموضوع]]></phrase>
 		<phrase name="deleted_channeltask_successfully" date="1741978569" username="vBulletin" version="6.1.2 Alpha 3"><![CDATA[تم حذف مهمة القناة بنجاح]]></phrase>
 		<phrase name="edit_channel_task" date="1741993892" username="vBulletin" version="6.1.2 Alpha 2"><![CDATA[تحرير مهمة القناة]]></phrase>
-		<phrase name="expiring_redirect" date="1791313200" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[This redirect will expire]]></phrase>
+		<phrase name="expiring_redirect" date="1791313200" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[ستنتهي صلاحية إعادة التوجيه هذه]]></phrase>
 		<phrase name="from_the"><![CDATA[من]]></phrase>
 		<phrase name="last_day"><![CDATA[اليوم الأخير]]></phrase>
 		<phrase name="last_year"><![CDATA[العام الماضي]]></phrase>
@@ -5958,9 +5958,9 @@ Registration is free unless otherwise specified and offers some أوll of the fo
 		<phrase name="bbcodes" date="1446211972" username="vBulletin" version="5.1.11 Alpha 2"><![CDATA[BBCodes]]></phrase>
 		<phrase name="bgfill_blur" date="1699661442" username="vBulletin" version="6.0.3 Alpha 1"><![CDATA[تمويه]]></phrase>
 		<phrase name="bgfill_primary_color" date="1699661433" username="vBulletin" version="6.0.3 Alpha 1"><![CDATA[اللون الأساسي]]></phrase>
-		<phrase name="birthday_sort_alphabetical" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Alphabetically]]></phrase>
-		<phrase name="birthday_sort_lastvisit" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Last Login Date]]></phrase>
-		<phrase name="birthday_sort_order" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Sort Order]]></phrase>
+		<phrase name="birthday_sort_alphabetical" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[أبجدياً]]></phrase>
+		<phrase name="birthday_sort_lastvisit" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[تاريخ آخر تسجيل دخول]]></phrase>
+		<phrase name="birthday_sort_order" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[ترتيب الفرز]]></phrase>
 		<phrase name="block_user" date="1363878436" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[حظر هذا المستخدم أيضًا]]></phrase>
 		<phrase name="blog_icon" date="1329924935" version="5.0.0 Alpha 19"><![CDATA[رمز المدونة]]></phrase>
 		<phrase name="blog_owner" date="1318502879" version="5.0.0 Alpha 31"><![CDATA[مالك المدونة]]></phrase>
@@ -6019,7 +6019,7 @@ Registration is free unless otherwise specified and offers some أوll of the fo
 		<phrase name="cannot_upload_attachments" date="1481931508" username="vBulletin" version="5.2.6 Alpha 5"><![CDATA[لا يمكنك تحميل مرفقات في هذه القناة]]></phrase>
 		<phrase name="cant_edit_in_simple_search_form" date="1349735740" username="vBulletin" version="5.0.0 Beta 15"><![CDATA[لا يمكن تحرير معايير البحث باستخدام نموذج البحث البسيط.]]></phrase>
 		<phrase name="capitalize" date="1440622769" username="vBulletin" version="5.1.10 Alpha 3"><![CDATA[الكتابة بالأحرف الكبيرة]]></phrase>
-		<phrase name="caps_lock_is_on" date="1784660832" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Caps Lock is on!]]></phrase>
+		<phrase name="caps_lock_is_on" date="1784660832" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[مفتاح Caps Lock مفعّل!]]></phrase>
 		<phrase name="categories" date="1226620352" version="4.0.0 Alpha 1"><![CDATA[الفئات]]></phrase>
 		<phrase name="category" date="1380756659" username="vBulletin" version="5.1.0 Alpha 2"><![CDATA[الفئة]]></phrase>
 		<phrase name="center" date="1461788510" username="vBulletin" version="5.2.3 Alpha 1"><![CDATA[مركز]]></phrase>
@@ -6873,10 +6873,10 @@ Registration is free unless otherwise specified and offers some أوll of the fo
 		<phrase name="errors" date="1190904785" username="vBulletin" version="3.7.0 Beta 1"><![CDATA[أخطاء]]></phrase>
 		<phrase name="errors_occurred_when_submitted" date="1345048089" version="5.0.0 Alpha 35"><![CDATA[حدثت الأخطاء التالية أثناء عملية الإرسال الخاصة بك]]></phrase>
 		<phrase name="event"><![CDATA[الحدث]]></phrase>
-		<phrase name="event_dst_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Apply a daylight savings (+1 hour) adjustment to the selected timezone when interpreting the event times. This reflects DST as of when the event is entered.]]></phrase>
-		<phrase name="event_dst_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Daylight Savings]]></phrase>
-		<phrase name="event_timezone_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[The timezone the start and end times are entered in. Event times are always displayed in each viewer's own timezone.]]></phrase>
-		<phrase name="event_timezone_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Timezone]]></phrase>
+		<phrase name="event_dst_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[تطبيق تعديل التوقيت الصيفي (+1 ساعة) على المنطقة الزمنية المحددة عند حساب أوقات الحدث. يعكس هذا التوقيت الصيفي وقت إدخال الحدث.]]></phrase>
+		<phrase name="event_dst_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[التوقيت الصيفي]]></phrase>
+		<phrase name="event_timezone_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[المنطقة الزمنية التي تم إدخال أوقات البدء والانتهاء بها. يتم عرض أوقات الحدث دائماً وفق المنطقة الزمنية لكل زائر.]]></phrase>
+		<phrase name="event_timezone_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[المنطقة الزمنية]]></phrase>
 		<phrase name="events_only" date="1482346895" username="vBulletin" version="5.2.6 Alpha 5"><![CDATA[الأحداث فقط]]></phrase>
 		<phrase name="events_per_month" date="1487780656" username="vBulletin" version="5.3.0 Alpha 1"><![CDATA[الحد الأقصى للأحداث في الشهر]]></phrase>
 		<phrase name="eventstartdate" date="1489444158" username="vBulletin" version="5.3.0 Beta 1"><![CDATA[بدء الحدث]]></phrase>
@@ -7023,7 +7023,7 @@ Registration is free unless otherwise specified and offers some أوll of the fo
 		<phrase name="global_section_notice" date="1585862396" username="vBulletin" version="5.6.2 Alpha 1"><![CDATA[القسم العام &mdash; ستؤثر التغييرات التي تم إجراؤها على الوحدات في هذا القسم على جميع الصفحات]]></phrase>
 		<phrase name="go"><![CDATA[انتقال]]></phrase>
 		<phrase name="go_back"><![CDATA[رجوع]]></phrase>
-		<phrase name="go_to_block_pm_list" date="1789174120" username="vBulletin" version="6.2.4 Alpha 4"><![CDATA[Go to Block PM List]]></phrase>
+		<phrase name="go_to_block_pm_list" date="1789174120" username="vBulletin" version="6.2.4 Alpha 4"><![CDATA[الانتقال إلى قائمة حظر الرسائل الخاصة]]></phrase>
 		<phrase name="go_to_ellipsis" date="1424889585" username="vBulletin" version="5.1.7 Alpha 3"><![CDATA[انتقال إلى...]]></phrase>
 		<phrase name="go_to_first_new_post"><![CDATA[انتقال إلى أول مشاركة جديدة]]></phrase>
 		<phrase name="go_to_ignore_list" date="1318428672" version="5.0.0 Alpha 25"><![CDATA[انتقال إلى قائمة التجاهل]]></phrase>
@@ -7709,7 +7709,7 @@ Points: {6}
 		<phrase name="please_enter_your_date_of_birth" date="1318423454" version="5.0.0 Alpha 7"><![CDATA[يُرجى إدخال تاريخ ميلادك]]></phrase>
 		<phrase name="please_enter_your_email_address" date="1343631361" version="5.0.0 Alpha 31"><![CDATA[يُرجى إدخال بريدك الإلكتروني. العنوان.]]></phrase>
 		<phrase name="please_enter_your_parent_or_guardians_email_address" date="1343631389" version="5.0.0 Alpha 31"><![CDATA[يُرجى إدخال عنوان البريد الإلكتروني لوالديك أو ولي أمرك.]]></phrase>
-		<phrase name="please_enter_your_reason_why_you_want_to_report_this_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Please enter your reason why you want to report this post. The report a post feature is ONLY to be used to report spam, advertising messages, and problematic (harassment, fighting, or rude) posts.]]></phrase>
+		<phrase name="please_enter_your_reason_why_you_want_to_report_this_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[يرجى إدخال سبب رغبتك في الإبلاغ عن هذه المشاركة. تُستخدم ميزة الإبلاغ فقط للإبلاغ عن البريد المزعج، الرسائل الإعلانية، والمشاركات المخالفة (المضايقة، الشجار، أو الإساءة).]]></phrase>
 		<phrase name="please_login_to_view_private_messages" date="1337640658" version="5.0.0 Alpha 27"><![CDATA[يُرجى تسجيل الدخول إلى حسابك لعرض رسائلك الخاصة.]]></phrase>
 		<phrase name="please_login_to_view_subscribed_posts" date="1323127182" version="5.0.0 Alpha 15"><![CDATA[يُرجى تسجيل الدخول إلى حسابك لعرض مشاركاتك المشتركة.]]></phrase>
 		<phrase name="please_provide_search_string" date="1323127229" version="5.0.0 Alpha 12"><![CDATA[يُرجى تقديم سلسلة بحث]]></phrase>
@@ -7945,8 +7945,8 @@ Points: {6}
 		<phrase name="reply_lower" date="1318334277" version="5.0.0 Alpha 7"><![CDATA[رد]]></phrase>
 		<phrase name="reply_prefix"><![CDATA[رد:]]></phrase>
 		<phrase name="reply_to" date="1322153920" version="5.0.0 Alpha 11"><![CDATA[رد على:]]></phrase>
-		<phrase name="report_a_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Report a Post]]></phrase>
-		<phrase name="reported_posts" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Reported Posts]]></phrase>
+		<phrase name="report_a_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[الإبلاغ عن مشاركة]]></phrase>
+		<phrase name="reported_posts" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[المشاركات المُبلَّغ عنها]]></phrase>
 		<phrase name="reports" date="1318330242" username="vBulletin" version="5.0.5 Alpha 2"><![CDATA[التقارير]]></phrase>
 		<phrase name="reputation"><![CDATA[السمعة]]></phrase>
 		<phrase name="requests" date="1318329803" version="5.0.0 Alpha 7"><![CDATA[الطلبات]]></phrase>
@@ -8090,7 +8090,7 @@ Warning: فقط قم بتمكين هذا الخيار لخلاصات RSS الت�
 		<phrase name="send_email_on_unapproved_post" date="1590168690" username="vBulletin" version="5.6.2 Alpha 4"><![CDATA[أرسل بريدًا إلكترونيًا على مشاركة غير معتمدة (يجب أن يكون الإشعار قيد التشغيل حتى يعمل البريد الإلكتروني)]]></phrase>
 		<phrase name="send_message_to_x" date="1522428280" username="vBulletin" version="5.4.2 Alpha 2"><![CDATA[أرسل رسالة إلى {1}]]></phrase>
 		<phrase name="send_report"><![CDATA[إرسال تقرير]]></phrase>
-		<phrase name="sending" date="1784235984" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Sending]]></phrase>
+		<phrase name="sending" date="1784235984" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[جارٍ الإرسال]]></phrase>
 		<phrase name="sent_follow_request" date="1322086204" version="5.0.0 Alpha 10"><![CDATA[تم إرسال طلب المتابعة الخاص بك.]]></phrase>
 		<phrase name="sent_follow_request_to_x" date="1320280989" version="5.0.0 Beta 11"><![CDATA[لقد أرسلت طلب متابعة إلى {1}]]></phrase>
 		<phrase name="sent_items"><![CDATA[العناصر المرسلة]]></phrase>
@@ -8431,8 +8431,8 @@ Warning: فقط قم بتمكين هذا الخيار لخلاصات RSS الت�
 		<phrase name="upload_attachments" date="1318501168" version="5.0.0 Alpha 7"><![CDATA[تحميل المرفقات]]></phrase>
 		<phrase name="upload_errors"><![CDATA[أخطاء التحميل]]></phrase>
 		<phrase name="upload_file_failed_php_error_x" date="1490113766" username="vBulletin" version="5.3.1 Alpha 2"><![CDATA[فشل التحميل. خطأ في تحميل PHP: {1}]]></phrase>
-		<phrase name="upload_file_failed_php_error_x_phplink" date="1566610530" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Upload failed with error code: {1} <br />
-<a href="https://www.php.net/manual/en/features.file-upload.errors.php" target="_blank">Please refer to PHP documentation for upload errors here.</a>]]></phrase>
+		<phrase name="upload_file_failed_php_error_x_phplink" date="1566610530" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[فشل الرفع برمز الخطأ: {1} <br />
+<a href="https://www.php.net/manual/en/features.file-upload.errors.php" target="_blank">يرجى الرجوع إلى وثائق PHP لأخطاء الرفع من هنا.</a>]]></phrase>
 		<phrase name="upload_from_url" date="1365188161" username="vBulletin" version="5.0.3 Alpha 1"><![CDATA[التحميل من URL]]></phrase>
 		<phrase name="upload_more" date="1318259095" version="5.0.0 Alpha 24"><![CDATA[تحميل المزيد]]></phrase>
 		<phrase name="upload_quota_exceeded_global" date="1490662566" username="vBulletin" version="5.3.1 Alpha 2"><![CDATA[فشل التحميل. لقد تجاوزت حصة التحميل للمنتدى البالغة {1} بمقدار {2}.]]></phrase>
@@ -8860,10 +8860,10 @@ Warning: فقط قم بتمكين هذا الخيار لخلاصات RSS الت�
 		<phrase name="x_replied_to_z" date="1636591951" username="vBulletin" version="5.6.6 Alpha 5"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{2}">{3}</a> تم الرد عليه <a href="{4}" class="b-post__stream-post-title starter">{5}</a>]]></phrase>
 		<phrase name="x_replies" date="1261155104" version="4.0.1"><![CDATA[{1} ردود]]></phrase>
 		<phrase name="x_reply" date="1325890984" version="5.0.0 Alpha 29"><![CDATA[{1} رد]]></phrase>
-		<phrase name="x_reported_a_comment_on_ys_reply_to_z" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{9}">{2}</a> reported a comment on <a href="{3}" class="user-profile reply" data-vbnamecard="{10}">{4}</a>'s <a href="{5}" class="reply-link">reply</a> to <a href="{7}" class="b-post__stream-post-title starter">{8}</a>]]></phrase>
-		<phrase name="x_reported_a_deleted_node" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{3}">{2}</a> reported a <span class="b-post__stream-post-title">[deleted node]</span>]]></phrase>
-		<phrase name="x_reported_a_reply_to_x" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a> reported a reply to <a href="{3}" class="b-post__stream-post-title starter">{4}</a>]]></phrase>
-		<phrase name="x_reported_a_topic_y" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a> reported a topic <a href="{3}" class="b-post__stream-post-title starter">{4}</a>]]></phrase>
+		<phrase name="x_reported_a_comment_on_ys_reply_to_z" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{9}">{2}</a> أبلغ عن تعليق على <a href="{5}" class="reply-link">رد</a> <a href="{3}" class="user-profile reply" data-vbnamecard="{10}">{4}</a> على <a href="{7}" class="b-post__stream-post-title starter">{8}</a>]]></phrase>
+		<phrase name="x_reported_a_deleted_node" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{3}">{2}</a> أبلغ عن <span class="b-post__stream-post-title">[عنصر محذوف]</span>]]></phrase>
+		<phrase name="x_reported_a_reply_to_x" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a> أبلغ عن رد على <a href="{3}" class="b-post__stream-post-title starter">{4}</a>]]></phrase>
+		<phrase name="x_reported_a_topic_y" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a> أبلغ عن موضوع <a href="{3}" class="b-post__stream-post-title starter">{4}</a>]]></phrase>
 		<phrase name="x_responses_lower" date="1395864607" username="vBulletin" version="5.1.2 Alpha 1"><![CDATA[{1} ردود]]></phrase>
 		<phrase name="x_result_in_y_seconds" date="1367854933" username="vBulletin" version="5.0.3 Alpha 3"><![CDATA[{1} تؤدي إلى {2} ثانية.]]></phrase>
 		<phrase name="x_results" date="1325890984" version="5.0.0 Alpha 20"><![CDATA[<span class="count"></span> النتائج]]></phrase>
@@ -10495,7 +10495,7 @@ We apologize fأوny inconvenience this may cause and appreciate your understand
 		<phrase name="background_image" date="1489712170" username="vBulletin" version="5.3.1 Alpha 1"><![CDATA[صورة الخلفية (على سبيل المثال، <b>url(<i>image.png</i>)</b>)]]></phrase>
 		<phrase name="background_position_x" date="1255985926" version="4.0.0 Alpha 6"><![CDATA[الإزاحة الأفقية لصورة الخلفية]]></phrase>
 		<phrase name="background_position_y" date="1255985894" version="4.0.0 Alpha 6"><![CDATA[الإزاحة العمودية لصورة الخلفية]]></phrase>
-		<phrase name="background_size" date="1792540019" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[Background Image Size]]></phrase>
+		<phrase name="background_size" date="1792540019" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[حجم صورة الخلفية]]></phrase>
 		<phrase name="background_repeat" date="1238085759" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[تكرار الخلفية]]></phrase>
 		<phrase name="blink" date="1238085768" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[وميض]]></phrase>
 		<phrase name="bold_gstyle" date="1238085778" username="vBulletin" version="5.0.0 Alpha 8"><![CDATA[غامق]]></phrase>
@@ -12992,9 +12992,9 @@ Separate multiple tags with commas.  If left blank the system will attempt to ma
 		<phrase name="setting_allowedreferrers_title"><![CDATA[القائمة البيضاء لنشر المُحيل]]></phrase>
 		<phrase name="setting_allowhtml_desc" date="1195216727" username="vBulletin" version="3.7.0 Beta 1"><![CDATA[السماح للمستخدمين بتضمين تعليمات HTML البرمجية الأولية في مناطق غير خاصة بالمنتدى؟<br />(<b>لا يوصى بذلك بشدة.</b>)]]></phrase>
 		<phrase name="setting_allowhtml_title" date="1195216727" username="vBulletin" version="3.7.0 Beta 1"><![CDATA[السماح بـ HTML في مناطق غير خاصة بالمنتدى]]></phrase>
-		<phrase name="setting_allowkeepbannedemail_desc" date="1782327462" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Allows a user to keep an email address that was valid at the time it was entered but was subsequently banned.  If this is not enabled the user will be not be allowed to save any account information until they change their email address to a valid value.  This can cause some features to stop working for that user until it is resolved.
+		<phrase name="setting_allowkeepbannedemail_desc" date="1782327462" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[يسمح للمستخدم بالاحتفاظ بعنوان بريد إلكتروني كان صالحاً وقت إدخاله ولكنه حُظر لاحقاً. إذا لم يتم تفعيل هذا الخيار، فلن يُسمح للمستخدم بحفظ أي معلومات في حسابه حتى يغيّر بريده الإلكتروني إلى عنوان صالح. قد يؤدي ذلك إلى توقف بعض الميزات لهذا المستخدم حتى يتم حل المشكلة.
 <br><br>
-Enabling this allows allows the admin to make exception to banned emails in the admincp and have the user's operate normally.]]></phrase>
+تفعيل هذا الخيار يتيح للمدير عمل استثناءات للبريد الإلكتروني المحظور من لوحة التحكم ليواصل المستخدم استخدام المنتدى بشكل طبيعي.]]></phrase>
 		<phrase name="setting_allowkeepbannedemail_title" date="1782327462" username="vBulletin" version="6.2.2"><![CDATA[السماح للمستخدم بالاحتفاظ بعناوين البريد الإلكتروني المحظورة]]></phrase>
 		<phrase name="setting_allowmultiregs_desc"><![CDATA[في العادة، سيمنع vBulletin المستخدمين من التسجيل للحصول على أسماء متعددة عن طريق التحقق من ملف تعريف الارتباط على جهاز المستخدم. إذا كان موجودًا، فلا يجوز للمستخدم الاشتراك للحصول على أسماء إضافية. <b>ملاحظة</b>: هذا لا يمنع المستخدمين من تسجيل الخروج ثم تسجيل حسابات جديدة.<br />
 <br />
@@ -13040,10 +13040,10 @@ Enabling this allows allows the admin to make exception to banned emails in the 
 
 افصل بين كل كلمة بمسافة.]]></phrase>
 		<phrase name="setting_badwords_title"><![CDATA[الكلمات التي سيتم استبعادها من البحث]]></phrase>
-		<phrase name="setting_bandisposableemails_desc" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Ban emails from disposable domains. 
+		<phrase name="setting_bandisposableemails_desc" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[حظر رسائل البريد الإلكتروني من النطاقات المؤقتة. 
 <br><br>
-Use a list of known disposable email domains to ban emails automatically.  These domains are associated with spam and other undesirable users.  This will follow the "Enable Banning Options" and " Keep Banned Email" settings.]]></phrase>
-		<phrase name="setting_bandisposableemails_title" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Ban Disposable Emails]]></phrase>
+استخدام قائمة بنطاقات البريد الإلكتروني المؤقتة المعروفة لحظرها تلقائياً. ترتبط هذه النطاقات بالبريد المزعج والمستخدمين غير المرغوب فيهم. سيتبع هذا الخيار إعدادات "تفعيل خيارات الحظر" و"الاحتفاظ بالبريد الإلكتروني المحظور".]]></phrase>
+		<phrase name="setting_bandisposableemails_title" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[حظر البريد الإلكتروني المؤقت]]></phrase>
 		<phrase name="setting_banemail_desc" date="1239102304" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[قوائم حظر عناوين البريد الإلكتروني: يمكنك منع أي عناوين بريد إلكتروني من التسجيل والنشر. اكتب عنوان البريد الإلكتروني بالكامل (user@example.com)، أو استخدم عنوان بريد إلكتروني جزئيًا (كما في @example.com).<br />
 <br />
 لاحظ أن عناوين البريد الإلكتروني الجزئية تتم مطابقتها من <em>نهاية</em> العنوان ما لم تقم بتمكين "حظر البريد الإلكتروني العدواني" أدناه. وبالتالي، إذا حظرت @example.com، فسوف تحظر user@example.com، ولكن إذا حظرت @example، <em>لن</em> يتم حظر هذا المستخدم. إذا قمت بتمكين "الحظر العدواني للبريد الإلكتروني"، فسيتم حظر user@example.com بواسطة @example.<br />
@@ -13283,8 +13283,8 @@ Use a list of known disposable email domains to ban emails automatically.  These
 <p class="header">مايكروسوفت</p>
 <p>البريد الإلكتروني لـ Microsoft باستخدام مصادقة SMTP وOAuth</p>]]></phrase>
 		<phrase name="setting_email_type_title" date="1758319074" username="vBulletin" version="6.1.5 Alpha 3"><![CDATA[موفر البريد الإلكتروني]]></phrase>
-		<phrase name="setting_emailfloodtime_desc" date="1781134382" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[Time in seconds that must elapse between emails sent by a user.  This does not affect emails send as a side effect of user actions such as notifications or does it apply to Admins.  Currently only the "contact us" emails are affected.  
-<br /><br />Set to 0 to disable.]]></phrase>
+		<phrase name="setting_emailfloodtime_desc" date="1781134382" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[الوقت بالثواني الذي يجب أن ينقضي بين رسائل البريد الإلكتروني التي يرسلها المستخدم. لا يؤثر هذا على الرسائل المرسلة تلقائياً نتيجة إجراءات المستخدم مثل الإشعارات ولا ينطبق على المديرين. حالياً تتأثر رسائل "اتصل بنا" فقط.
+<br /><br />اضبط على 0 للتعطيل.]]></phrase>
 		<phrase name="setting_emailfloodtime_title" date="1199365182" username="vBulletin" version="3.7.0 Beta 4"><![CDATA[التحقق من تدفق البريد الإلكتروني]]></phrase>
 		<phrase name="setting_emailpreview_desc" date="1663892197" username="vBulletin" version="5.7.1 Alpha 4"><![CDATA[يسمح لك هذا الإعداد بتحديد عدد أحرف المشاركة التي سيتم عرضها في رسائل البريد الإلكتروني.<br />
 <br />
@@ -14204,9 +14204,9 @@ Enabling this feature or changing the configuration won't take effect until the 
 		<phrase name="setting_vb_antispam_sfs_username_title" date="1361318604" username="vBulletin" version="5.0.1 Alpha 2"><![CDATA[أوقف التحقق من اسم المستخدم غير المرغوب فيه في المنتدى]]></phrase>
 		<phrase name="setting_vb_antispam_type_desc" date="1361408887" username="vBulletin" version="5.0.1 Alpha 2"><![CDATA[يمكّن خدمة Akismet لفحص المحتوى المنشور في المنتدى. يجب إدخال مفتاح واجهة برمجة التطبيقات (API) المقابل للخدمة.]]></phrase>
 		<phrase name="setting_vb_antispam_type_title" date="1361408887" username="vBulletin" version="5.0.1 Alpha 2"><![CDATA[خدمة Akismet لمكافحة البريد العشوائي]]></phrase>
-		<phrase name="setting_verifyemail_desc"><![CDATA[If you set this option to 'Yes' new members will not be allowed to post messages until they visit a link that is sent to them in an email when they sign up.<br />
+		<phrase name="setting_verifyemail_desc"><![CDATA[إذا ضبطت هذا الخيار على 'نعم' فلن يُسمح للأعضاء الجدد بالمشاركة حتى يزوروا رابطاً يُرسل إليهم عبر البريد الإلكتروني عند التسجيل.<br />
 <br />
-If a user's account is not activated by the user visiting the link, it will remain in the 'Users Awaiting Email Confirmation' usergroup.]]></phrase>
+إذا لم يتم تفعيل حساب العضو بزيارة الرابط، فسيبقى في مجموعة 'الأعضاء بانتظار تأكيد البريد الإلكتروني'.]]></phrase>
 		<phrase name="setting_verifyemail_title" date="1358188434" username="vBulletin" version="5.0.0 Beta 27"><![CDATA[التحقق من عنوان البريد الإلكتروني في التسجيل]]></phrase>
 		<phrase name="setting_viewattachedimages_desc" date="1440179594" username="vBulletin" version="5.1.10 Alpha 2"><![CDATA[يؤثر فقط على مربع "الملفات المرفقة".<br /><br />
 إذا تم تمكين الصور المصغرة، فيجب تمكين إنشاء الصور المصغرة في الخيار التالي.<br /><br />اضبط هذا على "لا" إذا كنت تريد الحفاظ على النطاق الترددي أو موارد معالج الخادم.]]></phrase>

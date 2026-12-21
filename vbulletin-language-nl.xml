@@ -754,7 +754,7 @@ Dit kan worden gedaan terwijl het forum online is.]]></phrase>
 		<phrase name="api_disabled_options" date="1443624365" username="vBulletin" version="5.1.11 Alpha 2"><![CDATA[<b>Waarschuwing:</b> vBulletin API is momenteel wereldwijd uitgeschakeld in je instellingen. Om vBulletin API goed te laten werken, moet je <a href="admincp/options.php?do=options&amp;dogroup=api">het API-systeem inschakelen</a>.]]></phrase>
 		<phrase name="api_key" date="1286978476" version="4.0.9"><![CDATA[API-sleutel]]></phrase>
 		<phrase name="api_key_description" date="1286982906" version="4.0.9"><![CDATA[De API-sleutel is bedoeld voor clients om te verbinden met je vBulletin. Je moet deze verstrekken aan client-uitgevers.]]></phrase>
-		<phrase name="api_key_empty" date="1286982326" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[You don't have an API key generated yet. Please click the following button to generate one. The API key is required for clients to connect to the forum.]]></phrase>
+		<phrase name="api_key_empty" date="1286982326" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Je hebt nog geen API-sleutel gegenereerd. Klik op de onderstaande knop om er een te genereren. De API-sleutel is vereist voor clients om verbinding te maken met het forum.]]></phrase>
 		<phrase name="api_log" date="1288620438" version="4.0.9"><![CDATA[API-logboek]]></phrase>
 		<phrase name="api_stats" date="1288763498" version="4.0.9"><![CDATA[API-statistieken]]></phrase>
 		<phrase name="are_you_sure_allow_domains" date="1737059539" username="vBulletin" version="6.1.1 Alpha 2"><![CDATA[Weet je zeker dat je de volgende domeinen wilt toestaan?]]></phrase>
@@ -825,7 +825,7 @@ Volledig wordt normaal gerenderd.]]></phrase>
 		<phrase name="confirm_deletion_x"><![CDATA[Verwijderen bevestigen: <span class="normal">{1}</span>]]></phrase>
 		<phrase name="confirm_domain_access_changes" date="1737056151" username="vBulletin" version="6.1.1 Alpha 2"><![CDATA[Domeintoegangswijzigingen bevestigen]]></phrase>
 		<phrase name="confirm_domain_delete" date="1737055288" username="vBulletin" version="6.1.1 Alpha 2"><![CDATA[Domein verwijderen bevestigen]]></phrase>
-		<phrase name="confirm_regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[<b>Warning:</b> Regenerating the API key will cause existing API clients to stop working until they are updated with the new key. <br/><br/>This action cannot be undone. <br/><br/>Are you sure you want to regenerate the API key?]]></phrase>
+		<phrase name="confirm_regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[<b>Waarschuwing:</b> het opnieuw genereren van de API-sleutel zorgt ervoor dat bestaande API-clients stoppen met werken totdat ze zijn bijgewerkt met de nieuwe sleutel. <br/><br/>Deze actie kan niet ongedaan worden gemaakt. <br/><br/>Weet je zeker dat je de API-sleutel opnieuw wilt genereren?]]></phrase>
 		<phrase name="continue"><![CDATA[Doorgaan]]></phrase>
 		<phrase name="control_panel_log"><![CDATA[Beheerderspaneellogboek]]></phrase>
 		<phrase name="controls"><![CDATA[Bedieningselementen]]></phrase>
@@ -1040,7 +1040,7 @@ Alfanumerieke tekens en spaties worden aanbevolen, aangezien het label vaak word
 		<phrase name="rebuild_style_information"><![CDATA[Stijlinformatie opnieuw opbouwen]]></phrase>
 		<phrase name="referrals_by_user" date="1584636229" username="vBulletin" version="5.6.1 Alpha 4"><![CDATA[Verwijzingen per gebruiker]]></phrase>
 		<phrase name="referrals_for_time_period" date="1584636255" username="vBulletin" version="5.6.1 Alpha 4"><![CDATA[Verwijzingen voor tijdsperiode]]></phrase>
-		<phrase name="regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Regenerate Key]]></phrase>
+		<phrase name="regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Sleutel opnieuw genereren]]></phrase>
 		<phrase name="remove_sitemap_session" date="1232124527" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[Sitemap-sessie verwijderen]]></phrase>
 		<phrase name="repeat_process"><![CDATA[Proces herhalen]]></phrase>
 		<phrase name="replace_with_text"><![CDATA[Vervangen door tekst]]></phrase>
@@ -1238,7 +1238,7 @@ Ga naar de opties <a href="admincp/options.php?do=options&amp;dogroup=address">h
 		<phrase name="duplicate_permissions" date="1213891230" version="3.8.0 Alpha 1"><![CDATA[Dubbele rechten]]></phrase>
 		<phrase name="email_manager" date="1756161333" username="vBulletin" version="6.1.5 Alpha 3"><![CDATA[E-mailbeheer]]></phrase>
 		<phrase name="engineering" date="1260572595" version="4.0.0 Release Candidate 2"><![CDATA[Engineering]]></phrase>
-		<phrase name="enter_administrator_notes" date="1790286592" username="vBulletin" version="6.2.5 Alpha 1"><![CDATA[Enter Administrator Notes]]></phrase>
+		<phrase name="enter_administrator_notes" date="1790286592" username="vBulletin" version="6.2.5 Alpha 1"><![CDATA[Beheerdersnotities invoeren]]></phrase>
 		<phrase name="event_highlights_gcphome" date="1577464206" username="vBulletin" version="5.5.7 Alpha 2"><![CDATA[Evenementenoverzicht]]></phrase>
 		<phrase name="expand_group"><![CDATA[Groep uitvouwen]]></phrase>
 		<phrase name="externallogin" date="1524531372" username="vBulletin" version="5.4.2 Alpha 4"><![CDATA[Login van derde partij]]></phrase>
@@ -1326,7 +1326,7 @@ Ga naar de opties <a href="admincp/options.php?do=options&amp;dogroup=address">h
 		<phrase name="search_social_groups_gcphome" date="1215700563" version="5.0.0 Alpha 8"><![CDATA[Groepen zoeken]]></phrase>
 		<phrase name="search_terms_len_x_y" date="1588008004" username="vBulletin" version="5.6.2 Alpha 3"><![CDATA[Opmerking: Alleen termen tussen {1} en {2} tekens (inclusief) worden door MySQL gevonden.]]></phrase>
 		<phrase name="search_type_gcphome" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[Zoektype]]></phrase>
-		<phrase name="send_email_to_users" date="1784141046" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Send Messages to Users]]></phrase>
+		<phrase name="send_email_to_users" date="1784141046" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Berichten naar gebruikers verzenden]]></phrase>
 		<phrase name="server_load_averages"><![CDATA[Serverbelasting]]></phrase>
 		<phrase name="server_stats" date="1728926678" username="vBulletin" version="6.0.8 Alpha 4"><![CDATA[Serverstatistieken]]></phrase>
 		<phrase name="server_type"><![CDATA[Servertype]]></phrase>
@@ -1335,7 +1335,7 @@ Ga naar de opties <a href="admincp/options.php?do=options&amp;dogroup=address">h
 		<phrase name="smilie_manager_gcphome" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[Smileybeheer]]></phrase>
 		<phrase name="social_group_categories_gcphome" date="1215700592" version="5.0.0 Alpha 8"><![CDATA[Groepscategorieën]]></phrase>
 		<phrase name="social_groups_gcphome" date="1592342294" username="vBulletin" version="5.6.3 Alpha 2"><![CDATA[Groepen]]></phrase>
-		<phrase name="spam_management_gcphome" date="1361404806" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[Spam Management]]></phrase>
+		<phrase name="spam_management_gcphome" date="1361404806" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[Spambeheer]]></phrase>
 		<phrase name="special_thanks_and_contributions" date="1383769043" username="vBulletin" version="5.1.0 Alpha 4"><![CDATA[Met speciale dank aan]]></phrase>
 		<phrase name="statistics_and_logs"><![CDATA[Statistieken &amp; Logboeken]]></phrase>
 		<phrase name="style_manager_gcphome" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[Stijlbeheer]]></phrase>
@@ -1716,7 +1716,7 @@ Deze locatie komt overeen met alle gebruikers, ongeacht het resultaat dat door d
 		<phrase name="can_upload_sig_img" date="1142519066" version="3.6.0 Beta 1"><![CDATA[Kan afbeeldingen uploaden voor handtekening]]></phrase>
 		<phrase name="can_use_all_maintenance" date="1380576779" username="vBulletin" version="5.1.0 Alpha 2"><![CDATA[Kan alle onderhoudshulpmiddelen gebruiken]]></phrase>
 		<phrase name="can_use_animated_channel_icon" date="1358374728" username="vBulletin" version="5.0.0 Beta 27"><![CDATA[Kan geanimeerde kanaalpictogrammen uploaden]]></phrase>
-		<phrase name="can_use_bookmarks" date="1781043286" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[Can Use Bookmarks]]></phrase>
+		<phrase name="can_use_bookmarks" date="1781043286" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[Kan bladwijzers gebruiken]]></phrase>
 		<phrase name="can_use_custom_title"><![CDATA[Kan aangepaste titel gebruiken]]></phrase>
 		<phrase name="can_use_displayname" date="1726072893" username="vBulletin" version="6.0.8 Alpha 2"><![CDATA[Kan weergavenaam bewerken]]></phrase>
 		<phrase name="can_use_email_to_friend" date="1358209174" version="5.0.0 Beta 27"><![CDATA[Kan E-mail naar vriend gebruiken]]></phrase>
@@ -1978,7 +1978,7 @@ Als u de overdracht van de groepen van deze gebruiker aan uzelf wilt erzorgen zo
 		<phrase name="edit_user"><![CDATA[Gebruiker bewerken]]></phrase>
 		<phrase name="email_options"><![CDATA[E-mailopties]]></phrase>
 		<phrase name="email_password_reminder_to_user"><![CDATA[Wachtwoordherinnering e-mailen naar gebruiker]]></phrase>
-		<phrase name="email_to_send_at_once_gcpuser" date="1784141107" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Messages to send at once:]]></phrase>
+		<phrase name="email_to_send_at_once_gcpuser" date="1784141107" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Berichten per keer verzenden:]]></phrase>
 		<phrase name="email_will_be_sent_in_user_specified_language"><![CDATA[Opmerking: De e-mail wordt verzonden in de taal die de gebruiker in zijn of haar profiel heeft geselecteerd.]]></phrase>
 		<phrase name="enter_image_url_gcpuser" date="1150468466" username="vBulletin" version="5.0.0 Alpha 8"><![CDATA[Voer de URL van uw afbeelding in:]]></phrase>
 		<phrase name="external_connections" date="1268247025" version="4.0.4"><![CDATA[Externe verbindingen]]></phrase>
@@ -2045,12 +2045,12 @@ Eventuele moderatierechten die de brongebruiker had, worden niet overgedragen.<b
 In het bericht kunt u $userid, $username, $email, $activateid en $activatelink gebruiken.<br /><br />$activateid is het activatienummer dat de gebruiker moet gebruiken om zijn/haar account te activeren. $activatelink is de URL die een gebruiker moet bezoeken om te worden geactiveerd. <i>Opmerking: Deze zijn alleen gedefinieerd voor gebruikers in de groep "Gebruikers die wachten op e-mailbevestiging".</i><br /><br /><b>Opmerking:</b> u kunt geen wachtwoorden verzenden via dit formulier omdat deze zijn versleuteld in de database. Link in plaats daarvan naar het formulier 'wachtwoord vergeten'.</dfn>]]></phrase>
 		<phrase name="message_invite_email" date="1572904833" username="vBulletin" version="5.5.6 Alpha 3"><![CDATA[Bericht <dfn>U kunt de volgende speciale variabelen in de tekst opnemen: <code>&#123;email&#125;</code>, <code>&#123;sitename&#125;</code>, <code>&#123;registerurl&#125;</code>, <code>&#123;helpurl&#125;</code>, <code>&#123;contacturl&#125;</code>, <code>&#123;homeurl&#125;</code>, <code>&#123;date&#125;</code>.</dfn>]]></phrase>
 		<phrase name="message_pm" date="1784235852" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[<details open>
-<summary>Message:</summary>
-<p>To format your outgoing private message, you may use BBCODE syntax.</p>
-<p>In the message, you may use $userid, $username, and $email</p>
+<summary>Bericht:</summary>
+<p>Om je uitgaande privébericht op te maken, kun je BBCODE-syntaxis gebruiken.</p>
+<p>In het bericht kun je $userid, $username en $email gebruiken</p>
 </details>
 ]]></phrase>
-		<phrase name="message_type" date="1784063748" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Message Type]]></phrase>
+		<phrase name="message_type" date="1784063748" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Berichttype]]></phrase>
 		<phrase name="moderate_followers_gcpuser" date="1320280989" version="5.0.0 Alpha 23"><![CDATA[Abonneeverzoek inschakelen]]></phrase>
 		<phrase name="move_user_to_usergroup_gcpuser" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[Gebruiker verplaatsen naar gebruikersgroep]]></phrase>
 		<phrase name="moved_users_successfully" date="1481329774" username="vBulletin" version="5.2.6 Alpha 4"><![CDATA[Gebruikers succesvol verplaatst]]></phrase>
@@ -2109,7 +2109,7 @@ In het bericht kunt u $userid, $username, $email, $activateid en $activatelink g
 		<phrase name="starting_at_result"><![CDATA[Beginnen bij resultaat]]></phrase>
 		<phrase name="successfully_reset_mfa" date="1488849164" username="vBulletin" version="5.3.0 Beta 1"><![CDATA[Tweestapsverificatie succesvol gereset]]></phrase>
 		<phrase name="test"><![CDATA[Test]]></phrase>
-		<phrase name="test_email_only" date="1784157966" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[<details open><summary>Test Message Only?</summary><dfn>(Will not send any messages out)</dfn></details>]]></phrase>
+		<phrase name="test_email_only" date="1784157966" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[<details open><summary>Alleen testbericht?</summary><dfn>(Er worden geen berichten verzonden)</dfn></details>]]></phrase>
 		<phrase name="text_to_separate_addresses_by"><![CDATA[Tekst om adressen van elkaar te scheiden:<dfn>Standaard is dit een spatie, maar u kunt ook CSV (gebruik in dit geval een komma) of CSV met aanhalingstekens (gebruik in dit geval: ",", inclusief de aanhalingstekens) genereren; beide zijn mogelijk.</dfn>]]></phrase>
 		<phrase name="there_are_no_changes_to_revert" date="1343341489" version="5.0.0 Alpha 31"><![CDATA[Er zijn geen wijzigingen om terug te draaien]]></phrase>
 		<phrase name="there_are_no_changes_to_save" date="1343341489" version="5.0.0 Alpha 31"><![CDATA[Er zijn geen wijzigingen om op te slaan]]></phrase>
@@ -2520,7 +2520,7 @@ Als een afbeelding niet wordt weergegeven of een onjuiste transformatie heeft, w
 		<phrase name="open_basedir_in_effect"><![CDATA[De instelling <b>open_basedir</b> van PHP is ingesteld op {1}. Het geüploade bestand is buiten deze map opgeslagen en is niet leesbaar. U moet contact opnemen met uw host en vragen om <b>upload_tmp_dir</b> in te stellen op een map binnen {1}. Merk op dat PHP deze map moet kunnen lezen en beschrijven.]]></phrase>
 		<phrase name="pass"><![CDATA[Geslaagd]]></phrase>
 		<phrase name="payment_api_tests" date="1147366109" username="vBulletin" version="3.6.0 Beta 1"><![CDATA[Betaal-API-tests]]></phrase>
-		<phrase name="pertinent_php_settings" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Pertinent PHP Settings]]></phrase>
+		<phrase name="pertinent_php_settings" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Relevante PHP-instellingen]]></phrase>
 		<phrase name="problematic_server_modules" date="1203957445" username="vBulletin" version="3.7.0 Beta 6"><![CDATA[Problematische webservermodules]]></phrase>
 		<phrase name="problematic_server_modules_explained" date="1203957591" username="vBulletin" version="3.7.0 Beta 6"><![CDATA[Sommige servermodules kunnen asymptomatische problemen veroorzaken met vBulletin, deze diagnose helpt bij het identificeren of de modules zijn geïnstalleerd.]]></phrase>
 		<phrase name="replyto_email" date="1756162965" username="vBulletin" version="6.1.5 Alpha 3"><![CDATA[Antwoord-e-mailadres]]></phrase>
@@ -2562,7 +2562,7 @@ Nog een enkel regeleinde.<br />
 <br />
 Als de bovenstaande regels er correct uitzien, bent u klaar. De e-mailfuncties op uw server zijn correct ingesteld.<br />
 Als deze e-mail op één regel wordt weergegeven of als u HTML-tags als platte tekst ziet, is er mogelijk een configuratiefout met uw mailserver. Zorg ervoor dat deze correct is geconfigureerd.]]></phrase>
-		<phrase name="vbulletin_email_test_withf" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[vBulletin Email Test (With -f Parameter)]]></phrase>
+		<phrase name="vbulletin_email_test_withf" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[vBulletin e-mailtest (met -f parameter)]]></phrase>
 		<phrase name="verify_following_manifests" date="1649985846" username="vBulletin" version="5.6.9 Alpha 1"><![CDATA[<span class="warning-red">BELANGRIJK:</span> Voordat u doorgaat, moet u ervoor zorgen dat u de volgende manifestbestanden herkent en dat de manifesten geldig zijn:
 {1}
 Om veiligheidsredenen mogen deze manifestbestanden niet schrijfbaar zijn door de webserver. Als dat wel zo is, zorg er dan voor dat u elk bestand inspecteert, aangezien deze kwaadaardige code of gegevens kunnen bevatten.]]></phrase>
@@ -3546,7 +3546,7 @@ Fouten:<br>
 		<phrase name="error_in_template_x_y"><![CDATA[De volgende fout is opgetreden bij het evalueren van sjabloon '{1}':<br />{2}<br />Dit wordt waarschijnlijk veroorzaakt door een onjuiste voorwaardelijke instructie.]]></phrase>
 		<phrase name="error_invalid_currency_symbols" date="1553644832" username="vBulletin" version="5.5.2 Alpha 3"><![CDATA[Elke valuta moet op één regel staan in het formaat "code|symbool", bijvoorbeeld "usd|US$". Regel {1} met tekst '{2}' is onjuist.]]></phrase>
 		<phrase name="error_invalid_facebook_session" date="1412099045" username="vBulletin" version="5.1.5 Alpha 2"><![CDATA[Het Facebook-autorisatietoken is niet geldig.]]></phrase>
-		<phrase name="error_loading_dialog_form" date="1791400907" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[That action could not be completed. Please try again.]]></phrase>
+		<phrase name="error_loading_dialog_form" date="1791400907" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Die actie kon niet worden voltooid. Probeer het opnieuw.]]></phrase>
 		<phrase name="error_loading_editor" date="1318504413" version="5.0.0 Alpha 7"><![CDATA[Fout bij het laden van de editor.]]></phrase>
 		<phrase name="error_loading_humanverify_form" date="1438958470" username="vBulletin" version="5.1.10 Alpha 1"><![CDATA[Fout bij het laden van het formulier voor menselijke verificatie]]></phrase>
 		<phrase name="error_loading_preview" date="1348525964" version="5.0.0 Beta 12"><![CDATA[Fout bij laden van voorbeeld]]></phrase>
@@ -3702,7 +3702,7 @@ Dit kan problemen veroorzaken wanneer dit type afbeelding wordt geüpload.]]></p
 		<phrase name="invalid_infraction_usergroup" date="1150741401" username="vBulletin" version="3.6.0 Beta 3"><![CDATA[U kunt niet dezelfde puntendrempel vaker dan eens definiëren voor dezelfde gebruikersgroep. Inzendingen voor "Alle gebruikersgroepen" moeten een unieke puntendrempel hebben ten opzichte van alle andere inzendingen.]]></phrase>
 		<phrase name="invalid_language_specified"><![CDATA[Ongeldige taal opgegeven]]></phrase>
 		<phrase name="invalid_locale"><![CDATA[De locale '{1}' kon niet op deze server worden gevonden.]]></phrase>
-		<phrase name="invalid_math_expression" date="1783034945" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Invalid Math Expression: "{1}"]]></phrase>
+		<phrase name="invalid_math_expression" date="1783034945" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Ongeldige wiskundige uitdrukking: "{1}"]]></phrase>
 		<phrase name="invalid_message_recipient" date="1399335320" username="vBulletin" version="5.1.1 Release Candidate 1"><![CDATA[Ongeldige ontvanger van het bericht]]></phrase>
 		<phrase name="invalid_moderator_specified"><![CDATA[Ongeldige moderator opgegeven]]></phrase>
 		<phrase name="invalid_move_folder" date="1351191299" username="vBulletin" version="5.0.0 Beta 17"><![CDATA[Ongeldige map opgegeven om bericht(en) naar te verplaatsen.]]></phrase>
@@ -3965,7 +3965,7 @@ Ga terug en probeer het opnieuw.]]></phrase>
 		<phrase name="pmrecipturnedoff" date="1200500926" username="vBulletin" version="3.7.0 Beta 4"><![CDATA[{1} heeft ervoor gekozen om geen privéberichten te ontvangen of mag geen privéberichten ontvangen. Je kunt je bericht daarom niet naar deze persoon verzenden.<br />
 <br />
 Als je dit bericht naar meerdere ontvangers probeert te sturen, verwijder dan {1} uit de ontvangerslijst en verzend het bericht opnieuw.]]></phrase>
-		<phrase name="pms_sent_successfully" date="1784236424" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Private Messages Sent Successfully]]></phrase>
+		<phrase name="pms_sent_successfully" date="1784236424" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Privéberichten succesvol verzonden]]></phrase>
 		<phrase name="pmtoomanyrecipients"><![CDATA[Te veel ontvangers - je probeert te verzenden naar {1} gebruikers, maar je mag slechts naar {2} gebruikers verzenden.]]></phrase>
 		<phrase name="post_icon_path_existing_file_x" date="1471622534" username="vBulletin" version="5.2.4 Alpha 4"><![CDATA[Het padsegment voor het berichticoon {1} bestaat al en is een bestand. Kies een andere padnaam of laat het pad leeg om de standaardinstelling te gebruiken.]]></phrase>
 		<phrase name="postfloodcheck"><![CDATA[Dit forum vereist dat je {1} seconden wacht tussen berichten. Probeer het over {2} seconden opnieuw.]]></phrase>
@@ -5516,7 +5516,7 @@ De site heeft ook een <a href="search">Geavanceerd zoeken</a>. Je hebt toegang t
 		<phrase name="community_overview_gfaqtitle" date="1364328143" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[Algemene hulp]]></phrase>
 		<phrase name="content_advanced_gfaqtitle" date="1560294757" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[Geavanceerd bewerken (met BBCode)]]></phrase>
 		<phrase name="content_attachments_gfaqtitle" date="1369334332" username="vBulletin" version="5.0.3 Beta 1"><![CDATA[Hoe beheer ik bijlagen?]]></phrase>
-		<phrase name="content_flag_gfaqtitle" date="1364583389" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Reporting Inappropriate Content]]></phrase>
+		<phrase name="content_flag_gfaqtitle" date="1364583389" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Ongepaste inhoud melden]]></phrase>
 		<phrase name="content_links_gfaqtitle" date="1369334642" username="vBulletin" version="5.0.3 Beta 1"><![CDATA[Hoe deel ik links en video's?]]></phrase>
 		<phrase name="content_messages_gfaqtitle" date="1365772870" username="vBulletin" version="5.0.2 Beta 1"><![CDATA[Berichten sturen naar andere gebruikers]]></phrase>
 		<phrase name="content_overview_gfaqtitle" date="1364328194" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[Inhoud maken]]></phrase>
@@ -5621,7 +5621,7 @@ Dit heeft alleen invloed op kanalen waarbij 'Onderwerpen toestaan' is ingesteld 
 		<phrase name="days_after_topic_created" date="1741989266" username="vBulletin" version="6.1.2 Alpha 2"><![CDATA[X dagen nadat onderwerp is geplaatst]]></phrase>
 		<phrase name="deleted_channeltask_successfully" date="1741978569" username="vBulletin" version="6.1.2 Alpha 3"><![CDATA[Kanaaltaak succesvol verwijderd]]></phrase>
 		<phrase name="edit_channel_task" date="1741993892" username="vBulletin" version="6.1.2 Alpha 2"><![CDATA[Kanaaltaak bewerken]]></phrase>
-		<phrase name="expiring_redirect" date="1791313200" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[This redirect will expire]]></phrase>
+		<phrase name="expiring_redirect" date="1791313200" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Deze doorverwijzing verloopt]]></phrase>
 		<phrase name="from_the"><![CDATA[Vanaf de]]></phrase>
 		<phrase name="last_day"><![CDATA[Laatste dag]]></phrase>
 		<phrase name="last_year"><![CDATA[Afgelopen jaar]]></phrase>
@@ -5920,9 +5920,9 @@ U kunt op de knop "Adres" klikken om een nieuwe forumaankondiging toe te voegen.
 		<phrase name="bbcodes" date="1446211972" username="vBulletin" version="5.1.11 Alpha 2"><![CDATA[BBCodes]]></phrase>
 		<phrase name="bgfill_blur" date="1699661442" username="vBulletin" version="6.0.3 Alpha 1"><![CDATA[Vervagen]]></phrase>
 		<phrase name="bgfill_primary_color" date="1699661433" username="vBulletin" version="6.0.3 Alpha 1"><![CDATA[Primaire kleur]]></phrase>
-		<phrase name="birthday_sort_alphabetical" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Alphabetically]]></phrase>
-		<phrase name="birthday_sort_lastvisit" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Last Login Date]]></phrase>
-		<phrase name="birthday_sort_order" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Sort Order]]></phrase>
+		<phrase name="birthday_sort_alphabetical" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Alfabetisch]]></phrase>
+		<phrase name="birthday_sort_lastvisit" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Laatste inlogdatum]]></phrase>
+		<phrase name="birthday_sort_order" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Sorteervolgorde]]></phrase>
 		<phrase name="block_user" date="1363878436" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[Deze gebruiker ook verbannen]]></phrase>
 		<phrase name="blog_icon" date="1329924935" version="5.0.0 Alpha 19"><![CDATA[Blog-icoon]]></phrase>
 		<phrase name="blog_owner" date="1318502879" version="5.0.0 Alpha 31"><![CDATA[Blogeigenaar]]></phrase>
@@ -5981,7 +5981,7 @@ U kunt op de knop "Adres" klikken om een nieuwe forumaankondiging toe te voegen.
 		<phrase name="cannot_upload_attachments" date="1481931508" username="vBulletin" version="5.2.6 Alpha 5"><![CDATA[Je kunt geen bijlagen uploaden in dit kanaal]]></phrase>
 		<phrase name="cant_edit_in_simple_search_form" date="1349735740" username="vBulletin" version="5.0.0 Beta 15"><![CDATA[De zoekcriteria kunnen niet worden bewerkt met het eenvoudige zoekformulier.]]></phrase>
 		<phrase name="capitalize" date="1440622769" username="vBulletin" version="5.1.10 Alpha 3"><![CDATA[Beginhoofdletter]]></phrase>
-		<phrase name="caps_lock_is_on" date="1784660832" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Caps Lock is on!]]></phrase>
+		<phrase name="caps_lock_is_on" date="1784660832" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Caps Lock staat aan!]]></phrase>
 		<phrase name="categories" date="1226620352" version="4.0.0 Alpha 1"><![CDATA[Categorieën]]></phrase>
 		<phrase name="category" date="1380756659" username="vBulletin" version="5.1.0 Alpha 2"><![CDATA[Categorie]]></phrase>
 		<phrase name="center" date="1461788510" username="vBulletin" version="5.2.3 Alpha 1"><![CDATA[Centreren]]></phrase>
@@ -6834,10 +6834,10 @@ Let op: zorg ervoor dat geen enkele gebruiker momenteel een pagina aan het bewer
 		<phrase name="errors" date="1190904785" username="vBulletin" version="3.7.0 Beta 1"><![CDATA[Fouten]]></phrase>
 		<phrase name="errors_occurred_when_submitted" date="1345048089" version="5.0.0 Alpha 35"><![CDATA[De volgende fouten zijn opgetreden bij uw inzending]]></phrase>
 		<phrase name="event"><![CDATA[Evenement]]></phrase>
-		<phrase name="event_dst_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Apply a daylight savings (+1 hour) adjustment to the selected timezone when interpreting the event times. This reflects DST as of when the event is entered.]]></phrase>
-		<phrase name="event_dst_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Daylight Savings]]></phrase>
-		<phrase name="event_timezone_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[The timezone the start and end times are entered in. Event times are always displayed in each viewer's own timezone.]]></phrase>
-		<phrase name="event_timezone_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Timezone]]></phrase>
+		<phrase name="event_dst_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Pas een zomertijdcorrectie (+1 uur) toe op de geselecteerde tijdzone bij het interpreteren van de gebeurtenistijden. Dit geeft de zomertijd weer op het moment dat de gebeurtenis wordt ingevoerd.]]></phrase>
+		<phrase name="event_dst_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Zomertijd]]></phrase>
+		<phrase name="event_timezone_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[De tijdzone waarin de begin- en eindtijden worden ingevoerd. Gebeurtenistijden worden altijd weergegeven in de eigen tijdzone van elke bezoeker.]]></phrase>
+		<phrase name="event_timezone_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Tijdzone]]></phrase>
 		<phrase name="events_only" date="1482346895" username="vBulletin" version="5.2.6 Alpha 5"><![CDATA[Alleen evenementen]]></phrase>
 		<phrase name="events_per_month" date="1487780656" username="vBulletin" version="5.3.0 Alpha 1"><![CDATA[Max. evenementen per maand]]></phrase>
 		<phrase name="eventstartdate" date="1489444158" username="vBulletin" version="5.3.0 Beta 1"><![CDATA[Start evenement]]></phrase>
@@ -6984,7 +6984,7 @@ Deze galerij heeft {1} foto's.]]></phrase>
 		<phrase name="global_section_notice" date="1585862396" username="vBulletin" version="5.6.2 Alpha 1"><![CDATA[Algemene sectie &mdash; Wijzigingen in modules in deze sectie zijn van invloed op alle pagina's]]></phrase>
 		<phrase name="go"><![CDATA[Ga]]></phrase>
 		<phrase name="go_back"><![CDATA[Ga terug]]></phrase>
-		<phrase name="go_to_block_pm_list" date="1789174120" username="vBulletin" version="6.2.4 Alpha 4"><![CDATA[Go to Block PM List]]></phrase>
+		<phrase name="go_to_block_pm_list" date="1789174120" username="vBulletin" version="6.2.4 Alpha 4"><![CDATA[Ga naar lijst met geblokkeerde PB's]]></phrase>
 		<phrase name="go_to_ellipsis" date="1424889585" username="vBulletin" version="5.1.7 Alpha 3"><![CDATA[Ga naar...]]></phrase>
 		<phrase name="go_to_first_new_post"><![CDATA[Ga naar het eerste nieuwe bericht]]></phrase>
 		<phrase name="go_to_ignore_list" date="1318428672" version="5.0.0 Alpha 25"><![CDATA[Ga naar negeerlijst]]></phrase>
@@ -7670,7 +7670,7 @@ Datum als Maand-Dag-Jaar en tijd als Uur:Minuut met AM/PM notatie: n-j-Y h:i K
 		<phrase name="please_enter_your_date_of_birth" date="1318423454" version="5.0.0 Alpha 7"><![CDATA[Voer uw geboortedatum in]]></phrase>
 		<phrase name="please_enter_your_email_address" date="1343631361" version="5.0.0 Alpha 31"><![CDATA[Vul alstublieft uw e-mailadres in.]]></phrase>
 		<phrase name="please_enter_your_parent_or_guardians_email_address" date="1343631389" version="5.0.0 Alpha 31"><![CDATA[Vul alstublieft het e-mailadres van uw ouder of voogd in.]]></phrase>
-		<phrase name="please_enter_your_reason_why_you_want_to_report_this_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Please enter your reason why you want to report this post. The report a post feature is ONLY to be used to report spam, advertising messages, and problematic (harassment, fighting, or rude) posts.]]></phrase>
+		<phrase name="please_enter_your_reason_why_you_want_to_report_this_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Voer de reden in waarom je dit bericht wilt melden. De meldfunctie mag ALLEEN worden gebruikt voor het melden van spam, reclameberichten en problematische berichten (intimidatie, ruzie of grof taalgebruik).]]></phrase>
 		<phrase name="please_login_to_view_private_messages" date="1337640658" version="5.0.0 Alpha 27"><![CDATA[Log in op uw account om uw privéberichten te bekijken.]]></phrase>
 		<phrase name="please_login_to_view_subscribed_posts" date="1323127182" version="5.0.0 Alpha 15"><![CDATA[Log in op uw account om uw geabonneerde berichten te bekijken.]]></phrase>
 		<phrase name="please_provide_search_string" date="1323127229" version="5.0.0 Alpha 12"><![CDATA[Geef alstublieft een zoekterm op]]></phrase>
@@ -7904,8 +7904,8 @@ Waarschuwing: Deze actie kan niet ongedaan worden gemaakt.]]></phrase>
 		<phrase name="reply_lower" date="1318334277" version="5.0.0 Alpha 7"><![CDATA[beantwoorden]]></phrase>
 		<phrase name="reply_prefix"><![CDATA[Re:]]></phrase>
 		<phrase name="reply_to" date="1322153920" version="5.0.0 Alpha 11"><![CDATA[Beantwoorden aan:]]></phrase>
-		<phrase name="report_a_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Report a Post]]></phrase>
-		<phrase name="reported_posts" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Reported Posts]]></phrase>
+		<phrase name="report_a_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Bericht melden]]></phrase>
+		<phrase name="reported_posts" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Gemelde berichten]]></phrase>
 		<phrase name="reports" date="1318330242" username="vBulletin" version="5.0.5 Alpha 2"><![CDATA[Rapporten]]></phrase>
 		<phrase name="reputation"><![CDATA[Reputatie]]></phrase>
 		<phrase name="requests" date="1318329803" version="5.0.0 Alpha 7"><![CDATA[Verzoeken]]></phrase>
@@ -8049,7 +8049,7 @@ Waarschuwing: Schakel deze optie alleen in voor RSS-feeds die u ten volle vertro
 		<phrase name="send_email_on_unapproved_post" date="1590168690" username="vBulletin" version="5.6.2 Alpha 4"><![CDATA[E-mail verzenden bij niet-goedgekeurd bericht (melding moet ingeschakeld zijn om e-mail te laten werken)]]></phrase>
 		<phrase name="send_message_to_x" date="1522428280" username="vBulletin" version="5.4.2 Alpha 2"><![CDATA[Bericht verzenden naar {1}]]></phrase>
 		<phrase name="send_report"><![CDATA[Rapport verzenden]]></phrase>
-		<phrase name="sending" date="1784235984" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Sending]]></phrase>
+		<phrase name="sending" date="1784235984" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Verzenden]]></phrase>
 		<phrase name="sent_follow_request" date="1322086204" version="5.0.0 Alpha 10"><![CDATA[Je volgverzoek is verzonden.]]></phrase>
 		<phrase name="sent_follow_request_to_x" date="1320280989" version="5.0.0 Beta 11"><![CDATA[Je hebt een volgverzoek verzonden naar {1}]]></phrase>
 		<phrase name="sent_items"><![CDATA[Verzonden items]]></phrase>
@@ -8390,8 +8390,8 @@ Houd er rekening mee dat u mogelijk nog steeds kritieke e-mails (zoals het opnie
 		<phrase name="upload_attachments" date="1318501168" version="5.0.0 Alpha 7"><![CDATA[Bijlagen uploaden]]></phrase>
 		<phrase name="upload_errors"><![CDATA[Uploadfouten]]></phrase>
 		<phrase name="upload_file_failed_php_error_x" date="1490113766" username="vBulletin" version="5.3.1 Alpha 2"><![CDATA[Upload mislukt. PHP-uploadfout: {1}]]></phrase>
-		<phrase name="upload_file_failed_php_error_x_phplink" date="1566610530" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Upload failed with error code: {1} <br />
-<a href="https://www.php.net/manual/en/features.file-upload.errors.php" target="_blank">Please refer to PHP documentation for upload errors here.</a>]]></phrase>
+		<phrase name="upload_file_failed_php_error_x_phplink" date="1566610530" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Uploaden mislukt met foutcode: {1} <br />
+<a href="https://www.php.net/manual/en/features.file-upload.errors.php" target="_blank">Raadpleeg hier de PHP-documentatie voor uploadfouten.</a>]]></phrase>
 		<phrase name="upload_from_url" date="1365188161" username="vBulletin" version="5.0.3 Alpha 1"><![CDATA[Uploaden vanaf URL]]></phrase>
 		<phrase name="upload_more" date="1318259095" version="5.0.0 Alpha 24"><![CDATA[Meer uploaden]]></phrase>
 		<phrase name="upload_quota_exceeded_global" date="1490662566" username="vBulletin" version="5.3.1 Alpha 2"><![CDATA[Upload mislukt. U hebt het uploadquotum van het forum van {1} overschreden met {2}.]]></phrase>
@@ -8819,10 +8819,10 @@ Vakanties kunnen worden toegevoegd in het <a href="admincp/index.php?locfile=cal
 		<phrase name="x_replied_to_z" date="1636591951" username="vBulletin" version="5.6.6 Alpha 5"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{2}">{3}</a> heeft gereageerd op <a href="{4}" class="b-post__stream-post-title starter">{5}</a>]]></phrase>
 		<phrase name="x_replies" date="1261155104" version="4.0.1"><![CDATA[{1} reacties]]></phrase>
 		<phrase name="x_reply" date="1325890984" version="5.0.0 Alpha 29"><![CDATA[{1} reactie]]></phrase>
-		<phrase name="x_reported_a_comment_on_ys_reply_to_z" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{9}">{2}</a> reported a comment on <a href="{3}" class="user-profile reply" data-vbnamecard="{10}">{4}</a>'s <a href="{5}" class="reply-link">reply</a> to <a href="{7}" class="b-post__stream-post-title starter">{8}</a>]]></phrase>
-		<phrase name="x_reported_a_deleted_node" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{3}">{2}</a> reported a <span class="b-post__stream-post-title">[deleted node]</span>]]></phrase>
-		<phrase name="x_reported_a_reply_to_x" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a> reported a reply to <a href="{3}" class="b-post__stream-post-title starter">{4}</a>]]></phrase>
-		<phrase name="x_reported_a_topic_y" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a> reported a topic <a href="{3}" class="b-post__stream-post-title starter">{4}</a>]]></phrase>
+		<phrase name="x_reported_a_comment_on_ys_reply_to_z" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{9}">{2}</a> heeft een opmerking gemeld op de <a href="{5}" class="reply-link">reactie</a> van <a href="{3}" class="user-profile reply" data-vbnamecard="{10}">{4}</a> op <a href="{7}" class="b-post__stream-post-title starter">{8}</a>]]></phrase>
+		<phrase name="x_reported_a_deleted_node" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{3}">{2}</a> heeft een <span class="b-post__stream-post-title">[verwijderd item]</span> gemeld]]></phrase>
+		<phrase name="x_reported_a_reply_to_x" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a> heeft een reactie op <a href="{3}" class="b-post__stream-post-title starter">{4}</a> gemeld]]></phrase>
+		<phrase name="x_reported_a_topic_y" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a> heeft een onderwerp <a href="{3}" class="b-post__stream-post-title starter">{4}</a> gemeld]]></phrase>
 		<phrase name="x_responses_lower" date="1395864607" username="vBulletin" version="5.1.2 Alpha 1"><![CDATA[{1} reacties]]></phrase>
 		<phrase name="x_result_in_y_seconds" date="1367854933" username="vBulletin" version="5.0.3 Alpha 3"><![CDATA[{1} resultaat in {2} seconden.]]></phrase>
 		<phrase name="x_results" date="1325890984" version="5.0.0 Alpha 20"><![CDATA[<span class="count"></span> resultaten]]></phrase>
@@ -10447,7 +10447,7 @@ De gebruiker aan wie je de overdracht vraagt, ontvangt een privébericht en een 
 		<phrase name="background_image" date="1489712170" username="vBulletin" version="5.3.1 Alpha 1"><![CDATA[Achtergrondafbeelding (bijv. <b>url(<i>image.png</i>)</b>)]]></phrase>
 		<phrase name="background_position_x" date="1255985926" version="4.0.0 Alpha 6"><![CDATA[Horizontale positie achtergrondafbeelding]]></phrase>
 		<phrase name="background_position_y" date="1255985894" version="4.0.0 Alpha 6"><![CDATA[Verticale positie achtergrondafbeelding]]></phrase>
-		<phrase name="background_size" date="1792540019" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[Background Image Size]]></phrase>
+		<phrase name="background_size" date="1792540019" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[Grootte achtergrondafbeelding]]></phrase>
 		<phrase name="background_repeat" date="1238085759" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[Herhaling achtergrond]]></phrase>
 		<phrase name="blink" date="1238085768" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[knipperen]]></phrase>
 		<phrase name="bold_gstyle" date="1238085778" username="vBulletin" version="5.0.0 Alpha 8"><![CDATA[Vet]]></phrase>
@@ -12934,9 +12934,9 @@ Stel dit in op 0 om de limiet uit te schakelen.]]></phrase>
 		<phrase name="setting_allowedreferrers_title"><![CDATA[Whitelist voor POST-referrers]]></phrase>
 		<phrase name="setting_allowhtml_desc" date="1195216727" username="vBulletin" version="3.7.0 Beta 1"><![CDATA[Gebruikers toestaan onbewerkte HTML-code te gebruiken in gebieden buiten het forum?<br />(<b>Sterk afgeraden.</b>)]]></phrase>
 		<phrase name="setting_allowhtml_title" date="1195216727" username="vBulletin" version="3.7.0 Beta 1"><![CDATA[HTML toestaan in gebieden buiten het forum]]></phrase>
-		<phrase name="setting_allowkeepbannedemail_desc" date="1782327462" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Allows a user to keep an email address that was valid at the time it was entered but was subsequently banned.  If this is not enabled the user will be not be allowed to save any account information until they change their email address to a valid value.  This can cause some features to stop working for that user until it is resolved.
+		<phrase name="setting_allowkeepbannedemail_desc" date="1782327462" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Staat een gebruiker toe een e-mailadres te behouden dat geldig was toen het werd ingevoerd, maar later is verbannen. Als dit niet is ingeschakeld, mag de gebruiker geen accountgegevens opslaan totdat het e-mailadres is gewijzigd in een geldig adres. Dit kan ervoor zorgen dat sommige functies niet werken voor die gebruiker totdat dit is opgelost.
 <br><br>
-Enabling this allows allows the admin to make exception to banned emails in the admincp and have the user's operate normally.]]></phrase>
+Door dit in te schakelen kan de beheerder een uitzondering maken voor verbannen e-mailadressen in het beheerpaneel zodat de gebruiker normaal kan werken.]]></phrase>
 		<phrase name="setting_allowkeepbannedemail_title" date="1782327462" username="vBulletin" version="6.2.2"><![CDATA[Gebruiker toestaan verbannen e-mailadressen te behouden]]></phrase>
 		<phrase name="setting_allowmultiregs_desc"><![CDATA[Normaal gesproken voorkomt vBulletin dat gebruikers zich aanmelden voor meerdere namen door te controleren op een cookie op de computer van de gebruiker. Als er een bestaat, mag de gebruiker zich niet aanmelden voor extra namen. <b>Let op</b>: Dit voorkomt niet dat gebruikers uitloggen en vervolgens nieuwe accounts registreren.<br /><br />Als je wilt toestaan dat je gebruikers zich aanmelden voor meerdere namen, selecteer dan 'Ja' voor deze optie, en ze zullen niet worden geblokkeerd bij het registreren van extra gebruikersnamen.]]></phrase>
 		<phrase name="setting_allowmultiregs_title"><![CDATA[Meerdere registraties per gebruiker toestaan]]></phrase>
@@ -12980,10 +12980,10 @@ Stel de optie in op 0 om geen limiet voor schijfruimte te hebben.]]></phrase>
 
 Scheid elk woord met een spatie.]]></phrase>
 		<phrase name="setting_badwords_title"><![CDATA[Woorden die moeten worden uitgesloten van zoekopdrachten]]></phrase>
-		<phrase name="setting_bandisposableemails_desc" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Ban emails from disposable domains. 
+		<phrase name="setting_bandisposableemails_desc" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Verban e-mailadressen van wegwerpdomeinen.
 <br><br>
-Use a list of known disposable email domains to ban emails automatically.  These domains are associated with spam and other undesirable users.  This will follow the "Enable Banning Options" and " Keep Banned Email" settings.]]></phrase>
-		<phrase name="setting_bandisposableemails_title" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Ban Disposable Emails]]></phrase>
+Gebruik een lijst van bekende wegwerpdomeinen om e-mailadressen automatisch te verbannen. Deze domeinen worden geassocieerd met spam en andere ongewenste gebruikers. Dit volgt de instellingen "Verbanopties inschakelen" en "Verbannen e-mail behouden".]]></phrase>
+		<phrase name="setting_bandisposableemails_title" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Wegwerp-e-mailadressen verbannen]]></phrase>
 		<phrase name="setting_banemail_desc" date="1239102304" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[Lijsten met verboden e-mailadressen: U kunt e-mailadressen verbieden om te registreren en te posten. Typ het volledige e-mailadres (gebruiker@voorbeeld.nl) of gebruik een gedeeltelijk e-mailadres (zoals @voorbeeld.nl).<br />
 <br />
 Let op: gedeeltelijke e-mailadressen worden vergeleken vanaf het <em>einde</em> van het adres, tenzij u hieronder 'Agressief e-mailverbod' inschakelt. Als u dus @voorbeeld.nl verbiedt, verbiedt u gebruiker@voorbeeld.nl, maar als u @voorbeeld verbiedt, wordt die gebruiker <em>niet</em> verboden. Als u 'Agressief e-mailverbod' inschakelt, zou gebruiker@voorbeeld.nl worden verboden door @voorbeeld.<br />
@@ -13223,8 +13223,8 @@ Let op: het terugzetten van de weergavenaam naar de gebruikersnaam is altijd toe
 <p class="header">Microsoft</p>
 <p>Microsoft Email met gebruik van SMTP en OAuth-authenticatie.</p>]]></phrase>
 		<phrase name="setting_email_type_title" date="1758319074" username="vBulletin" version="6.1.5 Alpha 3"><![CDATA[E-mailprovider]]></phrase>
-		<phrase name="setting_emailfloodtime_desc" date="1781134382" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[Time in seconds that must elapse between emails sent by a user.  This does not affect emails send as a side effect of user actions such as notifications or does it apply to Admins.  Currently only the "contact us" emails are affected.  
-<br /><br />Set to 0 to disable.]]></phrase>
+		<phrase name="setting_emailfloodtime_desc" date="1781134382" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[Tijd in seconden die moet verstrijken tussen e-mails die door een gebruiker worden verzonden. Dit heeft geen invloed op e-mails die automatisch worden verzonden als gevolg van gebruikersacties zoals meldingen, en geldt niet voor beheerders. Momenteel geldt dit alleen voor e-mails via "Contact opnemen".
+<br /><br />Stel in op 0 om uit te schakelen.]]></phrase>
 		<phrase name="setting_emailfloodtime_title" date="1199365182" username="vBulletin" version="3.7.0 Beta 4"><![CDATA[E-mail flood-controle]]></phrase>
 		<phrase name="setting_emailpreview_desc" date="1663892197" username="vBulletin" version="5.7.1 Alpha 4"><![CDATA[Met deze instelling kunt u opgeven hoeveel tekens van een bericht in e-mails moeten worden weergegeven.<br />
 <br />
@@ -14127,9 +14127,9 @@ Plaats een spatie of een regeleinde tussen elk IP-adres.]]></phrase>
 		<phrase name="setting_vb_antispam_sfs_username_title" date="1361318604" username="vBulletin" version="5.0.1 Alpha 2"><![CDATA[Stop Forum Spam Gebruikersnaamcontrole]]></phrase>
 		<phrase name="setting_vb_antispam_type_desc" date="1361408887" username="vBulletin" version="5.0.1 Alpha 2"><![CDATA[Schakelt de Akismet-service in voor het scannen van inhoud die op het forum wordt geplaatst. De bijbehorende API-sleutel voor de service moet worden ingevoerd.]]></phrase>
 		<phrase name="setting_vb_antispam_type_title" date="1361408887" username="vBulletin" version="5.0.1 Alpha 2"><![CDATA[Anti-Spam Akismet-service]]></phrase>
-		<phrase name="setting_verifyemail_desc"><![CDATA[If you set this option to 'Yes' new members will not be allowed to post messages until they visit a link that is sent to them in an email when they sign up.<br />
+		<phrase name="setting_verifyemail_desc"><![CDATA[Als je deze optie instelt op 'Ja', mogen nieuwe leden geen berichten plaatsen totdat ze een link bezoeken die bij registratie per e-mail naar hen is verzonden.<br />
 <br />
-If a user's account is not activated by the user visiting the link, it will remain in the 'Users Awaiting Email Confirmation' usergroup.]]></phrase>
+Als het account van een gebruiker niet wordt geactiveerd via de link, blijft het in de gebruikersgroep 'Gebruikers wachtend op e-mailbevestiging'.]]></phrase>
 		<phrase name="setting_verifyemail_title" date="1358188434" username="vBulletin" version="5.0.0 Beta 27"><![CDATA[E-mailadres verifiëren bij registratie]]></phrase>
 		<phrase name="setting_viewattachedimages_desc" date="1440179594" username="vBulletin" version="5.1.10 Alpha 2"><![CDATA[Heeft alleen invloed op het vak "Bijgevoegde bestanden".<br /><br />Als miniaturen zijn ingeschakeld, moet het maken van miniaturen worden ingeschakeld in de volgende optie.<br /><br />Zet dit op 'Nee' als je bandbreedte of serverprocessorbronnen wilt besparen.]]></phrase>
 		<phrase name="setting_viewattachedimages_title" date="1273013348" username="vBulletin" version="4.0.4"><![CDATA[Bijgevoegde afbeeldingen inline bekijken]]></phrase>

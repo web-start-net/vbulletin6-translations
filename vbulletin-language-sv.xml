@@ -760,7 +760,7 @@ Detta kan göras medan forumet är online.]]></phrase>
 		<phrase name="api_disabled_options" date="1443624365" username="vBulletin" version="5.1.11 Alpha 2"><![CDATA[<b>Varning:</b> vBulletin API är för närvarande globalt inaktiverat i dina inställningar. För att vBulletin API ska fungera korrekt måste du <a href="admincp/options.php?do=options&amp;dogroup=api">aktivera API-systemet</a>.]]></phrase>
 		<phrase name="api_key" date="1286978476" version="4.0.9"><![CDATA[API-nyckel]]></phrase>
 		<phrase name="api_key_description" date="1286982906" version="4.0.9"><![CDATA[API-nyckeln är till för att klienter ska kunna ansluta till din vBulletin. Du måste tillhandahålla den till klientutgivare.]]></phrase>
-		<phrase name="api_key_empty" date="1286982326" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[You don't have an API key generated yet. Please click the following button to generate one. The API key is required for clients to connect to the forum.]]></phrase>
+		<phrase name="api_key_empty" date="1286982326" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Du har ännu inte genererat någon API-nyckel. Klicka på knappen nedan för att generera en. API-nyckeln krävs för att klienter ska kunna ansluta till forumet.]]></phrase>
 		<phrase name="api_log" date="1288620438" version="4.0.9"><![CDATA[API-logg]]></phrase>
 		<phrase name="api_stats" date="1288763498" version="4.0.9"><![CDATA[API-statistik]]></phrase>
 		<phrase name="are_you_sure_allow_domains" date="1737059539" username="vBulletin" version="6.1.1 Alpha 2"><![CDATA[Är du säker på att du vill tillåta följande domäner?]]></phrase>
@@ -831,7 +831,7 @@ Full renderas normalt.]]></phrase>
 		<phrase name="confirm_deletion_x"><![CDATA[Bekräfta borttagning: <span class="normal">{1}</span>]]></phrase>
 		<phrase name="confirm_domain_access_changes" date="1737056151" username="vBulletin" version="6.1.1 Alpha 2"><![CDATA[Bekräfta ändringar av domänåtkomst]]></phrase>
 		<phrase name="confirm_domain_delete" date="1737055288" username="vBulletin" version="6.1.1 Alpha 2"><![CDATA[Bekräfta domänborttagning]]></phrase>
-		<phrase name="confirm_regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[<b>Warning:</b> Regenerating the API key will cause existing API clients to stop working until they are updated with the new key. <br/><br/>This action cannot be undone. <br/><br/>Are you sure you want to regenerate the API key?]]></phrase>
+		<phrase name="confirm_regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[<b>Varning:</b> Om du genererar om API-nyckeln slutar befintliga API-klienter att fungera tills de uppdateras med den nya nyckeln. <br/><br/>Denna åtgärd kan inte ångras. <br/><br/>Är du säker på att du vill generera om API-nyckeln?]]></phrase>
 		<phrase name="continue"><![CDATA[Fortsätt]]></phrase>
 		<phrase name="control_panel_log"><![CDATA[Kontrollpanelslogg]]></phrase>
 		<phrase name="controls"><![CDATA[Kontroller]]></phrase>
@@ -1046,7 +1046,7 @@ Alfanumeriska tecken och mellanslag rekommenderas eftersom etiketten ofta kommer
 		<phrase name="rebuild_style_information"><![CDATA[Återskapa stilinformation]]></phrase>
 		<phrase name="referrals_by_user" date="1584636229" username="vBulletin" version="5.6.1 Alpha 4"><![CDATA[Värvningar per användare]]></phrase>
 		<phrase name="referrals_for_time_period" date="1584636255" username="vBulletin" version="5.6.1 Alpha 4"><![CDATA[Värvningar för tidsperiod]]></phrase>
-		<phrase name="regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Regenerate Key]]></phrase>
+		<phrase name="regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Generera om nyckel]]></phrase>
 		<phrase name="remove_sitemap_session" date="1232124527" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[Ta bort sitemap-session]]></phrase>
 		<phrase name="repeat_process"><![CDATA[Upprepa process]]></phrase>
 		<phrase name="replace_with_text"><![CDATA[Ersätt med text]]></phrase>
@@ -1244,7 +1244,7 @@ Gå till inställningarna <a href="admincp/options.php?do=options&amp;dogroup=ad
 		<phrase name="duplicate_permissions" date="1213891230" version="3.8.0 Alpha 1"><![CDATA[Duplicera behörigheter]]></phrase>
 		<phrase name="email_manager" date="1756161333" username="vBulletin" version="6.1.5 Alpha 3"><![CDATA[E-posthanterare]]></phrase>
 		<phrase name="engineering" date="1260572595" version="4.0.0 Release Candidate 2"><![CDATA[Teknik]]></phrase>
-		<phrase name="enter_administrator_notes" date="1790286592" username="vBulletin" version="6.2.5 Alpha 1"><![CDATA[Enter Administrator Notes]]></phrase>
+		<phrase name="enter_administrator_notes" date="1790286592" username="vBulletin" version="6.2.5 Alpha 1"><![CDATA[Ange administratörsanteckningar]]></phrase>
 		<phrase name="event_highlights_gcphome" date="1577464206" username="vBulletin" version="5.5.7 Alpha 2"><![CDATA[Händelsehöjdpunkter]]></phrase>
 		<phrase name="expand_group"><![CDATA[Expandera grupp]]></phrase>
 		<phrase name="externallogin" date="1524531372" username="vBulletin" version="5.4.2 Alpha 4"><![CDATA[Tredjepartsinloggning]]></phrase>
@@ -1332,7 +1332,7 @@ Gå till inställningarna <a href="admincp/options.php?do=options&amp;dogroup=ad
 		<phrase name="search_social_groups_gcphome" date="1215700563" version="5.0.0 Alpha 8"><![CDATA[Sök grupper]]></phrase>
 		<phrase name="search_terms_len_x_y" date="1588008004" username="vBulletin" version="5.6.2 Alpha 3"><![CDATA[Notera: Endast söktermer mellan {1} och {2} tecken (inklusive) kommer att matchas av MySQL.]]></phrase>
 		<phrase name="search_type_gcphome" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[Söktyp]]></phrase>
-		<phrase name="send_email_to_users" date="1784141046" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Send Messages to Users]]></phrase>
+		<phrase name="send_email_to_users" date="1784141046" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Skicka meddelanden till användare]]></phrase>
 		<phrase name="server_load_averages"><![CDATA[Serverbelastningsgenomsnitt]]></phrase>
 		<phrase name="server_stats" date="1728926678" username="vBulletin" version="6.0.8 Alpha 4"><![CDATA[Serverstatistik]]></phrase>
 		<phrase name="server_type"><![CDATA[Servertyp]]></phrase>
@@ -1341,7 +1341,7 @@ Gå till inställningarna <a href="admincp/options.php?do=options&amp;dogroup=ad
 		<phrase name="smilie_manager_gcphome" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[Smiliehanterare]]></phrase>
 		<phrase name="social_group_categories_gcphome" date="1215700592" version="5.0.0 Alpha 8"><![CDATA[Gruppkategorier]]></phrase>
 		<phrase name="social_groups_gcphome" date="1592342294" username="vBulletin" version="5.6.3 Alpha 2"><![CDATA[Grupper]]></phrase>
-		<phrase name="spam_management_gcphome" date="1361404806" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[Spam Management]]></phrase>
+		<phrase name="spam_management_gcphome" date="1361404806" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[Spamhantering]]></phrase>
 		<phrase name="special_thanks_and_contributions" date="1383769043" username="vBulletin" version="5.1.0 Alpha 4"><![CDATA[Särskilt tack till]]></phrase>
 		<phrase name="statistics_and_logs"><![CDATA[Statistik & loggar]]></phrase>
 		<phrase name="style_manager_gcphome" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[Stilhanterare]]></phrase>
@@ -1721,7 +1721,7 @@ Denna plats matchar alla användare oavsett vilket resultat som returneras av ge
 		<phrase name="can_upload_sig_img" date="1142519066" version="3.6.0 Beta 1"><![CDATA[Kan ladda upp bilder för signatur]]></phrase>
 		<phrase name="can_use_all_maintenance" date="1380576779" username="vBulletin" version="5.1.0 Alpha 2"><![CDATA[Kan använda alla underhållsverktyg]]></phrase>
 		<phrase name="can_use_animated_channel_icon" date="1358374728" username="vBulletin" version="5.0.0 Beta 27"><![CDATA[Kan ladda upp animerade kanalikoner]]></phrase>
-		<phrase name="can_use_bookmarks" date="1781043286" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[Can Use Bookmarks]]></phrase>
+		<phrase name="can_use_bookmarks" date="1781043286" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[Kan använda bokmärken]]></phrase>
 		<phrase name="can_use_custom_title"><![CDATA[Kan använda egen titel]]></phrase>
 		<phrase name="can_use_displayname" date="1726072893" username="vBulletin" version="6.0.8 Alpha 2"><![CDATA[Kan redigera visningsnamn]]></phrase>
 		<phrase name="can_use_email_to_friend" date="1358209174" version="5.0.0 Beta 27"><![CDATA[Kan använda e-post till vän]]></phrase>
@@ -1978,7 +1978,7 @@ Om du vill tvinga fram en överföring av denna användares grupper till dig sj�
 		<phrase name="edit_user"><![CDATA[Redigera användare]]></phrase>
 		<phrase name="email_options"><![CDATA[E-postalternativ]]></phrase>
 		<phrase name="email_password_reminder_to_user"><![CDATA[Skicka lösenordspåminnelse via e-post till användaren]]></phrase>
-		<phrase name="email_to_send_at_once_gcpuser" date="1784141107" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Messages to send at once:]]></phrase>
+		<phrase name="email_to_send_at_once_gcpuser" date="1784141107" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Meddelanden att skicka åt gången:]]></phrase>
 		<phrase name="email_will_be_sent_in_user_specified_language"><![CDATA[Notera: E-postmeddelandet kommer att skickas på det språk som användaren har valt i sin profil.]]></phrase>
 		<phrase name="enter_image_url_gcpuser" date="1150468466" username="vBulletin" version="5.0.0 Alpha 8"><![CDATA[Vänligen ange URL till din bild:]]></phrase>
 		<phrase name="external_connections" date="1268247025" version="4.0.4"><![CDATA[Externa anslutningar]]></phrase>
@@ -2045,12 +2045,12 @@ Eventuella moderatorrättigheter som källanvändaren hade kommer inte att över
 I meddelandet kan du använda $userid, $username, $email, $activateid och $activatelink.<br /><br />$activateid är aktiveringsnumret som användaren måste använda för att aktivera sitt konto. $activatelink är URL:en som en användare måste besöka för att bli aktiverad. <i>Observera: Dessa kommer endast att definieras för användare i gruppen "Användare som väntar på e-postbekräftelse".</i><br /><br /><b>Observera:</b> du kan inte skicka lösenord via detta formulär eftersom de är krypterade i databasen. Vänligen länka till formuläret för 'bortglömt lösenord' istället.</dfn>]]></phrase>
 		<phrase name="message_invite_email" date="1572904833" username="vBulletin" version="5.5.6 Alpha 3"><![CDATA[Meddelande <dfn>Du kan inkludera följande specialvariabler i texten: <code>&#123;email&#125;</code>, <code>&#123;sitename&#125;</code>, <code>&#123;registerurl&#125;</code>, <code>&#123;helpurl&#125;</code>, <code>&#123;contacturl&#125;</code>, <code>&#123;homeurl&#125;</code>, <code>&#123;date&#125;</code>.</dfn>]]></phrase>
 		<phrase name="message_pm" date="1784235852" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[<details open>
-<summary>Message:</summary>
-<p>To format your outgoing private message, you may use BBCODE syntax.</p>
-<p>In the message, you may use $userid, $username, and $email</p>
+<summary>Meddelande:</summary>
+<p>För att formatera ditt utgående privata meddelande kan du använda BBCODE-syntax.</p>
+<p>I meddelandet kan du använda $userid, $username och $email</p>
 </details>
 ]]></phrase>
-		<phrase name="message_type" date="1784063748" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Message Type]]></phrase>
+		<phrase name="message_type" date="1784063748" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Meddelandetyp]]></phrase>
 		<phrase name="moderate_followers_gcpuser" date="1320280989" version="5.0.0 Alpha 23"><![CDATA[Aktivera prenumerationsförfrågan]]></phrase>
 		<phrase name="move_user_to_usergroup_gcpuser" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[Flytta användare till användargrupp]]></phrase>
 		<phrase name="moved_users_successfully" date="1481329774" username="vBulletin" version="5.2.6 Alpha 4"><![CDATA[Användare har flyttats]]></phrase>
@@ -2109,7 +2109,7 @@ I meddelandet kan du använda $userid, $username, $email, $activateid och $activ
 		<phrase name="starting_at_result"><![CDATA[Startar vid resultat]]></phrase>
 		<phrase name="successfully_reset_mfa" date="1488849164" username="vBulletin" version="5.3.0 Beta 1"><![CDATA[Tvåfaktorsautentisering har återställts]]></phrase>
 		<phrase name="test"><![CDATA[Test]]></phrase>
-		<phrase name="test_email_only" date="1784157966" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[<details open><summary>Test Message Only?</summary><dfn>(Will not send any messages out)</dfn></details>]]></phrase>
+		<phrase name="test_email_only" date="1784157966" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[<details open><summary>Endast testmeddelande?</summary><dfn>(Inga meddelanden kommer att skickas)</dfn></details>]]></phrase>
 		<phrase name="text_to_separate_addresses_by"><![CDATA[Text att separera adresser med:<dfn>Detta är ett mellanslag som standard, men du kanske vill skapa CSV (använd i så fall ett kommatecken) eller citerad CSV (använd: "," i detta fall, inklusive citattecken), så båda dessa är möjliga.</dfn>]]></phrase>
 		<phrase name="there_are_no_changes_to_revert" date="1343341489" version="5.0.0 Alpha 31"><![CDATA[Det finns inga ändringar att återställa]]></phrase>
 		<phrase name="there_are_no_changes_to_save" date="1343341489" version="5.0.0 Alpha 31"><![CDATA[Det finns inga ändringar att spara]]></phrase>
@@ -2520,7 +2520,7 @@ Om någon bild inte visas eller har en felaktig transformering, kanske Imagick P
 		<phrase name="open_basedir_in_effect"><![CDATA[PHPs <b>open_basedir</b>-inställning har satts till {1}. Den uppladdade filen lagrades utanför denna katalog och är inte läsbar. Du måste kontakta din värd och be dem ange <b>upload_tmp_dir</b> med en katalog inuti {1}. Observera att PHP måste kunna läsa och skriva till denna katalog.]]></phrase>
 		<phrase name="pass"><![CDATA[Godkänd]]></phrase>
 		<phrase name="payment_api_tests" date="1147366109" username="vBulletin" version="3.6.0 Beta 1"><![CDATA[Betalnings-API-tester]]></phrase>
-		<phrase name="pertinent_php_settings" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Pertinent PHP Settings]]></phrase>
+		<phrase name="pertinent_php_settings" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Relevanta PHP-inställningar]]></phrase>
 		<phrase name="problematic_server_modules" date="1203957445" username="vBulletin" version="3.7.0 Beta 6"><![CDATA[Problematiska webbservermoduler]]></phrase>
 		<phrase name="problematic_server_modules_explained" date="1203957591" username="vBulletin" version="3.7.0 Beta 6"><![CDATA[Vissa servermoduler kan orsaka symptomfria problem med vBulletin; dessa diagnostikverktyg hjälper till att identifiera om modulerna är installerade.]]></phrase>
 		<phrase name="replyto_email" date="1756162965" username="vBulletin" version="6.1.5 Alpha 3"><![CDATA[Svarsadress (ReplyTo)]]></phrase>
@@ -2562,7 +2562,7 @@ En annan enkel radbrytning.<br />
 <br />
 Om raderna ovan ser korrekta ut är du klar. E-postfunktionerna på din server är korrekt inställda.<br />
 Om detta e-postmeddelande visas på en enda rad, eller om du ser HTML-taggar som vanlig text, finns det eventuellt ett konfigurationsfel med din e-postserver. Vänligen säkerställ att den är korrekt konfigurerad.]]></phrase>
-		<phrase name="vbulletin_email_test_withf" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[vBulletin Email Test (With -f Parameter)]]></phrase>
+		<phrase name="vbulletin_email_test_withf" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[vBulletin e-posttest (med -f parameter)]]></phrase>
 		<phrase name="verify_following_manifests" date="1649985846" username="vBulletin" version="5.6.9 Alpha 1"><![CDATA[<span class="warning-red">VIKTIGT:</span> Innan du fortsätter, se till att du känner igen följande manifestfiler och att manifesten är giltiga:
 {1}
 Av säkerhetsskäl bör dessa manifestfiler inte vara skrivbara av webbservern. Om de är det, se till att inspektera var och en då de kan innehålla skadlig kod eller data.]]></phrase>
@@ -3546,7 +3546,7 @@ Fel:<br>
 		<phrase name="error_in_template_x_y"><![CDATA[Följande fel uppstod vid försök att utvärdera mallen '{1}':<br />{2}<br />Detta orsakas troligen av ett felaktigt villkorsuttryck.]]></phrase>
 		<phrase name="error_invalid_currency_symbols" date="1553644832" username="vBulletin" version="5.5.2 Alpha 3"><![CDATA[Varje valuta ska stå på en rad i formatet "kod|symbol", till exempel "usd|US$". Rad {1} med texten '{2}' är felaktig.]]></phrase>
 		<phrase name="error_invalid_facebook_session" date="1412099045" username="vBulletin" version="5.1.5 Alpha 2"><![CDATA[Facebook-auktoriseringstoken är inte giltig.]]></phrase>
-		<phrase name="error_loading_dialog_form" date="1791400907" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[That action could not be completed. Please try again.]]></phrase>
+		<phrase name="error_loading_dialog_form" date="1791400907" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Åtgärden kunde inte slutföras. Försök igen.]]></phrase>
 		<phrase name="error_loading_editor" date="1318504413" version="5.0.0 Alpha 7"><![CDATA[Fel vid laddning av redigerare.]]></phrase>
 		<phrase name="error_loading_humanverify_form" date="1438958470" username="vBulletin" version="5.1.10 Alpha 1"><![CDATA[Fel vid laddning av verifieringsformulär]]></phrase>
 		<phrase name="error_loading_preview" date="1348525964" version="5.0.0 Beta 12"><![CDATA[Fel vid laddning av förhandsgranskning]]></phrase>
@@ -3702,7 +3702,7 @@ Detta kan orsaka problem när denna bildtyp laddas upp.]]></phrase>
 		<phrase name="invalid_infraction_usergroup" date="1150741401" username="vBulletin" version="3.6.0 Beta 3"><![CDATA[Du kan inte ha samma poängnivå definierad mer än en gång för samma användargrupp. "Alla användargrupper"-poster måste ha en unik poängnivå jämfört med alla andra poster.]]></phrase>
 		<phrase name="invalid_language_specified"><![CDATA[Ogiltigt språk angivet]]></phrase>
 		<phrase name="invalid_locale"><![CDATA[Lokalen '{1}' kunde inte hittas på denna server.]]></phrase>
-		<phrase name="invalid_math_expression" date="1783034945" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Invalid Math Expression: "{1}"]]></phrase>
+		<phrase name="invalid_math_expression" date="1783034945" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Ogiltigt matematiskt uttryck: "{1}"]]></phrase>
 		<phrase name="invalid_message_recipient" date="1399335320" username="vBulletin" version="5.1.1 Release Candidate 1"><![CDATA[Ogiltig mottagare av meddelande]]></phrase>
 		<phrase name="invalid_moderator_specified"><![CDATA[Ogiltig moderator angiven]]></phrase>
 		<phrase name="invalid_move_folder" date="1351191299" username="vBulletin" version="5.0.0 Beta 17"><![CDATA[Ogiltig mapp angavs för att flytta meddelande(n).]]></phrase>
@@ -3965,7 +3965,7 @@ Vänligen gå tillbaka och försök igen.]]></phrase>
 		<phrase name="pmrecipturnedoff" date="1200500926" username="vBulletin" version="3.7.0 Beta 4"><![CDATA[{1} har valt att inte ta emot privata meddelanden eller har inte tillåtelse att ta emot privata meddelanden. Därför kan du inte skicka ditt meddelande till honom/henne.<br />
 <br />
 Om du försöker skicka detta meddelande till flera mottagare, ta bort {1} från mottagarlistan och skicka meddelandet igen.]]></phrase>
-		<phrase name="pms_sent_successfully" date="1784236424" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Private Messages Sent Successfully]]></phrase>
+		<phrase name="pms_sent_successfully" date="1784236424" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Privata meddelanden skickades]]></phrase>
 		<phrase name="pmtoomanyrecipients"><![CDATA[För många mottagare - du försöker skicka till {1} användare men du får endast skicka till {2} användare.]]></phrase>
 		<phrase name="post_icon_path_existing_file_x" date="1471622534" username="vBulletin" version="5.2.4 Alpha 4"><![CDATA[Sökvägssegmentet {1} för inläggsikonen finns redan och är en fil. Vänligen välj ett annat sökvägsnamn, eller lämna sökvägen tom för att använda standardvärdet.]]></phrase>
 		<phrase name="postfloodcheck"><![CDATA[Detta forum kräver att du väntar {1} sekunder mellan inlägg. Vänligen försök igen om {2} sekunder.]]></phrase>
@@ -5525,7 +5525,7 @@ Webbplatsen har också en <a href="search">Avancerad sökning</a>. Du kan komma 
 		<phrase name="community_overview_gfaqtitle" date="1364328143" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[Allmän hjälp]]></phrase>
 		<phrase name="content_advanced_gfaqtitle" date="1560294757" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[Avancerad redigering (med BBCode)]]></phrase>
 		<phrase name="content_attachments_gfaqtitle" date="1369334332" username="vBulletin" version="5.0.3 Beta 1"><![CDATA[Hur hanterar jag bilagor?]]></phrase>
-		<phrase name="content_flag_gfaqtitle" date="1364583389" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Reporting Inappropriate Content]]></phrase>
+		<phrase name="content_flag_gfaqtitle" date="1364583389" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Rapportera olämpligt innehåll]]></phrase>
 		<phrase name="content_links_gfaqtitle" date="1369334642" username="vBulletin" version="5.0.3 Beta 1"><![CDATA[Hur delar jag länkar och videor?]]></phrase>
 		<phrase name="content_messages_gfaqtitle" date="1365772870" username="vBulletin" version="5.0.2 Beta 1"><![CDATA[Skicka meddelanden till andra användare]]></phrase>
 		<phrase name="content_overview_gfaqtitle" date="1364328194" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[Skapa innehåll]]></phrase>
@@ -5629,7 +5629,7 @@ Påverkar endast kanaler där "Tillåt ämnen" är inställt på 'Nej'.
 		<phrase name="days_after_topic_created" date="1741989266" username="vBulletin" version="6.1.2 Alpha 2"><![CDATA[X dagar efter att ämnet skapades]]></phrase>
 		<phrase name="deleted_channeltask_successfully" date="1741978569" username="vBulletin" version="6.1.2 Alpha 3"><![CDATA[Kanaluppgift borttagen]]></phrase>
 		<phrase name="edit_channel_task" date="1741993892" username="vBulletin" version="6.1.2 Alpha 2"><![CDATA[Redigera kanaluppgift]]></phrase>
-		<phrase name="expiring_redirect" date="1791313200" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[This redirect will expire]]></phrase>
+		<phrase name="expiring_redirect" date="1791313200" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Denna omdirigering kommer att upphöra]]></phrase>
 		<phrase name="from_the"><![CDATA[Från]]></phrase>
 		<phrase name="last_day"><![CDATA[Senaste dygnet]]></phrase>
 		<phrase name="last_year"><![CDATA[Senaste året]]></phrase>
@@ -5928,9 +5928,9 @@ Du kan klicka på "Adress"-knappen för att lägga till ett nytt forummeddelande
 		<phrase name="bbcodes" date="1446211972" username="vBulletin" version="5.1.11 Alpha 2"><![CDATA[BB-koder]]></phrase>
 		<phrase name="bgfill_blur" date="1699661442" username="vBulletin" version="6.0.3 Alpha 1"><![CDATA[Oskärpa]]></phrase>
 		<phrase name="bgfill_primary_color" date="1699661433" username="vBulletin" version="6.0.3 Alpha 1"><![CDATA[Primärfärg]]></phrase>
-		<phrase name="birthday_sort_alphabetical" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Alphabetically]]></phrase>
-		<phrase name="birthday_sort_lastvisit" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Last Login Date]]></phrase>
-		<phrase name="birthday_sort_order" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Sort Order]]></phrase>
+		<phrase name="birthday_sort_alphabetical" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Alfabetiskt]]></phrase>
+		<phrase name="birthday_sort_lastvisit" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Senaste inloggningsdatum]]></phrase>
+		<phrase name="birthday_sort_order" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Sorteringsordning]]></phrase>
 		<phrase name="block_user" date="1363878436" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[Banna även denna användare]]></phrase>
 		<phrase name="blog_icon" date="1329924935" version="5.0.0 Alpha 19"><![CDATA[Bloggikon]]></phrase>
 		<phrase name="blog_owner" date="1318502879" version="5.0.0 Alpha 31"><![CDATA[Bloggägare]]></phrase>
@@ -5989,7 +5989,7 @@ Du kan klicka på "Adress"-knappen för att lägga till ett nytt forummeddelande
 		<phrase name="cannot_upload_attachments" date="1481931508" username="vBulletin" version="5.2.6 Alpha 5"><![CDATA[Du kan inte ladda upp bilagor i den här kanalen]]></phrase>
 		<phrase name="cant_edit_in_simple_search_form" date="1349735740" username="vBulletin" version="5.0.0 Beta 15"><![CDATA[Sökkriterierna kan inte redigeras med det enkla sökformuläret.]]></phrase>
 		<phrase name="capitalize" date="1440622769" username="vBulletin" version="5.1.10 Alpha 3"><![CDATA[Skriv med stor bokstav]]></phrase>
-		<phrase name="caps_lock_is_on" date="1784660832" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Caps Lock is on!]]></phrase>
+		<phrase name="caps_lock_is_on" date="1784660832" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Caps Lock är aktiverat!]]></phrase>
 		<phrase name="categories" date="1226620352" version="4.0.0 Alpha 1"><![CDATA[Kategorier]]></phrase>
 		<phrase name="category" date="1380756659" username="vBulletin" version="5.1.0 Alpha 2"><![CDATA[Kategori]]></phrase>
 		<phrase name="center" date="1461788510" username="vBulletin" version="5.2.3 Alpha 1"><![CDATA[Centrera]]></phrase>
@@ -6842,10 +6842,10 @@ Observera: säkerställ att ingen användare för närvarande redigerar eller sk
 		<phrase name="errors" date="1190904785" username="vBulletin" version="3.7.0 Beta 1"><![CDATA[Fel]]></phrase>
 		<phrase name="errors_occurred_when_submitted" date="1345048089" version="5.0.0 Alpha 35"><![CDATA[Följande fel uppstod vid din inskickning]]></phrase>
 		<phrase name="event"><![CDATA[Händelse]]></phrase>
-		<phrase name="event_dst_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Apply a daylight savings (+1 hour) adjustment to the selected timezone when interpreting the event times. This reflects DST as of when the event is entered.]]></phrase>
-		<phrase name="event_dst_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Daylight Savings]]></phrase>
-		<phrase name="event_timezone_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[The timezone the start and end times are entered in. Event times are always displayed in each viewer's own timezone.]]></phrase>
-		<phrase name="event_timezone_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Timezone]]></phrase>
+		<phrase name="event_dst_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Tillämpa sommartidsjustering (+1 timme) på den valda tidszonen vid tolkning av evenemangets tider. Detta speglar sommartid när evenemanget registreras.]]></phrase>
+		<phrase name="event_dst_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Sommartid]]></phrase>
+		<phrase name="event_timezone_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Tidszonen som start- och sluttider anges i. Evenemangstider visas alltid i varje besökares egen tidszon.]]></phrase>
+		<phrase name="event_timezone_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Tidszon]]></phrase>
 		<phrase name="events_only" date="1482346895" username="vBulletin" version="5.2.6 Alpha 5"><![CDATA[Endast händelser]]></phrase>
 		<phrase name="events_per_month" date="1487780656" username="vBulletin" version="5.3.0 Alpha 1"><![CDATA[Max antal händelser per månad]]></phrase>
 		<phrase name="eventstartdate" date="1489444158" username="vBulletin" version="5.3.0 Beta 1"><![CDATA[Händelsestart]]></phrase>
@@ -6992,7 +6992,7 @@ Detta galleri innehåller {1} foton.]]></phrase>
 		<phrase name="global_section_notice" date="1585862396" username="vBulletin" version="5.6.2 Alpha 1"><![CDATA[Global sektion &mdash; Ändringar som görs i moduler i denna sektion kommer att påverka alla sidor]]></phrase>
 		<phrase name="go"><![CDATA[Gå]]></phrase>
 		<phrase name="go_back"><![CDATA[Gå tillbaka]]></phrase>
-		<phrase name="go_to_block_pm_list" date="1789174120" username="vBulletin" version="6.2.4 Alpha 4"><![CDATA[Go to Block PM List]]></phrase>
+		<phrase name="go_to_block_pm_list" date="1789174120" username="vBulletin" version="6.2.4 Alpha 4"><![CDATA[Gå till lista för blockerade PM]]></phrase>
 		<phrase name="go_to_ellipsis" date="1424889585" username="vBulletin" version="5.1.7 Alpha 3"><![CDATA[Gå till...]]></phrase>
 		<phrase name="go_to_first_new_post"><![CDATA[Gå till första nya inlägg]]></phrase>
 		<phrase name="go_to_ignore_list" date="1318428672" version="5.0.0 Alpha 25"><![CDATA[Gå till ignoreringslista]]></phrase>
@@ -7677,7 +7677,7 @@ Datum som Månad-Dag-År och tid som Timme:Minut med AM/PM-formatering: n-j-Y h:
 		<phrase name="please_enter_your_date_of_birth" date="1318423454" version="5.0.0 Alpha 7"><![CDATA[Vänligen ange ditt födelsedatum]]></phrase>
 		<phrase name="please_enter_your_email_address" date="1343631361" version="5.0.0 Alpha 31"><![CDATA[Vänligen ange din e-postadress.]]></phrase>
 		<phrase name="please_enter_your_parent_or_guardians_email_address" date="1343631389" version="5.0.0 Alpha 31"><![CDATA[Vänligen ange din förälders eller målsmans e-postadress.]]></phrase>
-		<phrase name="please_enter_your_reason_why_you_want_to_report_this_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Please enter your reason why you want to report this post. The report a post feature is ONLY to be used to report spam, advertising messages, and problematic (harassment, fighting, or rude) posts.]]></phrase>
+		<phrase name="please_enter_your_reason_why_you_want_to_report_this_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Ange anledningen till att du vill rapportera detta inlägg. Rapporteringsfunktionen ska ENDAST användas för spam, reklam och olämpliga inlägg (trakasserier, bråk eller otrevligt språk).]]></phrase>
 		<phrase name="please_login_to_view_private_messages" date="1337640658" version="5.0.0 Alpha 27"><![CDATA[Vänligen logga in på ditt konto för att se dina privata meddelanden.]]></phrase>
 		<phrase name="please_login_to_view_subscribed_posts" date="1323127182" version="5.0.0 Alpha 15"><![CDATA[Vänligen logga in på ditt konto för att se dina prenumererade inlägg.]]></phrase>
 		<phrase name="please_provide_search_string" date="1323127229" version="5.0.0 Alpha 12"><![CDATA[Vänligen ange en söksträng]]></phrase>
@@ -7910,8 +7910,8 @@ Varning: Denna åtgärd kan inte ångras.]]></phrase>
 		<phrase name="reply_lower" date="1318334277" version="5.0.0 Alpha 7"><![CDATA[svara]]></phrase>
 		<phrase name="reply_prefix"><![CDATA[Sv:]]></phrase>
 		<phrase name="reply_to" date="1322153920" version="5.0.0 Alpha 11"><![CDATA[Svara på:]]></phrase>
-		<phrase name="report_a_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Report a Post]]></phrase>
-		<phrase name="reported_posts" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Reported Posts]]></phrase>
+		<phrase name="report_a_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Rapportera inlägg]]></phrase>
+		<phrase name="reported_posts" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Rapporterade inlägg]]></phrase>
 		<phrase name="reports" date="1318330242" username="vBulletin" version="5.0.5 Alpha 2"><![CDATA[Rapporter]]></phrase>
 		<phrase name="reputation"><![CDATA[Rykte]]></phrase>
 		<phrase name="requests" date="1318329803" version="5.0.0 Alpha 7"><![CDATA[Förfrågningar]]></phrase>
@@ -8055,7 +8055,7 @@ Varning: Aktivera endast det här alternativet för RSS-flöden som du litar ful
 		<phrase name="send_email_on_unapproved_post" date="1590168690" username="vBulletin" version="5.6.2 Alpha 4"><![CDATA[Skicka e-post vid ogodkänt inlägg (Aviseringar måste vara aktiverade för att e-posten ska fungera)]]></phrase>
 		<phrase name="send_message_to_x" date="1522428280" username="vBulletin" version="5.4.2 Alpha 2"><![CDATA[Skicka meddelande till {1}]]></phrase>
 		<phrase name="send_report"><![CDATA[Skicka rapport]]></phrase>
-		<phrase name="sending" date="1784235984" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Sending]]></phrase>
+		<phrase name="sending" date="1784235984" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Skickar]]></phrase>
 		<phrase name="sent_follow_request" date="1322086204" version="5.0.0 Alpha 10"><![CDATA[Din följförfrågan har skickats.]]></phrase>
 		<phrase name="sent_follow_request_to_x" date="1320280989" version="5.0.0 Beta 11"><![CDATA[Du har skickat en följförfrågan till {1}]]></phrase>
 		<phrase name="sent_items"><![CDATA[Skickat]]></phrase>
@@ -8396,8 +8396,8 @@ Observera att du fortfarande kan få viktiga e-postmeddelanden (som lösenordså
 		<phrase name="upload_attachments" date="1318501168" version="5.0.0 Alpha 7"><![CDATA[Ladda upp bilagor]]></phrase>
 		<phrase name="upload_errors"><![CDATA[Uppladdningsfel]]></phrase>
 		<phrase name="upload_file_failed_php_error_x" date="1490113766" username="vBulletin" version="5.3.1 Alpha 2"><![CDATA[Uppladdningen misslyckades. PHP-uppladdningsfel: {1}]]></phrase>
-		<phrase name="upload_file_failed_php_error_x_phplink" date="1566610530" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Upload failed with error code: {1} <br />
-<a href="https://www.php.net/manual/en/features.file-upload.errors.php" target="_blank">Please refer to PHP documentation for upload errors here.</a>]]></phrase>
+		<phrase name="upload_file_failed_php_error_x_phplink" date="1566610530" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Uppladdningen misslyckades med felkod: {1} <br />
+<a href="https://www.php.net/manual/en/features.file-upload.errors.php" target="_blank">Se PHP-dokumentationen för uppladdningsfel här.</a>]]></phrase>
 		<phrase name="upload_from_url" date="1365188161" username="vBulletin" version="5.0.3 Alpha 1"><![CDATA[Ladda upp från URL]]></phrase>
 		<phrase name="upload_more" date="1318259095" version="5.0.0 Alpha 24"><![CDATA[Ladda upp mer]]></phrase>
 		<phrase name="upload_quota_exceeded_global" date="1490662566" username="vBulletin" version="5.3.1 Alpha 2"><![CDATA[Uppladdningen misslyckades. Du har överskridit forumets uppladdningskvot på {1} med {2}.]]></phrase>
@@ -8825,10 +8825,10 @@ Helgdagar kan läggas till i <a href="admincp/index.php?locfile=calendar">Admin 
 		<phrase name="x_replied_to_z" date="1636591951" username="vBulletin" version="5.6.6 Alpha 5"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{2}">{3}</a> svarade på <a href="{4}" class="b-post__stream-post-title starter">{5}</a>]]></phrase>
 		<phrase name="x_replies" date="1261155104" version="4.0.1"><![CDATA[{1} svar]]></phrase>
 		<phrase name="x_reply" date="1325890984" version="5.0.0 Alpha 29"><![CDATA[{1} svar]]></phrase>
-		<phrase name="x_reported_a_comment_on_ys_reply_to_z" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{9}">{2}</a> reported a comment on <a href="{3}" class="user-profile reply" data-vbnamecard="{10}">{4}</a>'s <a href="{5}" class="reply-link">reply</a> to <a href="{7}" class="b-post__stream-post-title starter">{8}</a>]]></phrase>
-		<phrase name="x_reported_a_deleted_node" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{3}">{2}</a> reported a <span class="b-post__stream-post-title">[deleted node]</span>]]></phrase>
-		<phrase name="x_reported_a_reply_to_x" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a> reported a reply to <a href="{3}" class="b-post__stream-post-title starter">{4}</a>]]></phrase>
-		<phrase name="x_reported_a_topic_y" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a> reported a topic <a href="{3}" class="b-post__stream-post-title starter">{4}</a>]]></phrase>
+		<phrase name="x_reported_a_comment_on_ys_reply_to_z" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{9}">{2}</a> rapporterade en kommentar på <a href="{3}" class="user-profile reply" data-vbnamecard="{10}">{4}</a>s <a href="{5}" class="reply-link">svar</a> till <a href="{7}" class="b-post__stream-post-title starter">{8}</a>]]></phrase>
+		<phrase name="x_reported_a_deleted_node" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{3}">{2}</a> rapporterade en <span class="b-post__stream-post-title">[raderad nod]</span>]]></phrase>
+		<phrase name="x_reported_a_reply_to_x" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a> rapporterade ett svar till <a href="{3}" class="b-post__stream-post-title starter">{4}</a>]]></phrase>
+		<phrase name="x_reported_a_topic_y" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a> rapporterade ett ämne <a href="{3}" class="b-post__stream-post-title starter">{4}</a>]]></phrase>
 		<phrase name="x_responses_lower" date="1395864607" username="vBulletin" version="5.1.2 Alpha 1"><![CDATA[{1} svar]]></phrase>
 		<phrase name="x_result_in_y_seconds" date="1367854933" username="vBulletin" version="5.0.3 Alpha 3"><![CDATA[{1} resultat på {2} sekunder.]]></phrase>
 		<phrase name="x_results" date="1325890984" version="5.0.0 Alpha 20"><![CDATA[<span class="count"></span> resultat]]></phrase>
@@ -10459,7 +10459,7 @@ Användaren som du vill överföra gruppen till kommer att få ett privat meddel
 		<phrase name="background_image" date="1489712170" username="vBulletin" version="5.3.1 Alpha 1"><![CDATA[Bakgrundsbild (t.ex. <b>url(<i>image.png</i>)</b>)]]></phrase>
 		<phrase name="background_position_x" date="1255985926" version="4.0.0 Alpha 6"><![CDATA[Horisontell förskjutning för bakgrundsbild]]></phrase>
 		<phrase name="background_position_y" date="1255985894" version="4.0.0 Alpha 6"><![CDATA[Vertikal förskjutning för bakgrundsbild]]></phrase>
-		<phrase name="background_size" date="1792540019" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[Background Image Size]]></phrase>
+		<phrase name="background_size" date="1792540019" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[Bakgrundsbildens storlek]]></phrase>
 		<phrase name="background_repeat" date="1238085759" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[Bakgrundsupprepning]]></phrase>
 		<phrase name="blink" date="1238085768" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[blinkande]]></phrase>
 		<phrase name="bold_gstyle" date="1238085778" username="vBulletin" version="5.0.0 Alpha 8"><![CDATA[Fet]]></phrase>
@@ -12949,9 +12949,9 @@ Ange domäner i formatet .domain.com (inklusive den inledande punkten). Separera
 		<phrase name="setting_allowedreferrers_title"><![CDATA[Vitlista för inläggsreferenser]]></phrase>
 		<phrase name="setting_allowhtml_desc" date="1195216727" username="vBulletin" version="3.7.0 Beta 1"><![CDATA[Tillåt användare att inkludera rå HTML-kod i icke-forumspecifika områden?<br />(<b>Rekommenderas starkt inte.</b>)]]></phrase>
 		<phrase name="setting_allowhtml_title" date="1195216727" username="vBulletin" version="3.7.0 Beta 1"><![CDATA[Tillåt HTML i icke-forumspecifika områden]]></phrase>
-		<phrase name="setting_allowkeepbannedemail_desc" date="1782327462" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Allows a user to keep an email address that was valid at the time it was entered but was subsequently banned.  If this is not enabled the user will be not be allowed to save any account information until they change their email address to a valid value.  This can cause some features to stop working for that user until it is resolved.
+		<phrase name="setting_allowkeepbannedemail_desc" date="1782327462" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Tillåter en användare att behålla en e-postadress som var giltig när den angavs men senare förbjöds. Om detta inte är aktiverat får användaren inte spara någon kontoinformation förrän e-postadressen ändras till en giltig adress. Detta kan göra att vissa funktioner slutar fungera tills det åtgärdas.
 <br><br>
-Enabling this allows allows the admin to make exception to banned emails in the admincp and have the user's operate normally.]]></phrase>
+Genom att aktivera detta kan administratören göra undantag för förbjudna e-postadresser i kontrollpanelen så att användaren kan fortsätta som vanligt.]]></phrase>
 		<phrase name="setting_allowkeepbannedemail_title" date="1782327462" username="vBulletin" version="6.2.2"><![CDATA[Tillåt användare att behålla bannlysta e-postadresser]]></phrase>
 		<phrase name="setting_allowmultiregs_desc"><![CDATA[Normalt stoppar vBulletin användare från att registrera sig för flera namn genom att söka efter en kaka (cookie) på användarens dator. Om en sådan finns får användaren inte registrera ytterligare namn. <b>Obs</b>: Detta hindrar inte användare från att logga ut och sedan registrera nya konton.<br />
 <br />
@@ -12997,10 +12997,10 @@ Ställ in alternativet på 0 för att inte ha någon gräns för diskutrymmet.]]
 
 Separera varje ord med ett mellanslag.]]></phrase>
 		<phrase name="setting_badwords_title"><![CDATA[Ord som ska undantas från sökning]]></phrase>
-		<phrase name="setting_bandisposableemails_desc" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Ban emails from disposable domains. 
+		<phrase name="setting_bandisposableemails_desc" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Förbjud e-postadresser från engångsdomäner.
 <br><br>
-Use a list of known disposable email domains to ban emails automatically.  These domains are associated with spam and other undesirable users.  This will follow the "Enable Banning Options" and " Keep Banned Email" settings.]]></phrase>
-		<phrase name="setting_bandisposableemails_title" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Ban Disposable Emails]]></phrase>
+Använder en lista över kända engångsdomäner för att automatiskt förbjuda dem. Dessa domäner kopplas till spam och andra oönskade användare. Detta följer inställningarna "Aktivera avstängningsalternativ" och "Behåll förbjuden e-post".]]></phrase>
+		<phrase name="setting_bandisposableemails_title" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Förbjud engångs-e-post]]></phrase>
 		<phrase name="setting_banemail_desc" date="1239102304" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[Listor över blockerade e-postadresser: Du kan blockera e-postadresser från att registrera sig och göra inlägg. Skriv in den fullständiga e-postadressen (user@example.com) eller använd en del av en e-postadress (som @example.com).<br />
 <br />
 Observera att delar av e-postadresser matchas från <em>slutet</em> av adressen om du inte aktiverar "Aggressiv e-postblockering" nedan. Om du blockerar @example.com blockerar du därför user@example.com, men om du blockerar @example kommer den användaren <em>inte</em> att blockeras. Om du aktiverar "Aggressiv e-postblockering" skulle user@example.com blockeras av @example.<br />
@@ -13240,8 +13240,8 @@ Observera att det alltid är tillåtet att återställa visningsnamnet till sitt
 <p class="header">Microsoft</p>
 <p>Microsoft E-post med SMTP och OAuth-autentisering</p>]]></phrase>
 		<phrase name="setting_email_type_title" date="1758319074" username="vBulletin" version="6.1.5 Alpha 3"><![CDATA[E-postleverantör]]></phrase>
-		<phrase name="setting_emailfloodtime_desc" date="1781134382" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[Time in seconds that must elapse between emails sent by a user.  This does not affect emails send as a side effect of user actions such as notifications or does it apply to Admins.  Currently only the "contact us" emails are affected.  
-<br /><br />Set to 0 to disable.]]></phrase>
+		<phrase name="setting_emailfloodtime_desc" date="1781134382" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[Tid i sekunder som måste gå mellan e-postmeddelanden som skickas av en användare. Detta påverkar inte automatiska e-postmeddelanden som aviseringar och gäller inte administratörer. För närvarande påverkas endast "Kontakta oss"-meddelanden.
+<br /><br />Ange 0 för att inaktivera.]]></phrase>
 		<phrase name="setting_emailfloodtime_title" date="1199365182" username="vBulletin" version="3.7.0 Beta 4"><![CDATA[E-postöversvämningskontroll]]></phrase>
 		<phrase name="setting_emailpreview_desc" date="1663892197" username="vBulletin" version="5.7.1 Alpha 4"><![CDATA[Den här inställningen låter dig ange hur många tecken av ett inlägg som ska visas i e-postmeddelanden.<br />
 <br />
@@ -14160,9 +14160,9 @@ Placera ett mellanslag eller en radbrytning mellan varje IP-adress.]]></phrase>
 		<phrase name="setting_vb_antispam_sfs_username_title" date="1361318604" username="vBulletin" version="5.0.1 Alpha 2"><![CDATA[Användarnamnskontroll för Stop Forum Spam]]></phrase>
 		<phrase name="setting_vb_antispam_type_desc" date="1361408887" username="vBulletin" version="5.0.1 Alpha 2"><![CDATA[Aktiverar Akismet-tjänsten för att skanna innehåll som publiceras på forumet. Motsvarande API-nyckel för tjänsten måste anges.]]></phrase>
 		<phrase name="setting_vb_antispam_type_title" date="1361408887" username="vBulletin" version="5.0.1 Alpha 2"><![CDATA[Anti-Spam Akismet-tjänst]]></phrase>
-		<phrase name="setting_verifyemail_desc"><![CDATA[If you set this option to 'Yes' new members will not be allowed to post messages until they visit a link that is sent to them in an email when they sign up.<br />
+		<phrase name="setting_verifyemail_desc"><![CDATA[Om du ställer in detta alternativ på 'Ja' får nya medlemmar inte skriva inlägg förrän de besöker en länk som skickas via e-post vid registrering.<br />
 <br />
-If a user's account is not activated by the user visiting the link, it will remain in the 'Users Awaiting Email Confirmation' usergroup.]]></phrase>
+Om kontot inte aktiveras via länken förblir det i användargruppen 'Användare som väntar på e-postbekräftelse'.]]></phrase>
 		<phrase name="setting_verifyemail_title" date="1358188434" username="vBulletin" version="5.0.0 Beta 27"><![CDATA[Verifiera e-postadress vid registrering]]></phrase>
 		<phrase name="setting_viewattachedimages_desc" date="1440179594" username="vBulletin" version="5.1.10 Alpha 2"><![CDATA[Påverkar endast rutan "Bifogade filer".<br /><br />
 Om miniatyrbilder är aktiverade måste skapandet av miniatyrbilder aktiveras i nästa alternativ.<br /><br />Ställ in detta på "Nej" om du vill spara bandbredd eller serverresurser.]]></phrase>

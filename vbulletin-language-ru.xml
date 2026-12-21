@@ -756,7 +756,7 @@
 		<phrase name="api_disabled_options" date="1443624365" username="vBulletin" version="5.1.11 Alpha 2"><![CDATA[<b>Предупреждение:</b> vBulletin API в данный момент отключен в настройках. Для корректной работы API необходимо <a href="admincp/options.php?do=options&amp;dogroup=api">включить систему API</a>.]]></phrase>
 		<phrase name="api_key" date="1286978476" version="4.0.9"><![CDATA[API-ключ]]></phrase>
 		<phrase name="api_key_description" date="1286982906" version="4.0.9"><![CDATA[API-ключ предназначен для подключения клиентов к вашему vBulletin. Вам нужно предоставить его издателям клиентов.]]></phrase>
-		<phrase name="api_key_empty" date="1286982326" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[You don't have an API key generated yet. Please click the following button to generate one. The API key is required for clients to connect to the forum.]]></phrase>
+		<phrase name="api_key_empty" date="1286982326" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[API-ключ ещё не создан. Нажмите кнопку ниже, чтобы сгенерировать его. API-ключ необходим клиентам для подключения к форуму.]]></phrase>
 		<phrase name="api_log" date="1288620438" version="4.0.9"><![CDATA[Лог API]]></phrase>
 		<phrase name="api_stats" date="1288763498" version="4.0.9"><![CDATA[Статистика API]]></phrase>
 		<phrase name="are_you_sure_allow_domains" date="1737059539" username="vBulletin" version="6.1.1 Alpha 2"><![CDATA[Вы уверены, что хотите разрешить следующие домены?]]></phrase>
@@ -820,7 +820,7 @@
 		<phrase name="confirm_deletion_x"><![CDATA[Подтверждение удаления: <span class="normal">{1}</span>]]></phrase>
 		<phrase name="confirm_domain_access_changes" date="1737056151" username="vBulletin" version="6.1.1 Alpha 2"><![CDATA[Подтвердить изменения доступа к доменам]]></phrase>
 		<phrase name="confirm_domain_delete" date="1737055288" username="vBulletin" version="6.1.1 Alpha 2"><![CDATA[Подтвердить удаление домена]]></phrase>
-		<phrase name="confirm_regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[<b>Warning:</b> Regenerating the API key will cause existing API clients to stop working until they are updated with the new key. <br/><br/>This action cannot be undone. <br/><br/>Are you sure you want to regenerate the API key?]]></phrase>
+		<phrase name="confirm_regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[<b>Внимание:</b> повторная генерация API-ключа приведёт к тому, что существующие API-клиенты перестанут работать до обновления с новым ключом. <br/><br/>Это действие нельзя отменить. <br/><br/>Вы уверены, что хотите пересоздать API-ключ?]]></phrase>
 		<phrase name="continue"><![CDATA[Продолжить]]></phrase>
 		<phrase name="control_panel_log"><![CDATA[Лог панели управления]]></phrase>
 		<phrase name="controls"><![CDATA[Управление]]></phrase>
@@ -1018,7 +1018,7 @@
 		<phrase name="rebuild_style_information"><![CDATA[Перестроить информацию о стилях]]></phrase>
 		<phrase name="referrals_by_user" date="1584636229" username="vBulletin" version="5.6.1 Alpha 4"><![CDATA[Рефералы по пользователю]]></phrase>
 		<phrase name="referrals_for_time_period" date="1584636255" username="vBulletin" version="5.6.1 Alpha 4"><![CDATA[Рефералы за период времени]]></phrase>
-		<phrase name="regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Regenerate Key]]></phrase>
+		<phrase name="regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Пересоздать ключ]]></phrase>
 		<phrase name="remove_sitemap_session" date="1232124527" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[Удалить сессию карты сайта]]></phrase>
 		<phrase name="repeat_process"><![CDATA[Повторить процесс]]></phrase>
 		<phrase name="replace_with_text"><![CDATA[Заменить текстом]]></phrase>
@@ -1201,7 +1201,7 @@
 		<phrase name="duplicate_permissions" date="1213891230" version="3.8.0 Alpha 1"><![CDATA[Дублировать права]]></phrase>
 		<phrase name="email_manager" date="1756161333" username="vBulletin" version="6.1.5 Alpha 3"><![CDATA[Управление почтой]]></phrase>
 		<phrase name="engineering" date="1260572595" version="4.0.0 Release Candidate 2"><![CDATA[Инженерия]]></phrase>
-		<phrase name="enter_administrator_notes" date="1790286592" username="vBulletin" version="6.2.5 Alpha 1"><![CDATA[Enter Administrator Notes]]></phrase>
+		<phrase name="enter_administrator_notes" date="1790286592" username="vBulletin" version="6.2.5 Alpha 1"><![CDATA[Введите заметки администратора]]></phrase>
 		<phrase name="event_highlights_gcphome" date="1577464206" username="vBulletin" version="5.5.7 Alpha 2"><![CDATA[Выделения событий]]></phrase>
 		<phrase name="expand_group"><![CDATA[Развернуть группу]]></phrase>
 		<phrase name="externallogin" date="1524531372" username="vBulletin" version="5.4.2 Alpha 4"><![CDATA[Вход через сторонние сервисы]]></phrase>
@@ -1289,7 +1289,7 @@
 		<phrase name="search_social_groups_gcphome" date="1215700563" version="5.0.0 Alpha 8"><![CDATA[Поиск групп]]></phrase>
 		<phrase name="search_terms_len_x_y" date="1588008004" username="vBulletin" version="5.6.2 Alpha 3"><![CDATA[Примечание: MySQL будет искать только термины длиной от {1} до {2} символов.]]></phrase>
 		<phrase name="search_type_gcphome" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[Тип поиска]]></phrase>
-		<phrase name="send_email_to_users" date="1784141046" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Send Messages to Users]]></phrase>
+		<phrase name="send_email_to_users" date="1784141046" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Отправить сообщения пользователям]]></phrase>
 		<phrase name="server_load_averages"><![CDATA[Средняя нагрузка на сервер]]></phrase>
 		<phrase name="server_stats" date="1728926678" username="vBulletin" version="6.0.8 Alpha 4"><![CDATA[Статистика сервера]]></phrase>
 		<phrase name="server_type"><![CDATA[Тип сервера]]></phrase>
@@ -1298,7 +1298,7 @@
 		<phrase name="smilie_manager_gcphome" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[Управление смайлами]]></phrase>
 		<phrase name="social_group_categories_gcphome" date="1215700592" version="5.0.0 Alpha 8"><![CDATA[Категории групп]]></phrase>
 		<phrase name="social_groups_gcphome" date="1592342294" username="vBulletin" version="5.6.3 Alpha 2"><![CDATA[Группы]]></phrase>
-		<phrase name="spam_management_gcphome" date="1361404806" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[Spam Management]]></phrase>
+		<phrase name="spam_management_gcphome" date="1361404806" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[Управление спамом]]></phrase>
 		<phrase name="special_thanks_and_contributions" date="1383769043" username="vBulletin" version="5.1.0 Alpha 4"><![CDATA[Особая благодарность]]></phrase>
 		<phrase name="statistics_and_logs"><![CDATA[Статистика и логи]]></phrase>
 		<phrase name="style_manager_gcphome" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[Управление стилями]]></phrase>
@@ -1664,7 +1664,7 @@
 		<phrase name="can_upload_sig_img" date="1142519066" version="3.6.0 Beta 1"><![CDATA[Может загружать изображения для подписи]]></phrase>
 		<phrase name="can_use_all_maintenance" date="1380576779" username="vBulletin" version="5.1.0 Alpha 2"><![CDATA[Может использовать все инструменты обслуживания]]></phrase>
 		<phrase name="can_use_animated_channel_icon" date="1358374728" username="vBulletin" version="5.0.0 Beta 27"><![CDATA[Может загружать анимированные иконки каналов]]></phrase>
-		<phrase name="can_use_bookmarks" date="1781043286" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[Can Use Bookmarks]]></phrase>
+		<phrase name="can_use_bookmarks" date="1781043286" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[Может использовать закладки]]></phrase>
 		<phrase name="can_use_custom_title"><![CDATA[Может использовать свой титул]]></phrase>
 		<phrase name="can_use_displayname" date="1726072893" username="vBulletin" version="6.0.8 Alpha 2"><![CDATA[Может редактировать отображаемое имя]]></phrase>
 		<phrase name="can_use_email_to_friend" date="1358209174" version="5.0.0 Beta 27"><![CDATA[Может использовать функцию «Отправить другу по почте»]]></phrase>
@@ -1912,7 +1912,7 @@
 		<phrase name="edit_user"><![CDATA[Редактировать пользователя]]></phrase>
 		<phrase name="email_options"><![CDATA[Опции Email]]></phrase>
 		<phrase name="email_password_reminder_to_user"><![CDATA[Отправить напоминание пароля пользователю]]></phrase>
-		<phrase name="email_to_send_at_once_gcpuser" date="1784141107" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Messages to send at once:]]></phrase>
+		<phrase name="email_to_send_at_once_gcpuser" date="1784141107" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Сообщений за один раз:]]></phrase>
 		<phrase name="email_will_be_sent_in_user_specified_language"><![CDATA[Примечание: Письмо будет отправлено на языке, выбранном пользователем в профиле.]]></phrase>
 		<phrase name="enter_image_url_gcpuser" date="1150468466" username="vBulletin" version="5.0.0 Alpha 8"><![CDATA[Пожалуйста, введите URL вашего изображения:]]></phrase>
 		<phrase name="external_connections" date="1268247025" version="4.0.4"><![CDATA[Внешние подключения]]></phrase>
@@ -1962,12 +1962,12 @@
 		<phrase name="message_email" date="1663866479" username="vBulletin" version="5.7.1 Alpha 4"><![CDATA[Сообщение: <dfn>Для форматирования письма используйте HTML. Без HTML письмо будет выглядеть как сплошной текст.</dfn>]]></phrase>
 		<phrase name="message_invite_email" date="1572904833" username="vBulletin" version="5.5.6 Alpha 3"><![CDATA[Сообщение <dfn>Вы можете использовать переменные: <code>&#123;email&#125;</code>, <code>&#123;sitename&#125;</code>, <code>&#123;registerurl&#125;</code> и др.</dfn>]]></phrase>
 		<phrase name="message_pm" date="1784235852" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[<details open>
-<summary>Message:</summary>
-<p>To format your outgoing private message, you may use BBCODE syntax.</p>
-<p>In the message, you may use $userid, $username, and $email</p>
+<summary>Сообщение:</summary>
+<p>Для форматирования исходящего личного сообщения можно использовать синтаксис BBCODE.</p>
+<p>В сообщении можно использовать переменные $userid, $username и $email</p>
 </details>
 ]]></phrase>
-		<phrase name="message_type" date="1784063748" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Message Type]]></phrase>
+		<phrase name="message_type" date="1784063748" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Тип сообщения]]></phrase>
 		<phrase name="moderate_followers_gcpuser" date="1320280989" version="5.0.0 Alpha 23"><![CDATA[Включить запрос на подписку]]></phrase>
 		<phrase name="move_user_to_usergroup_gcpuser" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[Переместить пользователя в группу]]></phrase>
 		<phrase name="moved_users_successfully" date="1481329774" username="vBulletin" version="5.2.6 Alpha 4"><![CDATA[Пользователи успешно перемещены]]></phrase>
@@ -2025,7 +2025,7 @@
 		<phrase name="starting_at_result"><![CDATA[Начиная с результата]]></phrase>
 		<phrase name="successfully_reset_mfa" date="1488849164" username="vBulletin" version="5.3.0 Beta 1"><![CDATA[Двухфакторная аутентификация успешно сброшена]]></phrase>
 		<phrase name="test"><![CDATA[Тест]]></phrase>
-		<phrase name="test_email_only" date="1784157966" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[<details open><summary>Test Message Only?</summary><dfn>(Will not send any messages out)</dfn></details>]]></phrase>
+		<phrase name="test_email_only" date="1784157966" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[<details open><summary>Только тестовое сообщение?</summary><dfn>(Сообщения не будут отправлены)</dfn></details>]]></phrase>
 		<phrase name="text_to_separate_addresses_by"><![CDATA[Разделитель адресов: <dfn>По умолчанию пробел. Можно использовать запятую для CSV.</dfn>]]></phrase>
 		<phrase name="there_are_no_changes_to_revert" date="1343341489" version="5.0.0 Alpha 31"><![CDATA[Нет изменений для отката]]></phrase>
 		<phrase name="there_are_no_changes_to_save" date="1343341489" version="5.0.0 Alpha 31"><![CDATA[Нет изменений для сохранения]]></phrase>
@@ -2412,7 +2412,7 @@ Now
 		<phrase name="open_basedir_in_effect"><![CDATA[Настройка PHP <b>open_basedir</b> была установлена в значение {1}. Загруженный файл был сохранен за пределами этой директории и недоступен для чтения. Вам необходимо связаться с вашим хостинг-провайдером и попросить их указать <b>upload_tmp_dir</b> внутри {1}. Обратите внимание, что PHP должен иметь возможность чтения и записи в эту директорию.]]></phrase>
 		<phrase name="pass"><![CDATA[Пройдено]]></phrase>
 		<phrase name="payment_api_tests" date="1147366109" username="vBulletin" version="3.6.0 Beta 1"><![CDATA[Тесты API платежей]]></phrase>
-		<phrase name="pertinent_php_settings" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Pertinent PHP Settings]]></phrase>
+		<phrase name="pertinent_php_settings" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Актуальные настройки PHP]]></phrase>
 		<phrase name="problematic_server_modules" date="1203957445" username="vBulletin" version="3.7.0 Beta 6"><![CDATA[Проблемные модули веб-сервера]]></phrase>
 		<phrase name="problematic_server_modules_explained" date="1203957591" username="vBulletin" version="3.7.0 Beta 6"><![CDATA[Некоторые модули сервера могут вызывать скрытые проблемы с vBulletin, эти диагностические средства помогут определить, установлены ли данные модули.]]></phrase>
 		<phrase name="replyto_email" date="1756162965" username="vBulletin" version="6.1.5 Alpha 3"><![CDATA[Email для ответа (ReplyTo)]]></phrase>
@@ -2454,7 +2454,7 @@ Now
 <br />
 Если строки выше выглядят правильно, тест завершен. Функции электронной почты на вашем сервере настроены правильно.<br />
 Если строки в этом письме сливаются в одну или вы видите HTML-теги как обычный текст, возможно, в конфигурации вашего почтового сервера есть ошибка. Пожалуйста, убедитесь, что он настроен правильно.]]></phrase>
-		<phrase name="vbulletin_email_test_withf" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[vBulletin Email Test (With -f Parameter)]]></phrase>
+		<phrase name="vbulletin_email_test_withf" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Тест почты vBulletin (с параметром -f)]]></phrase>
 		<phrase name="verify_following_manifests" date="1649985846" username="vBulletin" version="5.6.9 Alpha 1"><![CDATA[<span class="warning-red">ВАЖНО:</span> Прежде чем продолжить, убедитесь, что вы узнаете следующие файлы манифестов и что они действительны:
 {1}
 Из соображений безопасности эти файлы манифестов не должны быть доступны для записи веб-сервером. Если это так, обязательно проверьте каждый из них, так как они могут содержать вредоносный код или данные.]]></phrase>
@@ -3438,7 +3438,7 @@ ID транзакции: {7}<br />
 		<phrase name="error_in_template_x_y"><![CDATA[При попытке оценить шаблон «{1}» произошла следующая ошибка:<br />{2}<br />Вероятно, это вызвано неверно составленным условным выражением.]]></phrase>
 		<phrase name="error_invalid_currency_symbols" date="1553644832" username="vBulletin" version="5.5.2 Alpha 3"><![CDATA[Каждая валюта должна быть в отдельной строке в формате «код|символ», например «usd|US$». Строка {1} с текстом «{2}» неверна.]]></phrase>
 		<phrase name="error_invalid_facebook_session" date="1412099045" username="vBulletin" version="5.1.5 Alpha 2"><![CDATA[Токен авторизации Facebook недействителен.]]></phrase>
-		<phrase name="error_loading_dialog_form" date="1791400907" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[That action could not be completed. Please try again.]]></phrase>
+		<phrase name="error_loading_dialog_form" date="1791400907" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Не удалось выполнить это действие. Пожалуйста, попробуйте ещё раз.]]></phrase>
 		<phrase name="error_loading_editor" date="1318504413" version="5.0.0 Alpha 7"><![CDATA[Ошибка при загрузке редактора.]]></phrase>
 		<phrase name="error_loading_humanverify_form" date="1438958470" username="vBulletin" version="5.1.10 Alpha 1"><![CDATA[Ошибка при загрузке формы проверки]]></phrase>
 		<phrase name="error_loading_preview" date="1348525964" version="5.0.0 Beta 12"><![CDATA[Ошибка при загрузке предварительного просмотра]]></phrase>
@@ -3594,7 +3594,7 @@ ID транзакции: {7}<br />
 		<phrase name="invalid_infraction_usergroup" date="1150741401" username="vBulletin" version="3.6.0 Beta 3"><![CDATA[У вас не может быть определен один и тот же уровень баллов более одного раза для одной и той же группы пользователей. Записи «Для всех групп пользователей» должны иметь уникальный уровень баллов относительно всех остальных записей.]]></phrase>
 		<phrase name="invalid_language_specified"><![CDATA[Указан недопустимый язык]]></phrase>
 		<phrase name="invalid_locale"><![CDATA[Локаль «{1}» не найдена на этом сервере.]]></phrase>
-		<phrase name="invalid_math_expression" date="1783034945" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Invalid Math Expression: "{1}"]]></phrase>
+		<phrase name="invalid_math_expression" date="1783034945" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Недопустимое математическое выражение: "{1}"]]></phrase>
 		<phrase name="invalid_message_recipient" date="1399335320" username="vBulletin" version="5.1.1 Release Candidate 1"><![CDATA[Недопустимый получатель сообщения]]></phrase>
 		<phrase name="invalid_moderator_specified"><![CDATA[Указан недопустимый модератор]]></phrase>
 		<phrase name="invalid_move_folder" date="1351191299" username="vBulletin" version="5.0.0 Beta 17"><![CDATA[Указана недопустимая папка для перемещения сообщения(й).]]></phrase>
@@ -3831,7 +3831,7 @@ EVERY_TWO_YEARS
 		<phrase name="pmfloodcheck" date="1471284830" username="vBulletin" version="5.2.4 Alpha 4"><![CDATA[Этот форум требует ожидания в {1} секунд между личными сообщениями. Попробуйте через {2} сек.]]></phrase>
 		<phrase name="pmrecipientsnotfound" date="1253207790" version="4.0.0 Alpha 3"><![CDATA[Следующие пользователи не найдены: <ol class="commalist"><li>{1}</li></ol>]]></phrase>
 		<phrase name="pmrecipturnedoff" date="1200500926" username="vBulletin" version="3.7.0 Beta 4"><![CDATA[{1} решил(а) не получать личные сообщения или не имеет на это прав.]]></phrase>
-		<phrase name="pms_sent_successfully" date="1784236424" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Private Messages Sent Successfully]]></phrase>
+		<phrase name="pms_sent_successfully" date="1784236424" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Личные сообщения успешно отправлены]]></phrase>
 		<phrase name="pmtoomanyrecipients"><![CDATA[Слишком много получателей — вы пытаетесь отправить сообщение {1} пользователям, но вам разрешено только {2}.]]></phrase>
 		<phrase name="post_icon_path_existing_file_x" date="1471622534" username="vBulletin" version="5.2.4 Alpha 4"><![CDATA[Сегмент пути иконок сообщений {1} уже существует и является файлом. Пожалуйста, выберите другое имя.]]></phrase>
 		<phrase name="postfloodcheck"><![CDATA[Этот форум требует ожидания в {1} секунд между сообщениями. Попробуйте через {2} сек.]]></phrase>
@@ -4696,7 +4696,7 @@ EVERY_TWO_YEARS
 		<phrase name="community_overview_gfaqtitle" date="1364328143" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[Общая помощь]]></phrase>
 		<phrase name="content_advanced_gfaqtitle" date="1560294757" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[Расширенное редактирование (с использованием BBCode)]]></phrase>
 		<phrase name="content_attachments_gfaqtitle" date="1369334332" username="vBulletin" version="5.0.3 Beta 1"><![CDATA[Как мне управлять вложениями?]]></phrase>
-		<phrase name="content_flag_gfaqtitle" date="1364583389" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Reporting Inappropriate Content]]></phrase>
+		<phrase name="content_flag_gfaqtitle" date="1364583389" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Жалоба на неприемлемый контент]]></phrase>
 		<phrase name="content_links_gfaqtitle" date="1369334642" username="vBulletin" version="5.0.3 Beta 1"><![CDATA[Как мне делиться ссылками и видео?]]></phrase>
 		<phrase name="content_messages_gfaqtitle" date="1365772870" username="vBulletin" version="5.0.2 Beta 1"><![CDATA[Отправка сообщений другим пользователям]]></phrase>
 		<phrase name="content_overview_gfaqtitle" date="1364328194" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[Создание контента]]></phrase>
@@ -4800,7 +4800,7 @@ EVERY_TWO_YEARS
 		<phrase name="days_after_topic_created" date="1741989266" username="vBulletin" version="6.1.2 Alpha 2"><![CDATA[X дней после создания темы]]></phrase>
 		<phrase name="deleted_channeltask_successfully" date="1741978569" username="vBulletin" version="6.1.2 Alpha 3"><![CDATA[Задача канала успешно удалена]]></phrase>
 		<phrase name="edit_channel_task" date="1741993892" username="vBulletin" version="6.1.2 Alpha 2"><![CDATA[Редактировать задачу канала]]></phrase>
-		<phrase name="expiring_redirect" date="1791313200" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[This redirect will expire]]></phrase>
+		<phrase name="expiring_redirect" date="1791313200" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Срок действия этого перенаправления истечёт]]></phrase>
 		<phrase name="from_the"><![CDATA[С]]></phrase>
 		<phrase name="last_day"><![CDATA[Последний день]]></phrase>
 		<phrase name="last_year"><![CDATA[Последний год]]></phrase>
@@ -5096,9 +5096,9 @@ EVERY_TWO_YEARS
 		<phrase name="bbcodes" date="1446211972" username="vBulletin" version="5.1.11 Alpha 2"><![CDATA[BB-коды]]></phrase>
 		<phrase name="bgfill_blur" date="1699661442" username="vBulletin" version="6.0.3 Alpha 1"><![CDATA[Размытие]]></phrase>
 		<phrase name="bgfill_primary_color" date="1699661433" username="vBulletin" version="6.0.3 Alpha 1"><![CDATA[Основной цвет]]></phrase>
-		<phrase name="birthday_sort_alphabetical" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Alphabetically]]></phrase>
-		<phrase name="birthday_sort_lastvisit" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Last Login Date]]></phrase>
-		<phrase name="birthday_sort_order" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Sort Order]]></phrase>
+		<phrase name="birthday_sort_alphabetical" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[По алфавиту]]></phrase>
+		<phrase name="birthday_sort_lastvisit" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[По дате последнего входа]]></phrase>
+		<phrase name="birthday_sort_order" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Порядок сортировки]]></phrase>
 		<phrase name="block_user" date="1363878436" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[Также заблокировать этого пользователя]]></phrase>
 		<phrase name="blog_icon" date="1329924935" version="5.0.0 Alpha 19"><![CDATA[Иконка блога]]></phrase>
 		<phrase name="blog_owner" date="1318502879" version="5.0.0 Alpha 31"><![CDATA[Владелец блога]]></phrase>
@@ -5157,7 +5157,7 @@ EVERY_TWO_YEARS
 		<phrase name="cannot_upload_attachments" date="1481931508" username="vBulletin" version="5.2.6 Alpha 5"><![CDATA[Вы не можете загружать вложения в этом канале]]></phrase>
 		<phrase name="cant_edit_in_simple_search_form" date="1349735740" username="vBulletin" version="5.0.0 Beta 15"><![CDATA[Критерии поиска невозможно отредактировать в простой форме поиска.]]></phrase>
 		<phrase name="capitalize" date="1440622769" username="vBulletin" version="5.1.10 Alpha 3"><![CDATA[Все Прописные]]></phrase>
-		<phrase name="caps_lock_is_on" date="1784660832" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Caps Lock is on!]]></phrase>
+		<phrase name="caps_lock_is_on" date="1784660832" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Включён Caps Lock!]]></phrase>
 		<phrase name="categories" date="1226620352" version="4.0.0 Alpha 1"><![CDATA[Категории]]></phrase>
 		<phrase name="category" date="1380756659" username="vBulletin" version="5.1.0 Alpha 2"><![CDATA[Категория]]></phrase>
 		<phrase name="center" date="1461788510" username="vBulletin" version="5.2.3 Alpha 1"><![CDATA[По центру]]></phrase>
@@ -5757,10 +5757,10 @@ EVERY_TWO_YEARS
 		<phrase name="errors" date="1190904785" username="vBulletin" version="3.7.0 Beta 1"><![CDATA[Ошибки]]></phrase>
 		<phrase name="errors_occurred_when_submitted" date="1345048089" version="5.0.0 Alpha 35"><![CDATA[При отправке возникли следующие ошибки]]></phrase>
 		<phrase name="event"><![CDATA[Событие]]></phrase>
-		<phrase name="event_dst_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Apply a daylight savings (+1 hour) adjustment to the selected timezone when interpreting the event times. This reflects DST as of when the event is entered.]]></phrase>
-		<phrase name="event_dst_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Daylight Savings]]></phrase>
-		<phrase name="event_timezone_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[The timezone the start and end times are entered in. Event times are always displayed in each viewer's own timezone.]]></phrase>
-		<phrase name="event_timezone_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Timezone]]></phrase>
+		<phrase name="event_dst_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Применять поправку на летнее время (+1 час) к выбранному часовому поясу при расчёте времени события. Это отражает летнее время на момент добавления события.]]></phrase>
+		<phrase name="event_dst_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Летнее время]]></phrase>
+		<phrase name="event_timezone_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Часовой пояс, в котором указаны время начала и окончания. Время событий всегда отображается в часовом поясе каждого пользователя.]]></phrase>
+		<phrase name="event_timezone_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Часовой пояс]]></phrase>
 		<phrase name="events_only" date="1482346895" username="vBulletin" version="5.2.6 Alpha 5"><![CDATA[Только события]]></phrase>
 		<phrase name="events_per_month" date="1487780656" username="vBulletin" version="5.3.0 Alpha 1"><![CDATA[Макс. событий в месяц]]></phrase>
 		<phrase name="eventstartdate" date="1489444158" username="vBulletin" version="5.3.0 Beta 1"><![CDATA[Начало события]]></phrase>
@@ -5905,7 +5905,7 @@ EVERY_TWO_YEARS
 		<phrase name="global_section_notice" date="1585862396" username="vBulletin" version="5.6.2 Alpha 1"><![CDATA[Глобальный раздел — изменения в модулях этого раздела повлияют на все страницы]]></phrase>
 		<phrase name="go"><![CDATA[ОК]]></phrase>
 		<phrase name="go_back"><![CDATA[Назад]]></phrase>
-		<phrase name="go_to_block_pm_list" date="1789174120" username="vBulletin" version="6.2.4 Alpha 4"><![CDATA[Go to Block PM List]]></phrase>
+		<phrase name="go_to_block_pm_list" date="1789174120" username="vBulletin" version="6.2.4 Alpha 4"><![CDATA[Перейти к списку блокировки ЛС]]></phrase>
 		<phrase name="go_to_ellipsis" date="1424889585" username="vBulletin" version="5.1.7 Alpha 3"><![CDATA[Перейти к...]]></phrase>
 		<phrase name="go_to_first_new_post"><![CDATA[Перейти к первому новому сообщению]]></phrase>
 		<phrase name="go_to_ignore_list" date="1318428672" version="5.0.0 Alpha 25"><![CDATA[Перейти к списку игнорирования]]></phrase>
@@ -6578,7 +6578,7 @@ EVERY_TWO_YEARS
 		<phrase name="please_enter_your_date_of_birth" date="1318423454" version="5.0.0 Alpha 7"><![CDATA[Пожалуйста, введите вашу дату рождения]]></phrase>
 		<phrase name="please_enter_your_email_address" date="1343631361" version="5.0.0 Alpha 31"><![CDATA[Пожалуйста, введите ваш адрес электронной почты.]]></phrase>
 		<phrase name="please_enter_your_parent_or_guardians_email_address" date="1343631389" version="5.0.0 Alpha 31"><![CDATA[Пожалуйста, введите Email адрес вашего родителя или опекуна.]]></phrase>
-		<phrase name="please_enter_your_reason_why_you_want_to_report_this_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Please enter your reason why you want to report this post. The report a post feature is ONLY to be used to report spam, advertising messages, and problematic (harassment, fighting, or rude) posts.]]></phrase>
+		<phrase name="please_enter_your_reason_why_you_want_to_report_this_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Пожалуйста, укажите причину жалобы на это сообщение. Функция жалоб предназначена ТОЛЬКО для сообщений о спаме, рекламе и нарушениях (преследование, оскорбления, агрессия).]]></phrase>
 		<phrase name="please_login_to_view_private_messages" date="1337640658" version="5.0.0 Alpha 27"><![CDATA[Пожалуйста, войдите в свою учетную запись, чтобы просмотреть личные сообщения.]]></phrase>
 		<phrase name="please_login_to_view_subscribed_posts" date="1323127182" version="5.0.0 Alpha 15"><![CDATA[Пожалуйста, войдите в систему, чтобы увидеть ваши подписки.]]></phrase>
 		<phrase name="please_provide_search_string" date="1323127229" version="5.0.0 Alpha 12"><![CDATA[Пожалуйста, введите строку поиска]]></phrase>
@@ -6785,8 +6785,8 @@ EVERY_TWO_YEARS
 		<phrase name="reply_lower" date="1318334277" version="5.0.0 Alpha 7"><![CDATA[ответ]]></phrase>
 		<phrase name="reply_prefix"><![CDATA[Re:]]></phrase>
 		<phrase name="reply_to" date="1322153920" version="5.0.0 Alpha 11"><![CDATA[Ответ на:]]></phrase>
-		<phrase name="report_a_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Report a Post]]></phrase>
-		<phrase name="reported_posts" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Reported Posts]]></phrase>
+		<phrase name="report_a_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Пожаловаться на сообщение]]></phrase>
+		<phrase name="reported_posts" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Жалобы на сообщения]]></phrase>
 		<phrase name="reports" date="1318330242" username="vBulletin" version="5.0.5 Alpha 2"><![CDATA[Жалобы]]></phrase>
 		<phrase name="reputation"><![CDATA[Репутация]]></phrase>
 		<phrase name="requests" date="1318329803" version="5.0.0 Alpha 7"><![CDATA[Запросы]]></phrase>
@@ -6926,7 +6926,7 @@ EVERY_TWO_YEARS
 		<phrase name="send_email_on_unapproved_post" date="1590168690" username="vBulletin" version="5.6.2 Alpha 4"><![CDATA[Отправлять Email при появлении неодобренного сообщения (уведомления должны быть включены)]]></phrase>
 		<phrase name="send_message_to_x" date="1522428280" username="vBulletin" version="5.4.2 Alpha 2"><![CDATA[Написать пользователю {1}]]></phrase>
 		<phrase name="send_report"><![CDATA[Отправить жалобу]]></phrase>
-		<phrase name="sending" date="1784235984" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Sending]]></phrase>
+		<phrase name="sending" date="1784235984" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Отправка]]></phrase>
 		<phrase name="sent_follow_request" date="1322086204" version="5.0.0 Alpha 10"><![CDATA[Запрос на подписку отправлен.]]></phrase>
 		<phrase name="sent_follow_request_to_x" date="1320280989" version="5.0.0 Beta 11"><![CDATA[Вы отправили запрос на подписку пользователю {1}]]></phrase>
 		<phrase name="sent_items"><![CDATA[Отправленные]]></phrase>
@@ -7262,8 +7262,8 @@ EVERY_TWO_YEARS
 		<phrase name="upload_attachments" date="1318501168" version="5.0.0 Alpha 7"><![CDATA[Загрузить вложения]]></phrase>
 		<phrase name="upload_errors"><![CDATA[Ошибки при загрузке]]></phrase>
 		<phrase name="upload_file_failed_php_error_x" date="1490113766" username="vBulletin" version="5.3.1 Alpha 2"><![CDATA[Загрузка не удалась. Ошибка PHP: {1}]]></phrase>
-		<phrase name="upload_file_failed_php_error_x_phplink" date="1566610530" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Upload failed with error code: {1} <br />
-<a href="https://www.php.net/manual/en/features.file-upload.errors.php" target="_blank">Please refer to PHP documentation for upload errors here.</a>]]></phrase>
+		<phrase name="upload_file_failed_php_error_x_phplink" date="1566610530" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Ошибка загрузки, код: {1} <br />
+<a href="https://www.php.net/manual/en/features.file-upload.errors.php" target="_blank">См. документацию PHP об ошибках загрузки здесь.</a>]]></phrase>
 		<phrase name="upload_from_url" date="1365188161" username="vBulletin" version="5.0.3 Alpha 1"><![CDATA[Загрузить по ссылке]]></phrase>
 		<phrase name="upload_more" date="1318259095" version="5.0.0 Alpha 24"><![CDATA[Загрузить еще]]></phrase>
 		<phrase name="upload_quota_exceeded_global" date="1490662566" username="vBulletin" version="5.3.1 Alpha 2"><![CDATA[Загрузка не удалась. Вы превысили общую квоту форума ({1}) на {2}.]]></phrase>
@@ -7688,10 +7688,10 @@ EVERY_TWO_YEARS
 		<phrase name="x_replied_to_z" date="1636591951" username="vBulletin" version="5.6.6 Alpha 5"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{2}">{3}</a> ответил(а) в теме <a href="{4}" class="b-post__stream-post-title starter">{5}</a>]]></phrase>
 		<phrase name="x_replies" date="1261155104" version="4.0.1"><![CDATA[Ответов: {1}]]></phrase>
 		<phrase name="x_reply" date="1325890984" version="5.0.0 Alpha 29"><![CDATA[Ответов: {1}]]></phrase>
-		<phrase name="x_reported_a_comment_on_ys_reply_to_z" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{9}">{2}</a> reported a comment on <a href="{3}" class="user-profile reply" data-vbnamecard="{10}">{4}</a>'s <a href="{5}" class="reply-link">reply</a> to <a href="{7}" class="b-post__stream-post-title starter">{8}</a>]]></phrase>
-		<phrase name="x_reported_a_deleted_node" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{3}">{2}</a> reported a <span class="b-post__stream-post-title">[deleted node]</span>]]></phrase>
-		<phrase name="x_reported_a_reply_to_x" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a> reported a reply to <a href="{3}" class="b-post__stream-post-title starter">{4}</a>]]></phrase>
-		<phrase name="x_reported_a_topic_y" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a> reported a topic <a href="{3}" class="b-post__stream-post-title starter">{4}</a>]]></phrase>
+		<phrase name="x_reported_a_comment_on_ys_reply_to_z" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{9}">{2}</a> пожаловался(лась) на комментарий к <a href="{5}" class="reply-link">ответу</a> <a href="{3}" class="user-profile reply" data-vbnamecard="{10}">{4}</a> в <a href="{7}" class="b-post__stream-post-title starter">{8}</a>]]></phrase>
+		<phrase name="x_reported_a_deleted_node" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{3}">{2}</a> пожаловался(лась) на <span class="b-post__stream-post-title">[удалённый материал]</span>]]></phrase>
+		<phrase name="x_reported_a_reply_to_x" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a> пожаловался(лась) на ответ в <a href="{3}" class="b-post__stream-post-title starter">{4}</a>]]></phrase>
+		<phrase name="x_reported_a_topic_y" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a> пожаловался(лась) на тему <a href="{3}" class="b-post__stream-post-title starter">{4}</a>]]></phrase>
 		<phrase name="x_responses_lower" date="1395864607" username="vBulletin" version="5.1.2 Alpha 1"><![CDATA[ответов: {1}]]></phrase>
 		<phrase name="x_result_in_y_seconds" date="1367854933" username="vBulletin" version="5.0.3 Alpha 3"><![CDATA[Найдено результатов: {1} за {2} сек.]]></phrase>
 		<phrase name="x_results" date="1325890984" version="5.0.0 Alpha 20"><![CDATA[Результатов: <span class="count"></span>]]></phrase>
@@ -9205,7 +9205,7 @@ EVERY_TWO_YEARS
 		<phrase name="background_image" date="1489712170" username="vBulletin" version="5.3.1 Alpha 1"><![CDATA[Фоновое изображение (напр., <b>url(<i>image.png</i>)</b>)]]></phrase>
 		<phrase name="background_position_x" date="1255985926" version="4.0.0 Alpha 6"><![CDATA[Горизонтальное смещение фонового изображения]]></phrase>
 		<phrase name="background_position_y" date="1255985894" version="4.0.0 Alpha 6"><![CDATA[Вертикальное смещение фонового изображения]]></phrase>
-		<phrase name="background_size" date="1792540019" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[Background Image Size]]></phrase>
+		<phrase name="background_size" date="1792540019" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[Размер фонового изображения]]></phrase>
 		<phrase name="background_repeat" date="1238085759" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[Повторение фона]]></phrase>
 		<phrase name="blink" date="1238085768" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[мигание]]></phrase>
 		<phrase name="bold_gstyle" date="1238085778" username="vBulletin" version="5.0.0 Alpha 8"><![CDATA[Жирный]]></phrase>
@@ -11619,9 +11619,9 @@ EVERY_TWO_YEARS
 		<phrase name="setting_allowedreferrers_title"><![CDATA[Белый список рефереров для POST-запросов]]></phrase>
 		<phrase name="setting_allowhtml_desc" date="1195216727" username="vBulletin" version="3.7.0 Beta 1"><![CDATA[Разрешить пользователям использовать необработанный HTML-код в областях, не относящихся к форуму?<br />(<b>Настоятельно не рекомендуется.</b>)]]></phrase>
 		<phrase name="setting_allowhtml_title" date="1195216727" username="vBulletin" version="3.7.0 Beta 1"><![CDATA[Разрешить HTML в областях, не относящихся к форуму]]></phrase>
-		<phrase name="setting_allowkeepbannedemail_desc" date="1782327462" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Allows a user to keep an email address that was valid at the time it was entered but was subsequently banned.  If this is not enabled the user will be not be allowed to save any account information until they change their email address to a valid value.  This can cause some features to stop working for that user until it is resolved.
+		<phrase name="setting_allowkeepbannedemail_desc" date="1782327462" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Позволяет пользователю сохранить адрес электронной почты, который был действителен при вводе, но позже попал в чёрный список. Если отключено, пользователь не сможет сохранять данные аккаунта, пока не сменит email на допустимый. Это может нарушить работу некоторых функций до решения проблемы.
 <br><br>
-Enabling this allows allows the admin to make exception to banned emails in the admincp and have the user's operate normally.]]></phrase>
+Включение позволяет администратору делать исключения для заблокированных email в панели управления, чтобы пользователь продолжал нормально работать.]]></phrase>
 		<phrase name="setting_allowkeepbannedemail_title" date="1782327462" username="vBulletin" version="6.2.2"><![CDATA[Разрешить пользователю сохранять заблокированные адреса электронной почты]]></phrase>
 		<phrase name="setting_allowmultiregs_desc"><![CDATA[Обычно vBulletin предотвращает регистрацию пользователей под несколькими именами, проверяя наличие cookie на компьютере пользователя. Если cookie существует, пользователь не может зарегистрироваться под дополнительными именами. <b>Примечание</b>: Это не мешает пользователям выйти из системы и затем зарегистрировать новые учетные записи.<br />
 <br />
@@ -11667,10 +11667,10 @@ Enabling this allows allows the admin to make exception to banned emails in the 
 
 Разделяйте каждое слово пробелом.]]></phrase>
 		<phrase name="setting_badwords_title"><![CDATA[Слова, исключаемые из поиска]]></phrase>
-		<phrase name="setting_bandisposableemails_desc" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Ban emails from disposable domains. 
+		<phrase name="setting_bandisposableemails_desc" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Запретить email с одноразовых доменов.
 <br><br>
-Use a list of known disposable email domains to ban emails automatically.  These domains are associated with spam and other undesirable users.  This will follow the "Enable Banning Options" and " Keep Banned Email" settings.]]></phrase>
-		<phrase name="setting_bandisposableemails_title" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Ban Disposable Emails]]></phrase>
+Использует список известных одноразовых почтовых доменов для автоматической блокировки. Такие домены связаны со спамом и нежелательными пользователями. Работает согласно настройкам «Включить параметры блокировки» и «Сохранять заблокированный email».]]></phrase>
+		<phrase name="setting_bandisposableemails_title" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Запретить одноразовые email]]></phrase>
 		<phrase name="setting_banemail_desc" date="1239102304" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[Списки блокировки адресов электронной почты: вы можете запретить регистрацию и публикации с любых адресов электронной почты. Введите полный адрес электронной почты (user@example.com) или используйте частичный адрес (например, @example.com).<br />
 <br />
 Обратите внимание, что частичные адреса электронной почты сопоставляются с <em>конца</em> адреса, если вы не включите опцию «Агрессивная блокировка электронной почты» ниже. Поэтому, если вы заблокируете @example.com, вы заблокируете user@example.com, но если вы заблокируете @example, этот пользователь <em>не</em> будет заблокирован. Если вы включите «Агрессивную блокировку электронной почты», user@example.com будет заблокирован по @example.<br />
@@ -11910,8 +11910,8 @@ Use a list of known disposable email domains to ban emails automatically.  These
 <p class="header">Microsoft</p>
 <p>Microsoft Email с использованием SMTP и аутентификации OAuth</p>]]></phrase>
 		<phrase name="setting_email_type_title" date="1758319074" username="vBulletin" version="6.1.5 Alpha 3"><![CDATA[Провайдер электронной почты]]></phrase>
-		<phrase name="setting_emailfloodtime_desc" date="1781134382" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[Time in seconds that must elapse between emails sent by a user.  This does not affect emails send as a side effect of user actions such as notifications or does it apply to Admins.  Currently only the "contact us" emails are affected.  
-<br /><br />Set to 0 to disable.]]></phrase>
+		<phrase name="setting_emailfloodtime_desc" date="1781134382" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[Время в секундах, которое должно пройти между отправкой писем пользователем. Не влияет на автоматические письма (например, уведомления) и не применяется к администраторам. В настоящее время затрагивает только письма из формы «Обратная связь».
+<br /><br />Укажите 0, чтобы отключить.]]></phrase>
 		<phrase name="setting_emailfloodtime_title" date="1199365182" username="vBulletin" version="3.7.0 Beta 4"><![CDATA[Проверка на флуд электронной почтой]]></phrase>
 		<phrase name="setting_emailpreview_desc" date="1663892197" username="vBulletin" version="5.7.1 Alpha 4"><![CDATA[Эта настройка позволяет указать, сколько символов сообщения отображать в электронных письмах.<br />
 <br />
@@ -12830,9 +12830,9 @@ Imagick (PHP Extension) требует, чтобы ваш PHP был скомп�
 		<phrase name="setting_vb_antispam_sfs_username_title" date="1361318604" username="vBulletin" version="5.0.1 Alpha 2"><![CDATA[Проверка имени пользователя в Stop Forum Spam]]></phrase>
 		<phrase name="setting_vb_antispam_type_desc" date="1361408887" username="vBulletin" version="5.0.1 Alpha 2"><![CDATA[Включает сервис Akismet для сканирования контента, публикуемого на форуме. Необходимо ввести соответствующий API-ключ для сервиса.]]></phrase>
 		<phrase name="setting_vb_antispam_type_title" date="1361408887" username="vBulletin" version="5.0.1 Alpha 2"><![CDATA[Сервис антиспама Akismet]]></phrase>
-		<phrase name="setting_verifyemail_desc"><![CDATA[If you set this option to 'Yes' new members will not be allowed to post messages until they visit a link that is sent to them in an email when they sign up.<br />
+		<phrase name="setting_verifyemail_desc"><![CDATA[Если установить значение «Да», новые пользователи не смогут публиковать сообщения, пока не перейдут по ссылке из письма, отправленного при регистрации.<br />
 <br />
-If a user's account is not activated by the user visiting the link, it will remain in the 'Users Awaiting Email Confirmation' usergroup.]]></phrase>
+Если учётная запись не активирована переходом по ссылке, она останется в группе «Пользователи, ожидающие подтверждения email».]]></phrase>
 		<phrase name="setting_verifyemail_title" date="1358188434" username="vBulletin" version="5.0.0 Beta 27"><![CDATA[Проверять адрес электронной почты при регистрации]]></phrase>
 		<phrase name="setting_viewattachedimages_desc" date="1440179594" username="vBulletin" version="5.1.10 Alpha 2"><![CDATA[Влияет только на блок «Прикрепленные файлы».<br /><br />
 Если миниатюры включены, создание миниатюр нужно будет включить в следующей опции.<br /><br />Установите значение «Нет», если хотите сэкономить трафик или ресурсы процессора сервера.]]></phrase>

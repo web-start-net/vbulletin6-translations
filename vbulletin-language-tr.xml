@@ -770,7 +770,7 @@ Bu işlem forum çevrimiçiyken yapılabilir.]]></phrase>
 		<phrase name="api_disabled_options" date="1443624365" username="vBulletin" version="5.1.11 Alpha 2"><![CDATA[<b>Uyarı:</b> vBulletin API şu anda seçeneklerinizde genel olarak devre dışı bırakılmış. vBulletin API'sinin düzgün çalışması için <a href="admincp/options.php?do=options&amp;dogroup=api">API sistemini etkinleştirmelisiniz</a>.]]></phrase>
 		<phrase name="api_key" date="1286978476" version="4.0.9"><![CDATA[API Anahtarı]]></phrase>
 		<phrase name="api_key_description" date="1286982906" version="4.0.9"><![CDATA[API anahtarı, istemcilerin vBulletin'inize bağlanması içindir. Bunu istemci yayıncılarına sağlamanız gerekir.]]></phrase>
-		<phrase name="api_key_empty" date="1286982326" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[You don't have an API key generated yet. Please click the following button to generate one. The API key is required for clients to connect to the forum.]]></phrase>
+		<phrase name="api_key_empty" date="1286982326" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Henüz oluşturulmuş bir API anahtarınız yok. Oluşturmak için lütfen aşağıdaki düğmeye tıklayın. İstemcilerin foruma bağlanabilmesi için API anahtarı gereklidir.]]></phrase>
 		<phrase name="api_log" date="1288620438" version="4.0.9"><![CDATA[API Günlüğü]]></phrase>
 		<phrase name="api_stats" date="1288763498" version="4.0.9"><![CDATA[API İstatistikleri]]></phrase>
 		<phrase name="are_you_sure_allow_domains" date="1737059539" username="vBulletin" version="6.1.1 Alpha 2"><![CDATA[Aşağıdaki alan adlarına izin vermek istediğinizden emin misiniz?]]></phrase>
@@ -841,7 +841,7 @@ Tam, normal şekilde işlenecektir.]]></phrase>
 		<phrase name="confirm_deletion_x"><![CDATA[Silmeyi Onayla: <span class="normal">{1}</span>]]></phrase>
 		<phrase name="confirm_domain_access_changes" date="1737056151" username="vBulletin" version="6.1.1 Alpha 2"><![CDATA[Alan Adı Erişim Değişikliklerini Onayla]]></phrase>
 		<phrase name="confirm_domain_delete" date="1737055288" username="vBulletin" version="6.1.1 Alpha 2"><![CDATA[Alan Adı Silinmesini Onayla]]></phrase>
-		<phrase name="confirm_regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[<b>Warning:</b> Regenerating the API key will cause existing API clients to stop working until they are updated with the new key. <br/><br/>This action cannot be undone. <br/><br/>Are you sure you want to regenerate the API key?]]></phrase>
+		<phrase name="confirm_regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[<b>Uyarı:</b> API anahtarını yeniden oluşturmak, mevcut API istemcilerinin yeni anahtarla güncellenene kadar çalışmayı durdurmasına neden olacaktır. <br/><br/>Bu işlem geri alınamaz. <br/><br/>API anahtarını yeniden oluşturmak istediğinizden emin misiniz?]]></phrase>
 		<phrase name="continue"><![CDATA[Devam Et]]></phrase>
 		<phrase name="control_panel_log"><![CDATA[Kontrol Paneli Günlüğü]]></phrase>
 		<phrase name="controls"><![CDATA[Kontroller]]></phrase>
@@ -1056,7 +1056,7 @@ Etiket, tepki simgesi veya resmi üzerinde sık sık alt veya başlık metni ola
 		<phrase name="rebuild_style_information"><![CDATA[Stil Bilgilerini Yeniden Oluştur]]></phrase>
 		<phrase name="referrals_by_user" date="1584636229" username="vBulletin" version="5.6.1 Alpha 4"><![CDATA[Kullanıcıya Göre Referanslar]]></phrase>
 		<phrase name="referrals_for_time_period" date="1584636255" username="vBulletin" version="5.6.1 Alpha 4"><![CDATA[Zaman Dilimine Göre Referanslar]]></phrase>
-		<phrase name="regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Regenerate Key]]></phrase>
+		<phrase name="regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Anahtarı Yeniden Oluştur]]></phrase>
 		<phrase name="remove_sitemap_session" date="1232124527" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[Site Haritası Oturumunu Kaldır]]></phrase>
 		<phrase name="repeat_process"><![CDATA[İşlemi Tekrarla]]></phrase>
 		<phrase name="replace_with_text"><![CDATA[Metinle Değiştir]]></phrase>
@@ -1254,7 +1254,7 @@ Webmaster E-postasını güncellemek için <a href="admincp/options.php?do=optio
 		<phrase name="duplicate_permissions" date="1213891230" version="3.8.0 Alpha 1"><![CDATA[İzinleri Kopyala]]></phrase>
 		<phrase name="email_manager" date="1756161333" username="vBulletin" version="6.1.5 Alpha 3"><![CDATA[E-posta Yöneticisi]]></phrase>
 		<phrase name="engineering" date="1260572595" version="4.0.0 Release Candidate 2"><![CDATA[Mühendislik]]></phrase>
-		<phrase name="enter_administrator_notes" date="1790286592" username="vBulletin" version="6.2.5 Alpha 1"><![CDATA[Enter Administrator Notes]]></phrase>
+		<phrase name="enter_administrator_notes" date="1790286592" username="vBulletin" version="6.2.5 Alpha 1"><![CDATA[Yönetici Notlarını Girin]]></phrase>
 		<phrase name="event_highlights_gcphome" date="1577464206" username="vBulletin" version="5.5.7 Alpha 2"><![CDATA[Etkinlik Vurguları]]></phrase>
 		<phrase name="expand_group"><![CDATA[Grubu Genişlet]]></phrase>
 		<phrase name="externallogin" date="1524531372" username="vBulletin" version="5.4.2 Alpha 4"><![CDATA[Üçüncü Taraf Girişi]]></phrase>
@@ -1342,7 +1342,7 @@ Webmaster E-postasını güncellemek için <a href="admincp/options.php?do=optio
 		<phrase name="search_social_groups_gcphome" date="1215700563" version="5.0.0 Alpha 8"><![CDATA[Grupları Ara]]></phrase>
 		<phrase name="search_terms_len_x_y" date="1588008004" username="vBulletin" version="5.6.2 Alpha 3"><![CDATA[Not: Yalnızca {1} ile {2} karakter (dahil) arasındaki terimler MySQL tarafından eşleştirilecektir.]]></phrase>
 		<phrase name="search_type_gcphome" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[Arama Türü]]></phrase>
-		<phrase name="send_email_to_users" date="1784141046" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Send Messages to Users]]></phrase>
+		<phrase name="send_email_to_users" date="1784141046" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Kullanıcılara Mesaj Gönder]]></phrase>
 		<phrase name="server_load_averages"><![CDATA[Sunucu Yük Ortalamaları]]></phrase>
 		<phrase name="server_stats" date="1728926678" username="vBulletin" version="6.0.8 Alpha 4"><![CDATA[Sunucu İstatistikleri]]></phrase>
 		<phrase name="server_type"><![CDATA[Sunucu Türü]]></phrase>
@@ -1351,7 +1351,7 @@ Webmaster E-postasını güncellemek için <a href="admincp/options.php?do=optio
 		<phrase name="smilie_manager_gcphome" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[İfade Yöneticisi]]></phrase>
 		<phrase name="social_group_categories_gcphome" date="1215700592" version="5.0.0 Alpha 8"><![CDATA[Grup Kategorileri]]></phrase>
 		<phrase name="social_groups_gcphome" date="1592342294" username="vBulletin" version="5.6.3 Alpha 2"><![CDATA[Gruplar]]></phrase>
-		<phrase name="spam_management_gcphome" date="1361404806" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[Spam Management]]></phrase>
+		<phrase name="spam_management_gcphome" date="1361404806" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[Spam Yönetimi]]></phrase>
 		<phrase name="special_thanks_and_contributions" date="1383769043" username="vBulletin" version="5.1.0 Alpha 4"><![CDATA[Özel Teşekkürler:]]></phrase>
 		<phrase name="statistics_and_logs"><![CDATA[İstatistikler ve Günlükler]]></phrase>
 		<phrase name="style_manager_gcphome" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[Stil Yöneticisi]]></phrase>
@@ -1731,7 +1731,7 @@ Bu konum, geoip sağlayıcısı tarafından döndürülen sonuçtan bağımsız 
 		<phrase name="can_upload_sig_img" date="1142519066" version="3.6.0 Beta 1"><![CDATA[İmza İçin Resim Yükleyebilir]]></phrase>
 		<phrase name="can_use_all_maintenance" date="1380576779" username="vBulletin" version="5.1.0 Alpha 2"><![CDATA[Tüm Bakım Araçlarını Kullanabilir]]></phrase>
 		<phrase name="can_use_animated_channel_icon" date="1358374728" username="vBulletin" version="5.0.0 Beta 27"><![CDATA[Hareketli Kanal İkonları Yükleyebilir]]></phrase>
-		<phrase name="can_use_bookmarks" date="1781043286" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[Can Use Bookmarks]]></phrase>
+		<phrase name="can_use_bookmarks" date="1781043286" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[Yer İmlerini Kullanabilir]]></phrase>
 		<phrase name="can_use_custom_title"><![CDATA[Özel Başlık (User Title) Kullanabilir]]></phrase>
 		<phrase name="can_use_displayname" date="1726072893" username="vBulletin" version="6.0.8 Alpha 2"><![CDATA[Görünen Adı Düzenleyebilir]]></phrase>
 		<phrase name="can_use_email_to_friend" date="1358209174" version="5.0.0 Beta 27"><![CDATA[Arkadaşına E-posta Gönder Özelliğini Kullanabilir]]></phrase>
@@ -1989,7 +1989,7 @@ Bu kullanıcının gruplarının transferini kendinize zorlamak istiyorsanız, b
 		<phrase name="edit_user"><![CDATA[Kullanıcıyı Düzenle]]></phrase>
 		<phrase name="email_options"><![CDATA[E-posta Seçenekleri]]></phrase>
 		<phrase name="email_password_reminder_to_user"><![CDATA[Kullanıcıya Şifre Hatırlatıcı Gönder]]></phrase>
-		<phrase name="email_to_send_at_once_gcpuser" date="1784141107" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Messages to send at once:]]></phrase>
+		<phrase name="email_to_send_at_once_gcpuser" date="1784141107" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Tek seferde gönderilecek mesaj sayısı:]]></phrase>
 		<phrase name="email_will_be_sent_in_user_specified_language"><![CDATA[Not: E-posta, kullanıcının profilinde seçtiği dilde gönderilecektir.]]></phrase>
 		<phrase name="enter_image_url_gcpuser" date="1150468466" username="vBulletin" version="5.0.0 Alpha 8"><![CDATA[Lütfen resminizin URL'sini girin:]]></phrase>
 		<phrase name="external_connections" date="1268247025" version="4.0.4"><![CDATA[Harici Bağlantılar]]></phrase>
@@ -2056,12 +2056,12 @@ Kaynak kullanıcının sahip olduğu herhangi bir moderatör yeteneği aktarılm
 Mesajda $userid, $username, $email, $activateid ve $activatelink kullanabilirsiniz.<br /><br />$activateid, kullanıcının hesabını aktif etmek için kullanması gereken aktivasyon numarası olacaktır. $activatelink, bir kullanıcının aktif olması için ziyaret etmesi gereken URL olacaktır. <i>Not: Bunlar yalnızca "E-posta Onayı Bekleyen Kullanıcılar" grubundaki kullanıcılar için tanımlanacaktır.</i><br /><br /><b>Not:</b> Veritabanında şifrelenmiş olduklarından bu form aracılığıyla şifre gönderemezsiniz. Bunun yerine lütfen 'şifremi unuttum' formuna bağlantı verin.</dfn>]]></phrase>
 		<phrase name="message_invite_email" date="1572904833" username="vBulletin" version="5.5.6 Alpha 3"><![CDATA[Mesaj <dfn>Metin içinde şu özel değişkenleri kullanabilirsiniz: <code>&#123;email&#125;</code>, <code>&#123;sitename&#125;</code>, <code>&#123;registerurl&#125;</code>, <code>&#123;helpurl&#125;</code>, <code>&#123;contacturl&#125;</code>, <code>&#123;homeurl&#125;</code>, <code>&#123;date&#125;</code>.</dfn>]]></phrase>
 		<phrase name="message_pm" date="1784235852" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[<details open>
-<summary>Message:</summary>
-<p>To format your outgoing private message, you may use BBCODE syntax.</p>
-<p>In the message, you may use $userid, $username, and $email</p>
+<summary>Mesaj:</summary>
+<p>Giden özel mesajınızı biçimlendirmek için BBCODE sözdizimini kullanabilirsiniz.</p>
+<p>Mesaj içinde $userid, $username ve $email değişkenlerini kullanabilirsiniz</p>
 </details>
 ]]></phrase>
-		<phrase name="message_type" date="1784063748" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Message Type]]></phrase>
+		<phrase name="message_type" date="1784063748" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Mesaj Türü]]></phrase>
 		<phrase name="moderate_followers_gcpuser" date="1320280989" version="5.0.0 Alpha 23"><![CDATA[Takipçi İsteğini Etkinleştir]]></phrase>
 		<phrase name="move_user_to_usergroup_gcpuser" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[Kullanıcıyı Kullanıcı Grubuna Taşı]]></phrase>
 		<phrase name="moved_users_successfully" date="1481329774" username="vBulletin" version="5.2.6 Alpha 4"><![CDATA[Kullanıcılar Başarıyla Taşındı]]></phrase>
@@ -2120,7 +2120,7 @@ Mesajda $userid, $username, $email, $activateid ve $activatelink kullanabilirsin
 		<phrase name="starting_at_result"><![CDATA[Şu Sonuçtan Başlayarak:]]></phrase>
 		<phrase name="successfully_reset_mfa" date="1488849164" username="vBulletin" version="5.3.0 Beta 1"><![CDATA[İki Faktörlü Kimlik Doğrulama başarıyla sıfırlandı]]></phrase>
 		<phrase name="test"><![CDATA[Test]]></phrase>
-		<phrase name="test_email_only" date="1784157966" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[<details open><summary>Test Message Only?</summary><dfn>(Will not send any messages out)</dfn></details>]]></phrase>
+		<phrase name="test_email_only" date="1784157966" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[<details open><summary>Sadece Test Mesajı mı?</summary><dfn>(Hiçbir mesaj gönderilmeyecektir)</dfn></details>]]></phrase>
 		<phrase name="text_to_separate_addresses_by"><![CDATA[Adresleri ayıracak metin:<dfn>Bu varsayılan olarak bir boşluktur, ancak CSV (bu durumda virgül kullanın) veya tırnak içine alınmış CSV (bu durumda tırnak işaretleri dahil "," kullanın) oluşturmak isteyebilirsiniz; her ikisi de mümkündür.</dfn>]]></phrase>
 		<phrase name="there_are_no_changes_to_revert" date="1343341489" version="5.0.0 Alpha 31"><![CDATA[Geri alınacak bir değişiklik yok]]></phrase>
 		<phrase name="there_are_no_changes_to_save" date="1343341489" version="5.0.0 Alpha 31"><![CDATA[Kaydedilecek bir değişiklik yok]]></phrase>
@@ -2530,7 +2530,7 @@ Eğer herhangi bir görüntü görüntülenmezse veya hatalı bir dönüşüm va
 		<phrase name="open_basedir_in_effect"><![CDATA[PHP'nin <b>open_basedir</b> ayarı {1} olarak ayarlanmıştır. Yüklenen dosya bu dizinin dışında saklandığı için okunamaz durumdadır. Sunucu sağlayıcınızla iletişime geçip <b>upload_tmp_dir</b> ayarını {1} içinde bir dizin olarak belirtmelerini istemeniz gerekecektir. PHP'nin bu dizini okuyabilmesi ve yazabilmesi gerektiğini unutmayın.]]></phrase>
 		<phrase name="pass"><![CDATA[Geçti]]></phrase>
 		<phrase name="payment_api_tests" date="1147366109" username="vBulletin" version="3.6.0 Beta 1"><![CDATA[Ödeme API Testleri]]></phrase>
-		<phrase name="pertinent_php_settings" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Pertinent PHP Settings]]></phrase>
+		<phrase name="pertinent_php_settings" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[İlgili PHP Ayarları]]></phrase>
 		<phrase name="problematic_server_modules" date="1203957445" username="vBulletin" version="3.7.0 Beta 6"><![CDATA[Sorunlu Web Sunucusu Modülleri]]></phrase>
 		<phrase name="problematic_server_modules_explained" date="1203957591" username="vBulletin" version="3.7.0 Beta 6"><![CDATA[Bazı sunucu modülleri vBulletin'de belirtisiz sorunlara neden olabilir; bu tanılama araçları, söz konusu modüllerin yüklü olup olmadığını belirlemeye yardımcı olacaktır.]]></phrase>
 		<phrase name="replyto_email" date="1756162965" username="vBulletin" version="6.1.5 Alpha 3"><![CDATA[Yanıtla (ReplyTo) E-postası]]></phrase>
@@ -2572,7 +2572,7 @@ Başka bir tek satır sonu.<br />
 <br />
 Eğer yukarıdaki satırlar doğru görünüyorsa işleminiz tamamlanmıştır. Sunucunuzdaki e-posta özellikleri doğru şekilde ayarlanmıştır.<br />
 Eğer bu e-posta tek bir satırda bitişik görünüyorsa veya html etiketlerini düz metin olarak görüyorsanız, e-posta sunucunuzda muhtemelen bir yapılandırma hatası vardır. Lütfen doğru şekilde yapılandırıldığından emin olun.]]></phrase>
-		<phrase name="vbulletin_email_test_withf" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[vBulletin Email Test (With -f Parameter)]]></phrase>
+		<phrase name="vbulletin_email_test_withf" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[vBulletin E-posta Testi (-f Parametresi ile)]]></phrase>
 		<phrase name="verify_following_manifests" date="1649985846" username="vBulletin" version="5.6.9 Alpha 1"><![CDATA[<span class="warning-red">ÖNEMLİ:</span> Devam etmeden önce, aşağıdaki manifest dosyalarını tanıdığınızdan ve manifestlerin geçerli olduğundan emin olun:
 {1}
 Güvenlik nedenleriyle, bu manifest dosyaları web sunucusu tarafından yazılabilir olmamalıdır. Eğer yazılabilirlerse, kötü niyetli kod veya veri içerebilecekleri için her birini incelediğinizden emin olun.]]></phrase>
@@ -3556,7 +3556,7 @@ Hatalar:<br>
 		<phrase name="error_in_template_x_y"><![CDATA['{1}' şablonu değerlendirilmeye çalışılırken şu hata oluştu:<br />{2}<br />Bu durum muhtemelen hatalı bir koşullu ifadeden kaynaklanmaktadır.]]></phrase>
 		<phrase name="error_invalid_currency_symbols" date="1553644832" username="vBulletin" version="5.5.2 Alpha 3"><![CDATA[Her para birimi "kod|sembol" formatında tek bir satırda olmalıdır, örneğin "usd|US$". {1}. satırdaki '{2}' metni hatalıdır.]]></phrase>
 		<phrase name="error_invalid_facebook_session" date="1412099045" username="vBulletin" version="5.1.5 Alpha 2"><![CDATA[Facebook yetkilendirme belirteci (token) geçerli değil.]]></phrase>
-		<phrase name="error_loading_dialog_form" date="1791400907" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[That action could not be completed. Please try again.]]></phrase>
+		<phrase name="error_loading_dialog_form" date="1791400907" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Bu işlem tamamlanamadı. Lütfen tekrar deneyin.]]></phrase>
 		<phrase name="error_loading_editor" date="1318504413" version="5.0.0 Alpha 7"><![CDATA[Editör yüklenirken hata oluştu.]]></phrase>
 		<phrase name="error_loading_humanverify_form" date="1438958470" username="vBulletin" version="5.1.10 Alpha 1"><![CDATA[Doğrulama (Captcha) formu yüklenirken hata oluştu]]></phrase>
 		<phrase name="error_loading_preview" date="1348525964" version="5.0.0 Beta 12"><![CDATA[Önizleme Yüklenirken Hata Oluştu]]></phrase>
@@ -3712,7 +3712,7 @@ Bu durum, bu resim türü yüklendiğinde sorunlara neden olabilir.]]></phrase>
 		<phrase name="invalid_infraction_usergroup" date="1150741401" username="vBulletin" version="3.6.0 Beta 3"><![CDATA[Aynı kullanıcı grubu için aynı puan seviyesini birden fazla kez tanımlayamazsınız. "Tüm Kullanıcı Grupları" girişleri diğer tüm girişlerden benzersiz bir puan seviyesine sahip olmalıdır.]]></phrase>
 		<phrase name="invalid_language_specified"><![CDATA[Geçersiz Dil Belirtildi]]></phrase>
 		<phrase name="invalid_locale"><![CDATA['{1}' yereli bu sunucuda bulunamadı.]]></phrase>
-		<phrase name="invalid_math_expression" date="1783034945" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Invalid Math Expression: "{1}"]]></phrase>
+		<phrase name="invalid_math_expression" date="1783034945" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Geçersiz Matematik İfadesi: "{1}"]]></phrase>
 		<phrase name="invalid_message_recipient" date="1399335320" username="vBulletin" version="5.1.1 Release Candidate 1"><![CDATA[Geçersiz mesaj alıcısı]]></phrase>
 		<phrase name="invalid_moderator_specified"><![CDATA[Geçersiz Moderatör Belirtildi]]></phrase>
 		<phrase name="invalid_move_folder" date="1351191299" username="vBulletin" version="5.0.0 Beta 17"><![CDATA[Mesaj(lar)ı taşımak için geçersiz klasör belirtildi.]]></phrase>
@@ -3975,7 +3975,7 @@ Lütfen geri dönüp tekrar deneyin.]]></phrase>
 		<phrase name="pmrecipturnedoff" date="1200500926" username="vBulletin" version="3.7.0 Beta 4"><![CDATA[{1} özel mesaj almamayı tercih etmiş veya özel mesaj almasına izin verilmiyor olabilir. Bu nedenle ona mesaj gönderemezsiniz.<br />
 <br />
 Bu mesajı birden fazla alıcıya gönderiyorsanız, {1} kullanıcısını alıcı listesinden çıkarın ve mesajı tekrar gönderin.]]></phrase>
-		<phrase name="pms_sent_successfully" date="1784236424" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Private Messages Sent Successfully]]></phrase>
+		<phrase name="pms_sent_successfully" date="1784236424" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Özel Mesajlar Başarıyla Gönderildi]]></phrase>
 		<phrase name="pmtoomanyrecipients"><![CDATA[Çok fazla alıcı - {1} kullanıcıya göndermeye çalışıyorsunuz ancak yalnızca {2} kullanıcıya gönderme izniniz var.]]></phrase>
 		<phrase name="post_icon_path_existing_file_x" date="1471622534" username="vBulletin" version="5.2.4 Alpha 4"><![CDATA[{1} mesaj ikonu yolu bölümü zaten mevcut ve bir dosya. Lütfen başka bir yol adı seçin veya varsayılanı kullanmak için yolu boş bırakın.]]></phrase>
 		<phrase name="postfloodcheck"><![CDATA[Bu forum, mesajlar arasında {1} saniye beklemenizi gerektiriyor. Lütfen {2} saniye sonra tekrar deneyin.]]></phrase>
@@ -5534,7 +5534,7 @@ Sitede ayrıca bir <a href="search">Gelişmiş Arama</a> bulunmaktadır. Arama k
 		<phrase name="community_overview_gfaqtitle" date="1364328143" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[Genel Yardım]]></phrase>
 		<phrase name="content_advanced_gfaqtitle" date="1560294757" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[Gelişmiş Düzenleme (BBKodu kullanarak)]]></phrase>
 		<phrase name="content_attachments_gfaqtitle" date="1369334332" username="vBulletin" version="5.0.3 Beta 1"><![CDATA[Eklentileri nasıl yönetirim?]]></phrase>
-		<phrase name="content_flag_gfaqtitle" date="1364583389" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Reporting Inappropriate Content]]></phrase>
+		<phrase name="content_flag_gfaqtitle" date="1364583389" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Uygunsuz İçerik Bildirme]]></phrase>
 		<phrase name="content_links_gfaqtitle" date="1369334642" username="vBulletin" version="5.0.3 Beta 1"><![CDATA[Bağlantıları ve videoları nasıl paylaşırım?]]></phrase>
 		<phrase name="content_messages_gfaqtitle" date="1365772870" username="vBulletin" version="5.0.2 Beta 1"><![CDATA[Diğer Kullanıcılara Mesaj Gönderme]]></phrase>
 		<phrase name="content_overview_gfaqtitle" date="1364328194" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[İçerik Oluşturma]]></phrase>
@@ -5638,7 +5638,7 @@ Yalnızca "Konulara İzin Ver" seçeneği 'Hayır' olan kanalları etkiler.
 		<phrase name="days_after_topic_created" date="1741989266" username="vBulletin" version="6.1.2 Alpha 2"><![CDATA[Konu paylaşıldıktan X gün sonra]]></phrase>
 		<phrase name="deleted_channeltask_successfully" date="1741978569" username="vBulletin" version="6.1.2 Alpha 3"><![CDATA[Kanal Görevi Başarıyla Silindi]]></phrase>
 		<phrase name="edit_channel_task" date="1741993892" username="vBulletin" version="6.1.2 Alpha 2"><![CDATA[Kanal Görevini Düzenle]]></phrase>
-		<phrase name="expiring_redirect" date="1791313200" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[This redirect will expire]]></phrase>
+		<phrase name="expiring_redirect" date="1791313200" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Bu yönlendirmenin süresi dolacak]]></phrase>
 		<phrase name="from_the"><![CDATA[Şuradan:]]></phrase>
 		<phrase name="last_day"><![CDATA[Son Gün]]></phrase>
 		<phrase name="last_year"><![CDATA[Son Yıl]]></phrase>
@@ -5936,9 +5936,9 @@ Yeni bir forum duyurusu eklemek için "Adres" düğmesine tıklayabilirsiniz.]]>
 		<phrase name="bbcodes" date="1446211972" username="vBulletin" version="5.1.11 Alpha 2"><![CDATA[BBKodları]]></phrase>
 		<phrase name="bgfill_blur" date="1699661442" username="vBulletin" version="6.0.3 Alpha 1"><![CDATA[Bulanıklaştır]]></phrase>
 		<phrase name="bgfill_primary_color" date="1699661433" username="vBulletin" version="6.0.3 Alpha 1"><![CDATA[Birincil Renk]]></phrase>
-		<phrase name="birthday_sort_alphabetical" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Alphabetically]]></phrase>
-		<phrase name="birthday_sort_lastvisit" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Last Login Date]]></phrase>
-		<phrase name="birthday_sort_order" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Sort Order]]></phrase>
+		<phrase name="birthday_sort_alphabetical" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Alfabetik]]></phrase>
+		<phrase name="birthday_sort_lastvisit" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Son Giriş Tarihi]]></phrase>
+		<phrase name="birthday_sort_order" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Sıralama Düzeni]]></phrase>
 		<phrase name="block_user" date="1363878436" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[Ayrıca bu kullanıcıyı yasakla]]></phrase>
 		<phrase name="blog_icon" date="1329924935" version="5.0.0 Alpha 19"><![CDATA[Blog İkonu]]></phrase>
 		<phrase name="blog_owner" date="1318502879" version="5.0.0 Alpha 31"><![CDATA[Blog Sahibi]]></phrase>
@@ -5997,7 +5997,7 @@ Yeni bir forum duyurusu eklemek için "Adres" düğmesine tıklayabilirsiniz.]]>
 		<phrase name="cannot_upload_attachments" date="1481931508" username="vBulletin" version="5.2.6 Alpha 5"><![CDATA[Bu kanalda eklenti yükleyemezsiniz]]></phrase>
 		<phrase name="cant_edit_in_simple_search_form" date="1349735740" username="vBulletin" version="5.0.0 Beta 15"><![CDATA[Arama kriterleri basit arama formuyla düzenlenemez.]]></phrase>
 		<phrase name="capitalize" date="1440622769" username="vBulletin" version="5.1.10 Alpha 3"><![CDATA[Büyük Harfe Dönüştür]]></phrase>
-		<phrase name="caps_lock_is_on" date="1784660832" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Caps Lock is on!]]></phrase>
+		<phrase name="caps_lock_is_on" date="1784660832" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Caps Lock açık!]]></phrase>
 		<phrase name="categories" date="1226620352" version="4.0.0 Alpha 1"><![CDATA[Kategoriler]]></phrase>
 		<phrase name="category" date="1380756659" username="vBulletin" version="5.1.0 Alpha 2"><![CDATA[Kategori]]></phrase>
 		<phrase name="center" date="1461788510" username="vBulletin" version="5.2.3 Alpha 1"><![CDATA[Orta]]></phrase>
@@ -6847,10 +6847,10 @@ Not: Lütfen hiçbir kullanıcının şu anda bir sayfa düzenlemediğinden veya
 		<phrase name="errors" date="1190904785" username="vBulletin" version="3.7.0 Beta 1"><![CDATA[Hatalar]]></phrase>
 		<phrase name="errors_occurred_when_submitted" date="1345048089" version="5.0.0 Alpha 35"><![CDATA[Gönderiminiz sırasında aşağıdaki hatalar oluştu]]></phrase>
 		<phrase name="event"><![CDATA[Etkinlik]]></phrase>
-		<phrase name="event_dst_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Apply a daylight savings (+1 hour) adjustment to the selected timezone when interpreting the event times. This reflects DST as of when the event is entered.]]></phrase>
-		<phrase name="event_dst_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Daylight Savings]]></phrase>
-		<phrase name="event_timezone_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[The timezone the start and end times are entered in. Event times are always displayed in each viewer's own timezone.]]></phrase>
-		<phrase name="event_timezone_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Timezone]]></phrase>
+		<phrase name="event_dst_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Etkinlik saatleri yorumlanırken seçilen saat dilimine yaz saati uygulaması (+1 saat) düzeltmesi uygular. Bu, etkinliğin girildiği zamanki yaz saati durumunu yansıtır.]]></phrase>
+		<phrase name="event_dst_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Yaz Saati Uygulaması]]></phrase>
+		<phrase name="event_timezone_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Başlangıç ve bitiş saatlerinin girildiği saat dilimi. Etkinlik saatleri her zaman her ziyaretçinin kendi saat diliminde görüntülenir.]]></phrase>
+		<phrase name="event_timezone_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Saat Dilimi]]></phrase>
 		<phrase name="events_only" date="1482346895" username="vBulletin" version="5.2.6 Alpha 5"><![CDATA[Sadece etkinlikler]]></phrase>
 		<phrase name="events_per_month" date="1487780656" username="vBulletin" version="5.3.0 Alpha 1"><![CDATA[Aylık Maksimum Etkinlik]]></phrase>
 		<phrase name="eventstartdate" date="1489444158" username="vBulletin" version="5.3.0 Beta 1"><![CDATA[Etkinlik Başlangıcı]]></phrase>
@@ -6993,7 +6993,7 @@ Mesaj aşağıdaki cihazlara gönderilecektir:<br/>
 		<phrase name="global_section_notice" date="1585862396" username="vBulletin" version="5.6.2 Alpha 1"><![CDATA[Global Bölüm &mdash; Bu bölümdeki modüllerde yapılan değişiklikler tüm sayfaları etkileyecektir]]></phrase>
 		<phrase name="go"><![CDATA[Git]]></phrase>
 		<phrase name="go_back"><![CDATA[Geri Dön]]></phrase>
-		<phrase name="go_to_block_pm_list" date="1789174120" username="vBulletin" version="6.2.4 Alpha 4"><![CDATA[Go to Block PM List]]></phrase>
+		<phrase name="go_to_block_pm_list" date="1789174120" username="vBulletin" version="6.2.4 Alpha 4"><![CDATA[Özel Mesaj Engelleme Listesine Git]]></phrase>
 		<phrase name="go_to_ellipsis" date="1424889585" username="vBulletin" version="5.1.7 Alpha 3"><![CDATA[Git...]]></phrase>
 		<phrase name="go_to_first_new_post"><![CDATA[İlk yeni mesaja git]]></phrase>
 		<phrase name="go_to_ignore_list" date="1318428672" version="5.0.0 Alpha 25"><![CDATA[Engellenenler Listesine Git]]></phrase>
@@ -7676,7 +7676,7 @@ Ay-Gün-Yıl olarak tarih ve ÖÖ/ÖS biçimlendirmesiyle Saat:Dakika: n-j-Y h:i
 		<phrase name="please_enter_your_date_of_birth" date="1318423454" version="5.0.0 Alpha 7"><![CDATA[Lütfen Doğum Tarihinizi Girin]]></phrase>
 		<phrase name="please_enter_your_email_address" date="1343631361" version="5.0.0 Alpha 31"><![CDATA[Lütfen e-posta adresinizi girin.]]></phrase>
 		<phrase name="please_enter_your_parent_or_guardians_email_address" date="1343631389" version="5.0.0 Alpha 31"><![CDATA[Lütfen ebeveyninizin veya vasinizin e-posta adresini girin.]]></phrase>
-		<phrase name="please_enter_your_reason_why_you_want_to_report_this_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Please enter your reason why you want to report this post. The report a post feature is ONLY to be used to report spam, advertising messages, and problematic (harassment, fighting, or rude) posts.]]></phrase>
+		<phrase name="please_enter_your_reason_why_you_want_to_report_this_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Lütfen bu mesajı bildirme nedeninizi girin. Mesaj bildir özelliği YALNIZCA spam, reklam mesajları ve sorunlu (taciz, kavga veya kaba) mesajları bildirmek için kullanılır.]]></phrase>
 		<phrase name="please_login_to_view_private_messages" date="1337640658" version="5.0.0 Alpha 27"><![CDATA[Özel mesajlarınızı görüntülemek için lütfen giriş yapın.]]></phrase>
 		<phrase name="please_login_to_view_subscribed_posts" date="1323127182" version="5.0.0 Alpha 15"><![CDATA[Abone olunan mesajları görüntülemek için lütfen giriş yapın.]]></phrase>
 		<phrase name="please_provide_search_string" date="1323127229" version="5.0.0 Alpha 12"><![CDATA[Lütfen bir arama metni girin]]></phrase>
@@ -7912,8 +7912,8 @@ Uyarı: Bu işlem geri alınamaz.]]></phrase>
 		<phrase name="reply_lower" date="1318334277" version="5.0.0 Alpha 7"><![CDATA[cevap]]></phrase>
 		<phrase name="reply_prefix"><![CDATA[YNT:]]></phrase>
 		<phrase name="reply_to" date="1322153920" version="5.0.0 Alpha 11"><![CDATA[Cevapla:]]></phrase>
-		<phrase name="report_a_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Report a Post]]></phrase>
-		<phrase name="reported_posts" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Reported Posts]]></phrase>
+		<phrase name="report_a_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Mesajı Bildir]]></phrase>
+		<phrase name="reported_posts" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Bildirilen Mesajlar]]></phrase>
 		<phrase name="reports" date="1318330242" username="vBulletin" version="5.0.5 Alpha 2"><![CDATA[Raporlar]]></phrase>
 		<phrase name="reputation"><![CDATA[Repütasyon]]></phrase>
 		<phrase name="requests" date="1318329803" version="5.0.0 Alpha 7"><![CDATA[İstekler]]></phrase>
@@ -8057,7 +8057,7 @@ Uyarı: Bu seçeneği yalnızca kesinlikle güvendiğiniz RSS kaynakları için 
 		<phrase name="send_email_on_unapproved_post" date="1590168690" username="vBulletin" version="5.6.2 Alpha 4"><![CDATA[Onaylanmamış Mesajda E-posta Gönder (E-posta için bildirimin açık olması gerekir)]]></phrase>
 		<phrase name="send_message_to_x" date="1522428280" username="vBulletin" version="5.4.2 Alpha 2"><![CDATA[{1} kişisine Mesaj Gönder]]></phrase>
 		<phrase name="send_report"><![CDATA[Rapor Gönder]]></phrase>
-		<phrase name="sending" date="1784235984" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Sending]]></phrase>
+		<phrase name="sending" date="1784235984" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Gönderiliyor]]></phrase>
 		<phrase name="sent_follow_request" date="1322086204" version="5.0.0 Alpha 10"><![CDATA[Takip isteğiniz gönderildi.]]></phrase>
 		<phrase name="sent_follow_request_to_x" date="1320280989" version="5.0.0 Beta 11"><![CDATA[{1} kullanıcısına bir takip isteği gönderdiniz]]></phrase>
 		<phrase name="sent_items"><![CDATA[Gönderilen Öğeler]]></phrase>
@@ -8394,8 +8394,8 @@ Blogu devretmek istediğiniz kullanıcıya bir özel mesaj ve transferi onaylama
 		<phrase name="upload_attachments" date="1318501168" version="5.0.0 Alpha 7"><![CDATA[Eklentileri Yükle]]></phrase>
 		<phrase name="upload_errors"><![CDATA[Yükleme Hataları]]></phrase>
 		<phrase name="upload_file_failed_php_error_x" date="1490113766" username="vBulletin" version="5.3.1 Alpha 2"><![CDATA[Yükleme başarısız. PHP yükleme hatası: {1}]]></phrase>
-		<phrase name="upload_file_failed_php_error_x_phplink" date="1566610530" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Upload failed with error code: {1} <br />
-<a href="https://www.php.net/manual/en/features.file-upload.errors.php" target="_blank">Please refer to PHP documentation for upload errors here.</a>]]></phrase>
+		<phrase name="upload_file_failed_php_error_x_phplink" date="1566610530" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Yükleme şu hata koduyla başarısız oldu: {1} <br />
+<a href="https://www.php.net/manual/en/features.file-upload.errors.php" target="_blank">Yükleme hataları için lütfen buradaki PHP belgelerine bakın.</a>]]></phrase>
 		<phrase name="upload_from_url" date="1365188161" username="vBulletin" version="5.0.3 Alpha 1"><![CDATA[URL'den Yükle]]></phrase>
 		<phrase name="upload_more" date="1318259095" version="5.0.0 Alpha 24"><![CDATA[Daha Fazla Yükle]]></phrase>
 		<phrase name="upload_quota_exceeded_global" date="1490662566" username="vBulletin" version="5.3.1 Alpha 2"><![CDATA[Yükleme başarısız. Forumun {1} olan yükleme kotasını {2} kadar aştınız.]]></phrase>
@@ -8821,10 +8821,10 @@ Bayramlar <a href="admincp/index.php?locfile=calendar">Yönetici Kontrol Paneli<
 		<phrase name="x_replied_to_z" date="1636591951" username="vBulletin" version="5.6.6 Alpha 5"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{2}">{3}</a>, <a href="{4}" class="b-post__stream-post-title starter">{5}</a> konusuna cevap verdi]]></phrase>
 		<phrase name="x_replies" date="1261155104" version="4.0.1"><![CDATA[{1} cevap]]></phrase>
 		<phrase name="x_reply" date="1325890984" version="5.0.0 Alpha 29"><![CDATA[{1} cevap]]></phrase>
-		<phrase name="x_reported_a_comment_on_ys_reply_to_z" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{9}">{2}</a> reported a comment on <a href="{3}" class="user-profile reply" data-vbnamecard="{10}">{4}</a>'s <a href="{5}" class="reply-link">reply</a> to <a href="{7}" class="b-post__stream-post-title starter">{8}</a>]]></phrase>
-		<phrase name="x_reported_a_deleted_node" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{3}">{2}</a> reported a <span class="b-post__stream-post-title">[deleted node]</span>]]></phrase>
-		<phrase name="x_reported_a_reply_to_x" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a> reported a reply to <a href="{3}" class="b-post__stream-post-title starter">{4}</a>]]></phrase>
-		<phrase name="x_reported_a_topic_y" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a> reported a topic <a href="{3}" class="b-post__stream-post-title starter">{4}</a>]]></phrase>
+		<phrase name="x_reported_a_comment_on_ys_reply_to_z" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{9}">{2}</a>, <a href="{7}" class="b-post__stream-post-title starter">{8}</a> konusundaki <a href="{3}" class="user-profile reply" data-vbnamecard="{10}">{4}</a> kullanıcısının <a href="{5}" class="reply-link">yanıtına</a> yapılan bir yorumu bildirdi]]></phrase>
+		<phrase name="x_reported_a_deleted_node" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{3}">{2}</a>, <span class="b-post__stream-post-title">[silinmiş içerik]</span> bildirdi]]></phrase>
+		<phrase name="x_reported_a_reply_to_x" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a>, <a href="{3}" class="b-post__stream-post-title starter">{4}</a> konusundaki bir yanıtı bildirdi]]></phrase>
+		<phrase name="x_reported_a_topic_y" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a>, <a href="{3}" class="b-post__stream-post-title starter">{4}</a> konusunu bildirdi]]></phrase>
 		<phrase name="x_responses_lower" date="1395864607" username="vBulletin" version="5.1.2 Alpha 1"><![CDATA[{1} yanıt]]></phrase>
 		<phrase name="x_result_in_y_seconds" date="1367854933" username="vBulletin" version="5.0.3 Alpha 3"><![CDATA[{1} sonuç {2} saniyede bulundu.]]></phrase>
 		<phrase name="x_results" date="1325890984" version="5.0.0 Alpha 20"><![CDATA[<span class="count"></span> sonuç]]></phrase>
@@ -10420,7 +10420,7 @@ Sahipliği devretmek istediğiniz kullanıcıya bir özel mesaj ve devri onaylam
 		<phrase name="background_image" date="1489712170" username="vBulletin" version="5.3.1 Alpha 1"><![CDATA[Arka Plan Resmi (örn., <b>url(<i>image.png</i>)</b>)]]></phrase>
 		<phrase name="background_position_x" date="1255985926" version="4.0.0 Alpha 6"><![CDATA[Arka Plan Resmi Yatay Kaydırma (Offset)]]></phrase>
 		<phrase name="background_position_y" date="1255985894" version="4.0.0 Alpha 6"><![CDATA[Arka Plan Resmi Dikey Kaydırma (Offset)]]></phrase>
-		<phrase name="background_size" date="1792540019" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[Background Image Size]]></phrase>
+		<phrase name="background_size" date="1792540019" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[Arka Plan Görseli Boyutu]]></phrase>
 		<phrase name="background_repeat" date="1238085759" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[Arka Plan Tekrarı]]></phrase>
 		<phrase name="blink" date="1238085768" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[yanıp sönen]]></phrase>
 		<phrase name="bold_gstyle" date="1238085778" username="vBulletin" version="5.0.0 Alpha 8"><![CDATA[Kalın]]></phrase>
@@ -12913,9 +12913,9 @@ Alan adlarını .alanadi.com şeklinde girin (başındaki nokta dahil). Birden f
 		<phrase name="setting_allowedreferrers_title"><![CDATA[Gönderi Referans Beyaz Listesi]]></phrase>
 		<phrase name="setting_allowhtml_desc" date="1195216727" username="vBulletin" version="3.7.0 Beta 1"><![CDATA[Kullanıcıların forum dışı alanlarda ham HTML kodu kullanmasına izin verilsin mi?<br />(<b>Kesinlikle önerilmez.</b>)]]></phrase>
 		<phrase name="setting_allowhtml_title" date="1195216727" username="vBulletin" version="3.7.0 Beta 1"><![CDATA[Forum Dışı Alanlarda HTML'e İzin Ver]]></phrase>
-		<phrase name="setting_allowkeepbannedemail_desc" date="1782327462" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Allows a user to keep an email address that was valid at the time it was entered but was subsequently banned.  If this is not enabled the user will be not be allowed to save any account information until they change their email address to a valid value.  This can cause some features to stop working for that user until it is resolved.
+		<phrase name="setting_allowkeepbannedemail_desc" date="1782327462" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Bir kullanıcının, girildiğinde geçerli olan ancak daha sonra yasaklanan bir e-posta adresini korumasını sağlar. Bu etkinleştirilmezse kullanıcı, e-posta adresini geçerli bir değerle değiştirene kadar hiçbir hesap bilgisini kaydedemez. Bu durum çözülene kadar bazı özelliklerin çalışmamasına neden olabilir.
 <br><br>
-Enabling this allows allows the admin to make exception to banned emails in the admincp and have the user's operate normally.]]></phrase>
+Bu seçeneği etkinleştirmek, yöneticinin yönetim panelinde yasaklı e-postalar için istisna yapmasına ve kullanıcının normal şekilde devam etmesine olanak tanır.]]></phrase>
 		<phrase name="setting_allowkeepbannedemail_title" date="1782327462" username="vBulletin" version="6.2.2"><![CDATA[Kullanıcının Yasaklı E-posta Adreslerini Tutmasına İzin Ver]]></phrase>
 		<phrase name="setting_allowmultiregs_desc"><![CDATA[Normalde vBulletin, kullanıcının makinesindeki bir çerezi kontrol ederek kullanıcıların birden fazla isimle kaydolmasını durduracaktır. Eğer bir çerez varsa, kullanıcı ek isimler için kaydolamaz. <b>Not</b>: Bu, kullanıcıların oturumu kapatıp yeni hesaplar kaydetmesini engellemez.<br />
 <br />
@@ -12961,10 +12961,10 @@ Disk alanı sınırı olmaması için seçeneği 0 olarak ayarlayın.]]></phrase
 
 Her kelimeyi bir boşlukla ayırın.]]></phrase>
 		<phrase name="setting_badwords_title"><![CDATA[Aramadan hariç tutulacak kelimeler]]></phrase>
-		<phrase name="setting_bandisposableemails_desc" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Ban emails from disposable domains. 
+		<phrase name="setting_bandisposableemails_desc" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Tek kullanımlık alan adlarından gelen e-postaları yasakla.
 <br><br>
-Use a list of known disposable email domains to ban emails automatically.  These domains are associated with spam and other undesirable users.  This will follow the "Enable Banning Options" and " Keep Banned Email" settings.]]></phrase>
-		<phrase name="setting_bandisposableemails_title" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Ban Disposable Emails]]></phrase>
+E-postaları otomatik olarak yasaklamak için bilinen tek kullanımlık e-posta alan adları listesini kullanır. Bu alan adları spam ve diğer istenmeyen kullanıcılarla ilişkilidir. Bu ayar "Yasaklama Seçeneklerini Etkinleştir" ve "Yasaklı E-postayı Koru" ayarlarını takip eder.]]></phrase>
+		<phrase name="setting_bandisposableemails_title" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Tek Kullanımlık E-postaları Yasakla]]></phrase>
 		<phrase name="setting_banemail_desc" date="1239102304" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[E-posta adresi yasaklı listeleri: Herhangi bir e-posta adresinin kaydolmasını ve mesaj göndermesini yasaklayabilirsiniz. Tam e-posta adresini (kullanici@ornek.com) yazın veya kısmi bir e-posta adresi kullanın (@ornek.com gibi).<br />
 <br />
 Aşağıdaki 'Agresif E-posta Yasaklama' seçeneğini etkinleştirmediğiniz sürece kısmi e-posta adreslerinin adresin <em>sonundan</em> eşleştirildiğini unutmayın. Bu nedenle, @ornek.com'u yasaklarsanız kullanici@ornek.com'u yasaklarsınız, ancak @ornek'i yasaklarsanız o kullanıcı yasaklanmaz. 'Agresif E-posta Yasaklama'yı etkinleştirirseniz, kullanici@ornek.com, @ornek tarafından yasaklanacaktır.<br />
@@ -13204,8 +13204,8 @@ Not: Görünen adın kullanıcı adına geri sıfırlanmasına her zaman izin ve
 <p class="header">Microsoft</p>
 <p>SMTP ve OAuth kimlik doğrulaması kullanan Microsoft E-posta</p>]]></phrase>
 		<phrase name="setting_email_type_title" date="1758319074" username="vBulletin" version="6.1.5 Alpha 3"><![CDATA[E-posta Sağlayıcısı]]></phrase>
-		<phrase name="setting_emailfloodtime_desc" date="1781134382" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[Time in seconds that must elapse between emails sent by a user.  This does not affect emails send as a side effect of user actions such as notifications or does it apply to Admins.  Currently only the "contact us" emails are affected.  
-<br /><br />Set to 0 to disable.]]></phrase>
+		<phrase name="setting_emailfloodtime_desc" date="1781134382" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[Bir kullanıcı tarafından gönderilen e-postalar arasında geçmesi gereken saniye cinsinden süre. Bildirimler gibi kullanıcı işlemlerinin yan etkisi olarak gönderilen e-postaları etkilemez ve yöneticiler için geçerli değildir. Şu anda yalnızca "Bize Ulaşın" e-postalarını etkiler.
+<br /><br />Devre dışı bırakmak için 0 olarak ayarlayın.]]></phrase>
 		<phrase name="setting_emailfloodtime_title" date="1199365182" username="vBulletin" version="3.7.0 Beta 4"><![CDATA[E-posta Flood Kontrolü]]></phrase>
 		<phrase name="setting_emailpreview_desc" date="1663892197" username="vBulletin" version="5.7.1 Alpha 4"><![CDATA[Bu ayar, e-postalarda bir mesajın kaç karakterinin görüntüleneceğini belirtmenize olanak tanır.<br />
 <br />
@@ -14124,9 +14124,9 @@ Her IP adresi arasına bir boşluk veya satır sonu koyun.]]></phrase>
 		<phrase name="setting_vb_antispam_sfs_username_title" date="1361318604" username="vBulletin" version="5.0.1 Alpha 2"><![CDATA[Stop Forum Spam Kullanıcı Adı Kontrolü]]></phrase>
 		<phrase name="setting_vb_antispam_type_desc" date="1361408887" username="vBulletin" version="5.0.1 Alpha 2"><![CDATA[Forumda paylaşılan içeriği taramak için Akismet hizmetini etkinleştirir. Hizmet için ilgili API anahtarının girilmesi gerekir.]]></phrase>
 		<phrase name="setting_vb_antispam_type_title" date="1361408887" username="vBulletin" version="5.0.1 Alpha 2"><![CDATA[Anti-Spam Akismet Hizmeti]]></phrase>
-		<phrase name="setting_verifyemail_desc"><![CDATA[If you set this option to 'Yes' new members will not be allowed to post messages until they visit a link that is sent to them in an email when they sign up.<br />
+		<phrase name="setting_verifyemail_desc"><![CDATA[Bu seçeneği 'Evet' olarak ayarlarsanız, yeni üyeler kayıt sırasında kendilerine e-posta ile gönderilen bağlantıyı ziyaret edene kadar mesaj gönderemezler.<br />
 <br />
-If a user's account is not activated by the user visiting the link, it will remain in the 'Users Awaiting Email Confirmation' usergroup.]]></phrase>
+Kullanıcı hesabı bağlantıyı ziyaret ederek etkinleştirilmezse, 'E-posta Onayı Bekleyen Kullanıcılar' kullanıcı grubunda kalır.]]></phrase>
 		<phrase name="setting_verifyemail_title" date="1358188434" username="vBulletin" version="5.0.0 Beta 27"><![CDATA[Kayıtta E-posta Adresini Doğrula]]></phrase>
 		<phrase name="setting_viewattachedimages_desc" date="1440179594" username="vBulletin" version="5.1.10 Alpha 2"><![CDATA[Yalnızca "Ekli Dosyalar" kutusunu etkiler.<br /><br />
 Küçük resimler etkinse, bir sonraki seçenekte küçük resim oluşturmanın etkinleştirilmesi gerekecektir.<br /><br />Bant genişliğini veya sunucu işlemci kaynaklarını korumak istiyorsanız bunu 'Hayır' olarak ayarlayın.]]></phrase>

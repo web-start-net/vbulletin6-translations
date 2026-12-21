@@ -761,7 +761,7 @@
 		<phrase name="api_disabled_options" date="1443624365" username="vBulletin" version="5.1.11 Alpha 2"><![CDATA[<b>警告：</b> vBulletin API 目前在您的选项中被全局禁用。为了使 vBulletin API 正常工作，您必须 <a href="admincp/options.php?do=options&amp;dogroup=api">启用 API 系统</a>。]]></phrase>
 		<phrase name="api_key" date="1286978476" version="4.0.9"><![CDATA[API 密钥]]></phrase>
 		<phrase name="api_key_description" date="1286982906" version="4.0.9"><![CDATA[API 密钥用于客户端连接到您的 vBulletin。您需要将其提供给客户端发布者。]]></phrase>
-		<phrase name="api_key_empty" date="1286982326" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[You don't have an API key generated yet. Please click the following button to generate one. The API key is required for clients to connect to the forum.]]></phrase>
+		<phrase name="api_key_empty" date="1286982326" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[您尚未生成 API 密钥。请点击以下按钮生成一个。客户端连接到论坛需要 API 密钥。]]></phrase>
 		<phrase name="api_log" date="1288620438" version="4.0.9"><![CDATA[API 日志]]></phrase>
 		<phrase name="api_stats" date="1288763498" version="4.0.9"><![CDATA[API 统计]]></phrase>
 		<phrase name="are_you_sure_allow_domains" date="1737059539" username="vBulletin" version="6.1.1 Alpha 2"><![CDATA[您确定要允许以下域名吗？]]></phrase>
@@ -832,7 +832,7 @@
 		<phrase name="confirm_deletion_x"><![CDATA[确认删除：<span class="normal">{1}</span>]]></phrase>
 		<phrase name="confirm_domain_access_changes" date="1737056151" username="vBulletin" version="6.1.1 Alpha 2"><![CDATA[确认域名访问更改]]></phrase>
 		<phrase name="confirm_domain_delete" date="1737055288" username="vBulletin" version="6.1.1 Alpha 2"><![CDATA[确认删除域名]]></phrase>
-		<phrase name="confirm_regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[<b>Warning:</b> Regenerating the API key will cause existing API clients to stop working until they are updated with the new key. <br/><br/>This action cannot be undone. <br/><br/>Are you sure you want to regenerate the API key?]]></phrase>
+		<phrase name="confirm_regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[<b>警告：</b>重新生成 API 密钥将导致现有 API 客户端停止工作，直到它们使用新密钥更新。<br/><br/>此操作无法撤销。<br/><br/>您确定要重新生成 API 密钥吗？]]></phrase>
 		<phrase name="continue"><![CDATA[继续]]></phrase>
 		<phrase name="control_panel_log"><![CDATA[控制面板日志]]></phrase>
 		<phrase name="controls"><![CDATA[控件]]></phrase>
@@ -1044,7 +1044,7 @@ $config['Database']['logfile'] = '{1}';
 		<phrase name="rebuild_style_information"><![CDATA[重建样式信息]]></phrase>
 		<phrase name="referrals_by_user" date="1584636229" username="vBulletin" version="5.6.1 Alpha 4"><![CDATA[按用户推荐]]></phrase>
 		<phrase name="referrals_for_time_period" date="1584636255" username="vBulletin" version="5.6.1 Alpha 4"><![CDATA[指定时间段内的推荐]]></phrase>
-		<phrase name="regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Regenerate Key]]></phrase>
+		<phrase name="regenerate_api_key" date="1794620409" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[重新生成密钥]]></phrase>
 		<phrase name="remove_sitemap_session" date="1232124527" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[移除站点地图会话]]></phrase>
 		<phrase name="repeat_process"><![CDATA[重复流程]]></phrase>
 		<phrase name="replace_with_text"><![CDATA[替换为文本]]></phrase>
@@ -1240,7 +1240,7 @@ $config['Database']['logfile'] = '{1}';
 		<phrase name="duplicate_permissions" date="1213891230" version="3.8.0 Alpha 1"><![CDATA[复制权限]]></phrase>
 		<phrase name="email_manager" date="1756161333" username="vBulletin" version="6.1.5 Alpha 3"><![CDATA[邮件管理器]]></phrase>
 		<phrase name="engineering" date="1260572595" version="4.0.0 Release Candidate 2"><![CDATA[工程]]></phrase>
-		<phrase name="enter_administrator_notes" date="1790286592" username="vBulletin" version="6.2.5 Alpha 1"><![CDATA[Enter Administrator Notes]]></phrase>
+		<phrase name="enter_administrator_notes" date="1790286592" username="vBulletin" version="6.2.5 Alpha 1"><![CDATA[输入管理员备注]]></phrase>
 		<phrase name="event_highlights_gcphome" date="1577464206" username="vBulletin" version="5.5.7 Alpha 2"><![CDATA[事件摘要]]></phrase>
 		<phrase name="expand_group"><![CDATA[展开组]]></phrase>
 		<phrase name="externallogin" date="1524531372" username="vBulletin" version="5.4.2 Alpha 4"><![CDATA[第三方登录]]></phrase>
@@ -1328,7 +1328,7 @@ $config['Database']['logfile'] = '{1}';
 		<phrase name="search_social_groups_gcphome" date="1215700563" version="5.0.0 Alpha 8"><![CDATA[搜索群组]]></phrase>
 		<phrase name="search_terms_len_x_y" date="1588008004" username="vBulletin" version="5.6.2 Alpha 3"><![CDATA[注意：MySQL 仅匹配长度在 {1} 到 {2} 个字符（含）之间的词汇。]]></phrase>
 		<phrase name="search_type_gcphome" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[搜索类型]]></phrase>
-		<phrase name="send_email_to_users" date="1784141046" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Send Messages to Users]]></phrase>
+		<phrase name="send_email_to_users" date="1784141046" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[向用户发送消息]]></phrase>
 		<phrase name="server_load_averages"><![CDATA[服务器平均负载]]></phrase>
 		<phrase name="server_stats" date="1728926678" username="vBulletin" version="6.0.8 Alpha 4"><![CDATA[服务器统计]]></phrase>
 		<phrase name="server_type"><![CDATA[服务器类型]]></phrase>
@@ -1337,7 +1337,7 @@ $config['Database']['logfile'] = '{1}';
 		<phrase name="smilie_manager_gcphome" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[表情管理]]></phrase>
 		<phrase name="social_group_categories_gcphome" date="1215700592" version="5.0.0 Alpha 8"><![CDATA[群组分类]]></phrase>
 		<phrase name="social_groups_gcphome" date="1592342294" username="vBulletin" version="5.6.3 Alpha 2"><![CDATA[群组]]></phrase>
-		<phrase name="spam_management_gcphome" date="1361404806" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[Spam Management]]></phrase>
+		<phrase name="spam_management_gcphome" date="1361404806" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[垃圾信息管理]]></phrase>
 		<phrase name="special_thanks_and_contributions" date="1383769043" username="vBulletin" version="5.1.0 Alpha 4"><![CDATA[特别鸣谢]]></phrase>
 		<phrase name="statistics_and_logs"><![CDATA[统计与日志]]></phrase>
 		<phrase name="style_manager_gcphome" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[风格管理]]></phrase>
@@ -1717,7 +1717,7 @@ $config['Database']['logfile'] = '{1}';
 		<phrase name="can_upload_sig_img" date="1142519066" version="3.6.0 Beta 1"><![CDATA[可以上传签名图片]]></phrase>
 		<phrase name="can_use_all_maintenance" date="1380576779" username="vBulletin" version="5.1.0 Alpha 2"><![CDATA[可以使用所有维护工具]]></phrase>
 		<phrase name="can_use_animated_channel_icon" date="1358374728" username="vBulletin" version="5.0.0 Beta 27"><![CDATA[可以上传动态频道图标]]></phrase>
-		<phrase name="can_use_bookmarks" date="1781043286" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[Can Use Bookmarks]]></phrase>
+		<phrase name="can_use_bookmarks" date="1781043286" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[可以使用书签]]></phrase>
 		<phrase name="can_use_custom_title"><![CDATA[可以使用自定义头衔]]></phrase>
 		<phrase name="can_use_displayname" date="1726072893" username="vBulletin" version="6.0.8 Alpha 2"><![CDATA[可以编辑显示名称]]></phrase>
 		<phrase name="can_use_email_to_friend" date="1358209174" version="5.0.0 Beta 27"><![CDATA[可以使用“通过电子邮件发送给朋友”功能]]></phrase>
@@ -1974,7 +1974,7 @@ $config['Database']['logfile'] = '{1}';
 		<phrase name="edit_user"><![CDATA[编辑用户]]></phrase>
 		<phrase name="email_options"><![CDATA[电子邮件选项]]></phrase>
 		<phrase name="email_password_reminder_to_user"><![CDATA[向用户发送密码提醒邮件]]></phrase>
-		<phrase name="email_to_send_at_once_gcpuser" date="1784141107" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Messages to send at once:]]></phrase>
+		<phrase name="email_to_send_at_once_gcpuser" date="1784141107" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[每次发送的消息数：]]></phrase>
 		<phrase name="email_will_be_sent_in_user_specified_language"><![CDATA[注意：邮件将以用户在其个人资料中选择的语言发送。]]></phrase>
 		<phrase name="enter_image_url_gcpuser" date="1150468466" username="vBulletin" version="5.0.0 Alpha 8"><![CDATA[请输入您的图片 URL：]]></phrase>
 		<phrase name="external_connections" date="1268247025" version="4.0.4"><![CDATA[外部连接]]></phrase>
@@ -2041,12 +2041,12 @@ $config['Database']['logfile'] = '{1}';
 在消息中，您可以使用 $userid、$username、$email、$activateid 和 $activatelink。<br /><br />$activateid 将是用户必须用于激活其帐户的激活编号。$activatelink 将是用户需要访问以进行激活的 URL。<i>注意：这些仅对“等待电子邮件确认的用户”组中的用户定义。</i><br /><br /><b>注意：</b>您不能使用此表单发送密码，因为它们在数据库中是加密的。请改为链接到“找回密码”表单。</dfn>]]></phrase>
 		<phrase name="message_invite_email" date="1572904833" username="vBulletin" version="5.5.6 Alpha 3"><![CDATA[消息 <dfn>您可以在文本中包含以下特殊变量：<code>&#123;email&#125;</code>, <code>&#123;sitename&#125;</code>, <code>&#123;registerurl&#125;</code>, <code>&#123;helpurl&#125;</code>, <code>&#123;contacturl&#125;</code>, <code>&#123;homeurl&#125;</code>, <code>&#123;date&#125;</code>。</dfn>]]></phrase>
 		<phrase name="message_pm" date="1784235852" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[<details open>
-<summary>Message:</summary>
-<p>To format your outgoing private message, you may use BBCODE syntax.</p>
-<p>In the message, you may use $userid, $username, and $email</p>
+<summary>消息：</summary>
+<p>要设置外发私信的格式，您可以使用 BBCODE 语法。</p>
+<p>在消息中，您可以使用 $userid、$username 和 $email</p>
 </details>
 ]]></phrase>
-		<phrase name="message_type" date="1784063748" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Message Type]]></phrase>
+		<phrase name="message_type" date="1784063748" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[消息类型]]></phrase>
 		<phrase name="moderate_followers_gcpuser" date="1320280989" version="5.0.0 Alpha 23"><![CDATA[启用订阅者请求]]></phrase>
 		<phrase name="move_user_to_usergroup_gcpuser" date="1320280989" version="5.0.0 Alpha 8"><![CDATA[移动用户到用户组]]></phrase>
 		<phrase name="moved_users_successfully" date="1481329774" username="vBulletin" version="5.2.6 Alpha 4"><![CDATA[用户移动成功]]></phrase>
@@ -2105,7 +2105,7 @@ $config['Database']['logfile'] = '{1}';
 		<phrase name="starting_at_result"><![CDATA[从结果开始]]></phrase>
 		<phrase name="successfully_reset_mfa" date="1488849164" username="vBulletin" version="5.3.0 Beta 1"><![CDATA[已成功重置双重身份验证]]></phrase>
 		<phrase name="test"><![CDATA[测试]]></phrase>
-		<phrase name="test_email_only" date="1784157966" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[<details open><summary>Test Message Only?</summary><dfn>(Will not send any messages out)</dfn></details>]]></phrase>
+		<phrase name="test_email_only" date="1784157966" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[<details open><summary>仅发送测试消息？</summary><dfn>（不会实际发送任何消息）</dfn></details>]]></phrase>
 		<phrase name="text_to_separate_addresses_by"><![CDATA[地址分隔符：<dfn>默认情况下是一个空格，但您可能希望生成 CSV（在这种情况下使用逗号）或带引号的 CSV（在这种情况下使用：","，包括引号），因此这两种方式都是可行的。</dfn>]]></phrase>
 		<phrase name="there_are_no_changes_to_revert" date="1343341489" version="5.0.0 Alpha 31"><![CDATA[没有可撤销的更改]]></phrase>
 		<phrase name="there_are_no_changes_to_save" date="1343341489" version="5.0.0 Alpha 31"><![CDATA[没有可保存的更改]]></phrase>
@@ -2516,7 +2516,7 @@ vbdate() 的输出可能会因当前用户的语言区域设置和时区偏移�
 		<phrase name="open_basedir_in_effect"><![CDATA[PHP 的 <b>open_basedir</b> 设置已设为 {1}。上传的文件存储在此目录之外，无法读取。您需要联系您的主机服务商，要求他们将 <b>upload_tmp_dir</b> 指定为 {1} 内部的一个目录。请注意，PHP 必须拥有该目录的读写权限。]]></phrase>
 		<phrase name="pass"><![CDATA[通过]]></phrase>
 		<phrase name="payment_api_tests" date="1147366109" username="vBulletin" version="3.6.0 Beta 1"><![CDATA[支付 API 测试]]></phrase>
-		<phrase name="pertinent_php_settings" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Pertinent PHP Settings]]></phrase>
+		<phrase name="pertinent_php_settings" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[相关 PHP 设置]]></phrase>
 		<phrase name="problematic_server_modules" date="1203957445" username="vBulletin" version="3.7.0 Beta 6"><![CDATA[有问题的 Web 服务器模块]]></phrase>
 		<phrase name="problematic_server_modules_explained" date="1203957591" username="vBulletin" version="3.7.0 Beta 6"><![CDATA[某些服务器模块可能会导致 vBulletin 出现无症状的问题，这些诊断信息将有助于识别是否安装了这些模块。]]></phrase>
 		<phrase name="replyto_email" date="1756162965" username="vBulletin" version="6.1.5 Alpha 3"><![CDATA[回复邮件地址 (ReplyTo)]]></phrase>
@@ -2558,7 +2558,7 @@ vbdate() 的输出可能会因当前用户的语言区域设置和时区偏移�
 <br />
 如果上述行看起来正确，则测试完成。您服务器上的邮件功能设置正确。<br />
 如果此邮件显示在同一行，或者您看到 HTML 标签作为纯文本显示，则您的邮件服务器可能存在配置错误。请确保其配置正确。]]></phrase>
-		<phrase name="vbulletin_email_test_withf" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[vBulletin Email Test (With -f Parameter)]]></phrase>
+		<phrase name="vbulletin_email_test_withf" date="1782234728" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[vBulletin 邮件测试（带 -f 参数）]]></phrase>
 		<phrase name="verify_following_manifests" date="1649985846" username="vBulletin" version="5.6.9 Alpha 1"><![CDATA[<span class="warning-red">重要提示：</span> 在继续之前，请确保您识别以下清单文件并且清单有效：
 {1}
 出于安全原因，这些清单文件不应由 Web 服务器写入。如果它们可以被写入，请务必检查每一个文件，因为它们可能包含恶意代码或数据。]]></phrase>
@@ -3535,7 +3535,7 @@ IP 地址：{6}<br />
 		<phrase name="error_in_template_x_y"><![CDATA[尝试评估模板 '{1}' 时发生以下错误：<br />{2}<br />这很可能是由格式错误的条件语句引起的。]]></phrase>
 		<phrase name="error_invalid_currency_symbols" date="1553644832" username="vBulletin" version="5.5.2 Alpha 3"><![CDATA[每种货币应以 "代码|符号" 的格式（例如 "usd|US$"）单独占一行。第 {1} 行的文本 '{2}' 不正确。]]></phrase>
 		<phrase name="error_invalid_facebook_session" date="1412099045" username="vBulletin" version="5.1.5 Alpha 2"><![CDATA[Facebook 授权令牌无效。]]></phrase>
-		<phrase name="error_loading_dialog_form" date="1791400907" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[That action could not be completed. Please try again.]]></phrase>
+		<phrase name="error_loading_dialog_form" date="1791400907" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[无法完成该操作，请重试。]]></phrase>
 		<phrase name="error_loading_editor" date="1318504413" version="5.0.0 Alpha 7"><![CDATA[加载编辑器时出错。]]></phrase>
 		<phrase name="error_loading_humanverify_form" date="1438958470" username="vBulletin" version="5.1.10 Alpha 1"><![CDATA[加载人工验证表单时出错]]></phrase>
 		<phrase name="error_loading_preview" date="1348525964" version="5.0.0 Beta 12"><![CDATA[加载预览时出错]]></phrase>
@@ -3691,7 +3691,7 @@ IP 地址：{6}<br />
 		<phrase name="invalid_infraction_usergroup" date="1150741401" username="vBulletin" version="3.6.0 Beta 3"><![CDATA[您不能为同一个用户组定义多次相同的积分等级。“所有用户组”条目必须具有与其他所有条目不同的积分等级。]]></phrase>
 		<phrase name="invalid_language_specified"><![CDATA[指定的语言无效]]></phrase>
 		<phrase name="invalid_locale"><![CDATA[在此服务器上无法找到区域设置“{1}”。]]></phrase>
-		<phrase name="invalid_math_expression" date="1783034945" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Invalid Math Expression: "{1}"]]></phrase>
+		<phrase name="invalid_math_expression" date="1783034945" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[无效的数学表达式：“{1}”]]></phrase>
 		<phrase name="invalid_message_recipient" date="1399335320" username="vBulletin" version="5.1.1 Release Candidate 1"><![CDATA[无效的消息收件人]]></phrase>
 		<phrase name="invalid_moderator_specified"><![CDATA[指定的版主无效]]></phrase>
 		<phrase name="invalid_move_folder" date="1351191299" username="vBulletin" version="5.0.0 Beta 17"><![CDATA[移动消息时指定的文件夹无效。]]></phrase>
@@ -3952,7 +3952,7 @@ EVERY_TWO_YEARS
 		<phrase name="pmrecipturnedoff" date="1200500926" username="vBulletin" version="3.7.0 Beta 4"><![CDATA[{1} 已选择不接收私人消息，或者可能不被允许接收私人消息。因此，您无法向其发送消息。<br />
 <br />
 如果您尝试向多个收件人发送此消息，请从收件人列表中移除 {1} 后再次发送。]]></phrase>
-		<phrase name="pms_sent_successfully" date="1784236424" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Private Messages Sent Successfully]]></phrase>
+		<phrase name="pms_sent_successfully" date="1784236424" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[私信发送成功]]></phrase>
 		<phrase name="pmtoomanyrecipients"><![CDATA[收件人过多 - 您尝试发送给 {1} 位用户，但您最多只允许发送给 {2} 位用户。]]></phrase>
 		<phrase name="post_icon_path_existing_file_x" date="1471622534" username="vBulletin" version="5.2.4 Alpha 4"><![CDATA[帖子图标路径段 {1} 已存在且为一个文件。请选择其他路径名称，或留空以使用默认路径。]]></phrase>
 		<phrase name="postfloodcheck"><![CDATA[本论坛要求您在发帖时需等待 {1} 秒。请在 {2} 秒后重试。]]></phrase>
@@ -5509,7 +5509,7 @@ ol.lower-alpha > li {list-style: lower-alpha outside;}
 		<phrase name="community_overview_gfaqtitle" date="1364328143" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[常规帮助]]></phrase>
 		<phrase name="content_advanced_gfaqtitle" date="1560294757" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[高级编辑（使用 BBCode）]]></phrase>
 		<phrase name="content_attachments_gfaqtitle" date="1369334332" username="vBulletin" version="5.0.3 Beta 1"><![CDATA[如何管理附件？]]></phrase>
-		<phrase name="content_flag_gfaqtitle" date="1364583389" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Reporting Inappropriate Content]]></phrase>
+		<phrase name="content_flag_gfaqtitle" date="1364583389" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[举报不当内容]]></phrase>
 		<phrase name="content_links_gfaqtitle" date="1369334642" username="vBulletin" version="5.0.3 Beta 1"><![CDATA[如何分享链接和视频？]]></phrase>
 		<phrase name="content_messages_gfaqtitle" date="1365772870" username="vBulletin" version="5.0.2 Beta 1"><![CDATA[向其他用户发送消息]]></phrase>
 		<phrase name="content_overview_gfaqtitle" date="1364328194" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[创建内容]]></phrase>
@@ -5613,7 +5613,7 @@ ol.lower-alpha > li {list-style: lower-alpha outside;}
 		<phrase name="days_after_topic_created" date="1741989266" username="vBulletin" version="6.1.2 Alpha 2"><![CDATA[主题发布 X 天后]]></phrase>
 		<phrase name="deleted_channeltask_successfully" date="1741978569" username="vBulletin" version="6.1.2 Alpha 3"><![CDATA[频道任务删除成功]]></phrase>
 		<phrase name="edit_channel_task" date="1741993892" username="vBulletin" version="6.1.2 Alpha 2"><![CDATA[编辑频道任务]]></phrase>
-		<phrase name="expiring_redirect" date="1791313200" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[This redirect will expire]]></phrase>
+		<phrase name="expiring_redirect" date="1791313200" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[此重定向即将过期]]></phrase>
 		<phrase name="from_the"><![CDATA[从]]></phrase>
 		<phrase name="last_day"><![CDATA[最后一天]]></phrase>
 		<phrase name="last_year"><![CDATA[去年]]></phrase>
@@ -5912,9 +5912,9 @@ ol.lower-alpha > li {list-style: lower-alpha outside;}
 		<phrase name="bbcodes" date="1446211972" username="vBulletin" version="5.1.11 Alpha 2"><![CDATA[BB 代码]]></phrase>
 		<phrase name="bgfill_blur" date="1699661442" username="vBulletin" version="6.0.3 Alpha 1"><![CDATA[模糊]]></phrase>
 		<phrase name="bgfill_primary_color" date="1699661433" username="vBulletin" version="6.0.3 Alpha 1"><![CDATA[主色调]]></phrase>
-		<phrase name="birthday_sort_alphabetical" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Alphabetically]]></phrase>
-		<phrase name="birthday_sort_lastvisit" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Last Login Date]]></phrase>
-		<phrase name="birthday_sort_order" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[Sort Order]]></phrase>
+		<phrase name="birthday_sort_alphabetical" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[按字母顺序]]></phrase>
+		<phrase name="birthday_sort_lastvisit" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[最后登录日期]]></phrase>
+		<phrase name="birthday_sort_order" date="1750896000" username="vBulletin" version="6.2.3 Alpha 3"><![CDATA[排序方式]]></phrase>
 		<phrase name="block_user" date="1363878436" username="vBulletin" version="5.0.2 Alpha 2"><![CDATA[同时禁止该用户]]></phrase>
 		<phrase name="blog_icon" date="1329924935" version="5.0.0 Alpha 19"><![CDATA[博客图标]]></phrase>
 		<phrase name="blog_owner" date="1318502879" version="5.0.0 Alpha 31"><![CDATA[博客所有者]]></phrase>
@@ -5973,7 +5973,7 @@ ol.lower-alpha > li {list-style: lower-alpha outside;}
 		<phrase name="cannot_upload_attachments" date="1481931508" username="vBulletin" version="5.2.6 Alpha 5"><![CDATA[您无法在此频道上传附件]]></phrase>
 		<phrase name="cant_edit_in_simple_search_form" date="1349735740" username="vBulletin" version="5.0.0 Beta 15"><![CDATA[无法使用简单搜索表单编辑搜索条件。]]></phrase>
 		<phrase name="capitalize" date="1440622769" username="vBulletin" version="5.1.10 Alpha 3"><![CDATA[首字母大写]]></phrase>
-		<phrase name="caps_lock_is_on" date="1784660832" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Caps Lock is on!]]></phrase>
+		<phrase name="caps_lock_is_on" date="1784660832" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[大写锁定（Caps Lock）已开启！]]></phrase>
 		<phrase name="categories" date="1226620352" version="4.0.0 Alpha 1"><![CDATA[分类]]></phrase>
 		<phrase name="category" date="1380756659" username="vBulletin" version="5.1.0 Alpha 2"><![CDATA[分类]]></phrase>
 		<phrase name="center" date="1461788510" username="vBulletin" version="5.2.3 Alpha 1"><![CDATA[居中]]></phrase>
@@ -6826,10 +6826,10 @@ ol.lower-alpha > li {list-style: lower-alpha outside;}
 		<phrase name="errors" date="1190904785" username="vBulletin" version="3.7.0 Beta 1"><![CDATA[错误]]></phrase>
 		<phrase name="errors_occurred_when_submitted" date="1345048089" version="5.0.0 Alpha 35"><![CDATA[提交时发生以下错误]]></phrase>
 		<phrase name="event"><![CDATA[事件]]></phrase>
-		<phrase name="event_dst_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Apply a daylight savings (+1 hour) adjustment to the selected timezone when interpreting the event times. This reflects DST as of when the event is entered.]]></phrase>
-		<phrase name="event_dst_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Daylight Savings]]></phrase>
-		<phrase name="event_timezone_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[The timezone the start and end times are entered in. Event times are always displayed in each viewer's own timezone.]]></phrase>
-		<phrase name="event_timezone_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[Timezone]]></phrase>
+		<phrase name="event_dst_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[在解析活动时间时，对所选时区应用夏令时（+1 小时）调整。这反映的是录入活动时的夏令时状态。]]></phrase>
+		<phrase name="event_dst_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[夏令时]]></phrase>
+		<phrase name="event_timezone_description" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[录入开始和结束时间所用的时区。活动时间始终按每位浏览者自己的时区显示。]]></phrase>
+		<phrase name="event_timezone_label" date="1762700000" username="vBulletin" version="6.2.5 Alpha 4"><![CDATA[时区]]></phrase>
 		<phrase name="events_only" date="1482346895" username="vBulletin" version="5.2.6 Alpha 5"><![CDATA[仅事件]]></phrase>
 		<phrase name="events_per_month" date="1487780656" username="vBulletin" version="5.3.0 Alpha 1"><![CDATA[每月最大事件数]]></phrase>
 		<phrase name="eventstartdate" date="1489444158" username="vBulletin" version="5.3.0 Beta 1"><![CDATA[事件开始]]></phrase>
@@ -6975,7 +6975,7 @@ ol.lower-alpha > li {list-style: lower-alpha outside;}
 		<phrase name="global_section_notice" date="1585862396" username="vBulletin" version="5.6.2 Alpha 1"><![CDATA[全局部分 &mdash; 在此部分对模块所做的更改将影响所有页面]]></phrase>
 		<phrase name="go"><![CDATA[前往]]></phrase>
 		<phrase name="go_back"><![CDATA[返回]]></phrase>
-		<phrase name="go_to_block_pm_list" date="1789174120" username="vBulletin" version="6.2.4 Alpha 4"><![CDATA[Go to Block PM List]]></phrase>
+		<phrase name="go_to_block_pm_list" date="1789174120" username="vBulletin" version="6.2.4 Alpha 4"><![CDATA[前往私信黑名单]]></phrase>
 		<phrase name="go_to_ellipsis" date="1424889585" username="vBulletin" version="5.1.7 Alpha 3"><![CDATA[前往...]]></phrase>
 		<phrase name="go_to_first_new_post"><![CDATA[前往第一篇新帖]]></phrase>
 		<phrase name="go_to_ignore_list" date="1318428672" version="5.0.0 Alpha 25"><![CDATA[前往忽略列表]]></phrase>
@@ -7660,7 +7660,7 @@ ol.lower-alpha > li {list-style: lower-alpha outside;}
 		<phrase name="please_enter_your_date_of_birth" date="1318423454" version="5.0.0 Alpha 7"><![CDATA[请输入您的出生日期]]></phrase>
 		<phrase name="please_enter_your_email_address" date="1343631361" version="5.0.0 Alpha 31"><![CDATA[请输入您的电子邮件地址。]]></phrase>
 		<phrase name="please_enter_your_parent_or_guardians_email_address" date="1343631389" version="5.0.0 Alpha 31"><![CDATA[请输入您家长或监护人的电子邮件地址。]]></phrase>
-		<phrase name="please_enter_your_reason_why_you_want_to_report_this_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Please enter your reason why you want to report this post. The report a post feature is ONLY to be used to report spam, advertising messages, and problematic (harassment, fighting, or rude) posts.]]></phrase>
+		<phrase name="please_enter_your_reason_why_you_want_to_report_this_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[请输入您要举报此帖子的原因。举报帖子功能仅用于举报垃圾信息、广告消息以及问题帖子（骚扰、争吵或粗鲁内容）。]]></phrase>
 		<phrase name="please_login_to_view_private_messages" date="1337640658" version="5.0.0 Alpha 27"><![CDATA[请登录您的账户以查看私人消息。]]></phrase>
 		<phrase name="please_login_to_view_subscribed_posts" date="1323127182" version="5.0.0 Alpha 15"><![CDATA[请登录您的账户以查看您订阅的帖子。]]></phrase>
 		<phrase name="please_provide_search_string" date="1323127229" version="5.0.0 Alpha 12"><![CDATA[请输入搜索关键词]]></phrase>
@@ -7886,8 +7886,8 @@ ol.lower-alpha > li {list-style: lower-alpha outside;}
 		<phrase name="reply_lower" date="1318334277" version="5.0.0 Alpha 7"><![CDATA[回复]]></phrase>
 		<phrase name="reply_prefix"><![CDATA[回复：]]></phrase>
 		<phrase name="reply_to" date="1322153920" version="5.0.0 Alpha 11"><![CDATA[回复至：]]></phrase>
-		<phrase name="report_a_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Report a Post]]></phrase>
-		<phrase name="reported_posts" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[Reported Posts]]></phrase>
+		<phrase name="report_a_post" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[举报帖子]]></phrase>
+		<phrase name="reported_posts" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[被举报的帖子]]></phrase>
 		<phrase name="reports" date="1318330242" username="vBulletin" version="5.0.5 Alpha 2"><![CDATA[举报]]></phrase>
 		<phrase name="reputation"><![CDATA[声望]]></phrase>
 		<phrase name="requests" date="1318329803" version="5.0.0 Alpha 7"><![CDATA[请求]]></phrase>
@@ -8031,7 +8031,7 @@ ol.lower-alpha > li {list-style: lower-alpha outside;}
 		<phrase name="send_email_on_unapproved_post" date="1590168690" username="vBulletin" version="5.6.2 Alpha 4"><![CDATA[帖子未审核时发送邮件（必须开启通知功能，邮件才能正常发送）]]></phrase>
 		<phrase name="send_message_to_x" date="1522428280" username="vBulletin" version="5.4.2 Alpha 2"><![CDATA[发送消息给 {1}]]></phrase>
 		<phrase name="send_report"><![CDATA[发送举报]]></phrase>
-		<phrase name="sending" date="1784235984" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[Sending]]></phrase>
+		<phrase name="sending" date="1784235984" username="vBulletin" version="6.2.3 Alpha 4"><![CDATA[正在发送]]></phrase>
 		<phrase name="sent_follow_request" date="1322086204" version="5.0.0 Alpha 10"><![CDATA[您的关注请求已发送。]]></phrase>
 		<phrase name="sent_follow_request_to_x" date="1320280989" version="5.0.0 Beta 11"><![CDATA[您已向 {1} 发送了关注请求]]></phrase>
 		<phrase name="sent_items"><![CDATA[已发送邮件]]></phrase>
@@ -8369,8 +8369,8 @@ ol.lower-alpha > li {list-style: lower-alpha outside;}
 		<phrase name="upload_attachments" date="1318501168" version="5.0.0 Alpha 7"><![CDATA[上传附件]]></phrase>
 		<phrase name="upload_errors"><![CDATA[上传错误]]></phrase>
 		<phrase name="upload_file_failed_php_error_x" date="1490113766" username="vBulletin" version="5.3.1 Alpha 2"><![CDATA[上传失败。PHP 上传错误：{1}]]></phrase>
-		<phrase name="upload_file_failed_php_error_x_phplink" date="1566610530" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Upload failed with error code: {1} <br />
-<a href="https://www.php.net/manual/en/features.file-upload.errors.php" target="_blank">Please refer to PHP documentation for upload errors here.</a>]]></phrase>
+		<phrase name="upload_file_failed_php_error_x_phplink" date="1566610530" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[上传失败，错误代码：{1} <br />
+<a href="https://www.php.net/manual/en/features.file-upload.errors.php" target="_blank">请在此参阅 PHP 上传错误文档。</a>]]></phrase>
 		<phrase name="upload_from_url" date="1365188161" username="vBulletin" version="5.0.3 Alpha 1"><![CDATA[从 URL 上传]]></phrase>
 		<phrase name="upload_more" date="1318259095" version="5.0.0 Alpha 24"><![CDATA[上传更多]]></phrase>
 		<phrase name="upload_quota_exceeded_global" date="1490662566" username="vBulletin" version="5.3.1 Alpha 2"><![CDATA[上传失败。您已超出论坛 {1} 的上传配额，超出量为 {2}。]]></phrase>
@@ -8798,10 +8798,10 @@ ol.lower-alpha > li {list-style: lower-alpha outside;}
 		<phrase name="x_replied_to_z" date="1636591951" username="vBulletin" version="5.6.6 Alpha 5"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{2}">{3}</a> 回复了 <a href="{4}" class="b-post__stream-post-title starter">{5}</a>]]></phrase>
 		<phrase name="x_replies" date="1261155104" version="4.0.1"><![CDATA[{1} 条回复]]></phrase>
 		<phrase name="x_reply" date="1325890984" version="5.0.0 Alpha 29"><![CDATA[{1} 条回复]]></phrase>
-		<phrase name="x_reported_a_comment_on_ys_reply_to_z" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{9}">{2}</a> reported a comment on <a href="{3}" class="user-profile reply" data-vbnamecard="{10}">{4}</a>'s <a href="{5}" class="reply-link">reply</a> to <a href="{7}" class="b-post__stream-post-title starter">{8}</a>]]></phrase>
-		<phrase name="x_reported_a_deleted_node" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{3}">{2}</a> reported a <span class="b-post__stream-post-title">[deleted node]</span>]]></phrase>
-		<phrase name="x_reported_a_reply_to_x" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a> reported a reply to <a href="{3}" class="b-post__stream-post-title starter">{4}</a>]]></phrase>
-		<phrase name="x_reported_a_topic_y" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a> reported a topic <a href="{3}" class="b-post__stream-post-title starter">{4}</a>]]></phrase>
+		<phrase name="x_reported_a_comment_on_ys_reply_to_z" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{9}">{2}</a> 举报了对 <a href="{3}" class="user-profile reply" data-vbnamecard="{10}">{4}</a> 在 <a href="{7}" class="b-post__stream-post-title starter">{8}</a> 的<a href="{5}" class="reply-link">回复</a>的评论]]></phrase>
+		<phrase name="x_reported_a_deleted_node" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{3}">{2}</a> 举报了一个<span class="b-post__stream-post-title">[已删除节点]</span>]]></phrase>
+		<phrase name="x_reported_a_reply_to_x" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a> 举报了 <a href="{3}" class="b-post__stream-post-title starter">{4}</a> 的一条回复]]></phrase>
+		<phrase name="x_reported_a_topic_y" date="1791158400" username="vBulletin" version="6.2.5 Alpha 2"><![CDATA[<a href="{1}" class="user-profile author" data-vbnamecard="{5}">{2}</a> 举报了主题 <a href="{3}" class="b-post__stream-post-title starter">{4}</a>]]></phrase>
 		<phrase name="x_responses_lower" date="1395864607" username="vBulletin" version="5.1.2 Alpha 1"><![CDATA[{1} 条回应]]></phrase>
 		<phrase name="x_result_in_y_seconds" date="1367854933" username="vBulletin" version="5.0.3 Alpha 3"><![CDATA[{1} 个结果，耗时 {2} 秒。]]></phrase>
 		<phrase name="x_results" date="1325890984" version="5.0.0 Alpha 20"><![CDATA[<span class="count"></span> 个结果]]></phrase>
@@ -10395,7 +10395,7 @@ ieSpell 可从 http://www.iespell.com 下载]]></phrase>
 		<phrase name="background_image" date="1489712170" username="vBulletin" version="5.3.1 Alpha 1"><![CDATA[背景图片（例如：<b>url(<i>image.png</i>)</b>）]]></phrase>
 		<phrase name="background_position_x" date="1255985926" version="4.0.0 Alpha 6"><![CDATA[背景图片水平偏移]]></phrase>
 		<phrase name="background_position_y" date="1255985894" version="4.0.0 Alpha 6"><![CDATA[背景图片垂直偏移]]></phrase>
-		<phrase name="background_size" date="1792540019" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[Background Image Size]]></phrase>
+		<phrase name="background_size" date="1792540019" username="vBulletin" version="6.2.5 Alpha 3"><![CDATA[背景图片大小]]></phrase>
 		<phrase name="background_repeat" date="1238085759" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[背景平铺]]></phrase>
 		<phrase name="blink" date="1238085768" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[闪烁]]></phrase>
 		<phrase name="bold_gstyle" date="1238085778" username="vBulletin" version="5.0.0 Alpha 8"><![CDATA[粗体]]></phrase>
@@ -12851,9 +12851,9 @@ ieSpell 可从 http://www.iespell.com 下载]]></phrase>
 		<phrase name="setting_allowedreferrers_title"><![CDATA[POST 来源白名单]]></phrase>
 		<phrase name="setting_allowhtml_desc" date="1195216727" username="vBulletin" version="3.7.0 Beta 1"><![CDATA[允许用户在非论坛特定区域包含原始 HTML 代码吗？<br />（<b>强烈不建议。</b>）]]></phrase>
 		<phrase name="setting_allowhtml_title" date="1195216727" username="vBulletin" version="3.7.0 Beta 1"><![CDATA[在非论坛特定区域允许 HTML]]></phrase>
-		<phrase name="setting_allowkeepbannedemail_desc" date="1782327462" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Allows a user to keep an email address that was valid at the time it was entered but was subsequently banned.  If this is not enabled the user will be not be allowed to save any account information until they change their email address to a valid value.  This can cause some features to stop working for that user until it is resolved.
+		<phrase name="setting_allowkeepbannedemail_desc" date="1782327462" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[允许用户保留在录入时有效但后来被封禁的电子邮件地址。如果未启用，用户在将电子邮件地址更改为有效值之前将无法保存任何账户信息。这可能会导致某些功能在该用户解决此问题之前无法正常工作。
 <br><br>
-Enabling this allows allows the admin to make exception to banned emails in the admincp and have the user's operate normally.]]></phrase>
+启用此项允许管理员在管理控制面板中为被封禁的电子邮件创建例外，让用户正常使用。]]></phrase>
 		<phrase name="setting_allowkeepbannedemail_title" date="1782327462" username="vBulletin" version="6.2.2"><![CDATA[允许用户保留被禁止的电子邮件地址]]></phrase>
 		<phrase name="setting_allowmultiregs_desc"><![CDATA[通常，vBulletin 会通过检查用户机器上的 Cookie 来阻止用户注册多个名称。如果存在 Cookie，则用户可能无法注册其他名称。<b>注意</b>：这并不能阻止用户注销后注册新账户。<br />
 <br />
@@ -12899,10 +12899,10 @@ Enabling this allows allows the admin to make exception to banned emails in the 
 
 用空格分隔每个词。]]></phrase>
 		<phrase name="setting_badwords_title"><![CDATA[从搜索中排除的词汇]]></phrase>
-		<phrase name="setting_bandisposableemails_desc" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Ban emails from disposable domains. 
+		<phrase name="setting_bandisposableemails_desc" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[禁止来自一次性域名的电子邮件。
 <br><br>
-Use a list of known disposable email domains to ban emails automatically.  These domains are associated with spam and other undesirable users.  This will follow the "Enable Banning Options" and " Keep Banned Email" settings.]]></phrase>
-		<phrase name="setting_bandisposableemails_title" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[Ban Disposable Emails]]></phrase>
+使用已知一次性电子邮件域名列表自动封禁电子邮件。这些域名与垃圾邮件和其他不受欢迎的用户有关。此选项将遵循“启用封禁选项”和“保留被封禁电子邮件”设置。]]></phrase>
+		<phrase name="setting_bandisposableemails_title" date="1782334043" username="vBulletin" version="6.2.3 Alpha 2"><![CDATA[禁止一次性电子邮件]]></phrase>
 		<phrase name="setting_banemail_desc" date="1239102304" username="vBulletin" version="4.0.0 Alpha 1"><![CDATA[电子邮件地址封禁列表：您可以禁止任何电子邮件地址注册和发帖。输入完整的电子邮件地址 (user@example.com)，或使用部分电子邮件地址 (如 @example.com)。<br />
 <br />
 请注意，除非您在下方启用了“强制电子邮件封禁”，否则部分电子邮件地址将从地址的<em>末尾</em>开始匹配。因此，如果您封禁了 @example.com，您将封禁 user@example.com，但如果您封禁了 @example，该用户将<em>不会</em>被封禁。如果您启用了“强制电子邮件封禁”，user@example.com 将会被 @example 封禁。<br />
@@ -13116,8 +13116,8 @@ Cookie 路径的建议有效值可在对面的下拉菜单中找到。如果您�
 <p class="header">Microsoft</p>
 <p>使用 SMTP 和 OAuth 身份验证的 Microsoft 电子邮件。</p>]]></phrase>
 		<phrase name="setting_email_type_title" date="1758319074" username="vBulletin" version="6.1.5 Alpha 3"><![CDATA[电子邮件提供商]]></phrase>
-		<phrase name="setting_emailfloodtime_desc" date="1781134382" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[Time in seconds that must elapse between emails sent by a user.  This does not affect emails send as a side effect of user actions such as notifications or does it apply to Admins.  Currently only the "contact us" emails are affected.  
-<br /><br />Set to 0 to disable.]]></phrase>
+		<phrase name="setting_emailfloodtime_desc" date="1781134382" username="vBulletin" version="6.2.3 Alpha 1"><![CDATA[用户连续发送电子邮件之间必须间隔的时间（秒）。这不会影响因用户操作而自动发送的电子邮件（如通知），也不适用于管理员。目前仅影响“联系我们”电子邮件。
+<br /><br />设为 0 可禁用。]]></phrase>
 		<phrase name="setting_emailfloodtime_title" date="1199365182" username="vBulletin" version="3.7.0 Beta 4"><![CDATA[电子邮件防灌水检查]]></phrase>
 		<phrase name="setting_emailpreview_desc" date="1663892197" username="vBulletin" version="5.7.1 Alpha 4"><![CDATA[此设置允许您指定在电子邮件中显示帖子的字符数。<br />
 <br />
@@ -13920,9 +13920,9 @@ AM/PM 时间格式（例如，11:15 PM）：%I:%M %p<br />
 		<phrase name="setting_vb_antispam_sfs_username_title" date="1361318604" username="vBulletin" version="5.0.1 Alpha 2"><![CDATA[Stop Forum Spam 用户名检查]]></phrase>
 		<phrase name="setting_vb_antispam_type_desc" date="1361408887" username="vBulletin" version="5.0.1 Alpha 2"><![CDATA[启用 Akismet 服务以扫描发布到论坛的内容。必须输入该服务对应的 API 密钥。]]></phrase>
 		<phrase name="setting_vb_antispam_type_title" date="1361408887" username="vBulletin" version="5.0.1 Alpha 2"><![CDATA[反垃圾信息 Akismet 服务]]></phrase>
-		<phrase name="setting_verifyemail_desc"><![CDATA[If you set this option to 'Yes' new members will not be allowed to post messages until they visit a link that is sent to them in an email when they sign up.<br />
+		<phrase name="setting_verifyemail_desc"><![CDATA[如果将此选项设为“是”，新成员在访问注册时发送到其邮箱的链接之前将无法发帖。<br />
 <br />
-If a user's account is not activated by the user visiting the link, it will remain in the 'Users Awaiting Email Confirmation' usergroup.]]></phrase>
+如果用户未通过访问链接激活账户，该账户将保留在“等待电子邮件确认的用户”用户组中。]]></phrase>
 		<phrase name="setting_verifyemail_title" date="1358188434" username="vBulletin" version="5.0.0 Beta 27"><![CDATA[注册时验证电子邮件地址]]></phrase>
 		<phrase name="setting_viewattachedimages_desc" date="1440179594" username="vBulletin" version="5.1.10 Alpha 2"><![CDATA[仅影响“附件”框。<br /><br />
 如果启用了缩略图，则需要在下一个选项中启用缩略图创建功能。<br /><br />如果您想节省带宽或服务器处理器资源，请将其设置为“否”。]]></phrase>
